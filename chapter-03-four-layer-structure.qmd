@@ -2,11 +2,15 @@
 title: "Four-Layer Structure（四层结构）"
 ---
 
+::: {.callout-important title="Growth Tension from Stage 1（生长张力：平铺的 RU 列表为什么两周就失效？）"}
+**Why this module had to appear:** Stage 1 gave you clean, high-gain RUs—but stored in a flat list, they still fail under pressure. A single broad label (*"Value"*) is too vague to change action, while a raw daily case (*"I accepted another project and lost my weekend"*) is too specific to reuse. To make an RU callable in seconds, you need a **zoomable address** with just enough depth.
+:::
+
 ## Opening Problem
 
 How should a concept be placed so that it becomes easy to call?
 
-A concept cannot simply be thrown into a folder. It needs a structure that is broad enough to organize life and specific enough to guide use. The RU Tree uses four layers:
+A concept cannot simply be thrown into a flat folder. It needs a structure that is broad enough to organize life and specific enough to guide use. The RU Tree uses four layers:
 
 > Theme → Group → Container → Leaf
 
@@ -14,24 +18,13 @@ Each layer answers a different question.
 
 ## Theme
 
-**Theme（主题域）** is the largest life domain.
-
-The eight Themes are:
-
-- Body
-- Mind
-- Language
-- Work
-- Relationship
-- Society
-- Technology
-- Value
+**Theme（主题域）** is the largest life domain—the top-level world a concept speaks from.
 
 Theme answers:
 
 > What kind of world is this concept talking about?
 
-Body talks about physical conditions. Mind talks about inner processing. Language talks about expression and meaning. Work talks about action and output. Relationship talks about access and trust. Society talks about roles and structures. Technology talks about mediated action. Value talks about judgment.
+For example, a physical-condition world (*Body*) talks about sleep, energy, and recovery; an action-and-output world (*Work*) talks about tasks and feedback; a judgment world (*Value*) talks about cost, risk, and standards. We will not dump a master list of Themes here—in Stage 3, you will watch each distinct life world grow out of real tension one by one.
 
 ## Group
 
@@ -165,4 +158,14 @@ inside ___,
 under the Container ___,
 with this concrete Leaf: ___.
 ```
+
+::: {.callout-important title="Stage 2 Closed Loop & Next Tension（第二阶闭环与生长边界）"}
+**What is already complete right now:**  
+You now have a complete 4-layer address template (**Theme → Group → Container → Leaf**) and a **Placement Card** that turns any abstract idea into a concrete, callable sentence.
+
+**The concrete tension that forces Stage 3 to grow:**  
+Try actually filling in the top line (`Primary Theme: ___`) for ten messy problems from your week. Immediately you hit the deadliest trap in everyday thinking: **Domain Collapse（领域坍缩）**—naming sleep debt as *"laziness"*, naming an unclear workflow as *"weak discipline"*, or naming a market rule as *"personal worthlessness."* Why? Because if you invent top-level Themes ad hoc, you mix worlds that speak completely different **domain languages（领域语言）**.  
+
+To break Domain Collapse, we must grow the real life worlds one by one—starting from the lowest physical substrate you cannot bypass: **Body**.
+:::
 

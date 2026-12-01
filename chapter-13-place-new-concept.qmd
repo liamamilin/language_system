@@ -2,6 +2,10 @@
 title: "Placing a New Concept（安置一个新概念）"
 ---
 
+::: {.callout-important title="Growth Tension from Stage 3（生长张力：地图画好了，但陌生概念不会自己排队入座）"}
+**Why this module had to appear:** Stage 3 gave you all eight domain languages and the full map. Yet the very next day, a podcast or article throws an unfamiliar term at you (*"attention residue"*, *"platform lock-in"*, *"cognitive offloading"*). Reading a definition is not enough—you need a repeatable **6-step live placement loop** to seat any new concept on the fly.
+:::
+
 ## Opening Problem
 
 What should the reader do when a new concept appears?
@@ -139,3 +143,7 @@ The cure is not more information. The cure is better position.
 After this chapter, the reader should be able to take a new concept and produce a placement card. The minimum output is:
 
 > This concept belongs first to ___, under ___, inside ___, because it helps me understand ___.
+
+::: {.callout-note title="Next Tension（继续推进：新概念会安置了，但真实困境根本不是单个概念）"}
+Placing a single neat concept from a book is clean. Real life is rarely that polite: Tuesday arrives as a single tangled emotional knot (*"I'm exhausted, my project is stuck, and I feel resentful"*). That tension forces the second Stage 4 loop: **Conceptual Diagnosis**.
+:::

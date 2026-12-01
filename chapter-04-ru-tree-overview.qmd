@@ -1,19 +1,25 @@
 ---
-title: "The Eight-Theme Map（八大主题地图）"
+title: "Stage 3 Synthesis: The Eight-Theme Map（第三阶收束：八大主题全景图）"
 ---
+
+::: {.callout-important title="Why the Map Appears Here—Not on Page 1（为什么全景图直到这里才出现？）"}
+Notice what just happened across Stage 3: we did **not** hand you eight parallel buckets to memorize. Instead, each domain language was **forced into existence by the concrete limit of the one before it**:  
+`Body` (physical base) → `Mind` (inner processing) → `Language` (shareable expression) → `Work` (execution & feedback) → `Relationship` (interpersonal arrangements) → `Society` (roles, markets & rules) → `Technology` (mediated scale) → `Value` (judgment & compass).  
+Now that you have heard every domain speak, zoom out to see the whole tree at once.
+:::
 
 ## Opening Problem
 
-What does the whole personal RU Tree look like?
+What does the complete personal RU Tree look like once all eight domain languages have grown?
 
-The tree has eight Themes arranged in four pairs:
+The eight Themes naturally interlock into four complementary tensions:
 
-- Body / Mind
-- Language / Work
-- Relationship / Society
-- Technology / Value
+- **Inner Runtime**: Body → Mind
+- **Expression to Action**: Language → Work
+- **People to Structure**: Relationship → Society
+- **Scale to Compass**: Technology → Value
 
-The pairs show strong connections, but each Theme remains independent. Body and Mind influence each other, but they do not speak the same language. Technology and Value constantly meet, but a technical function is not a value judgment.
+Each neighbor influences the next, yet each Theme keeps its own independent language. Body is not Mind. Language is not Work. Relationship is not Society. Technology is not Value.
 
 ![The Eight-Theme Map arranged in four complementary pairs](assets/diagrams/eight-theme-map.svg)
 
@@ -130,6 +136,14 @@ Body teaches the language of condition. Mind teaches the language of processing.
 
 When the domain language is familiar, reading becomes easier. The reader no longer fights every term. They can follow the causal chain.
 
+## Play for 2 Minutes: Watch Tension Force Every Stage to Grow
+
+Before moving into live practice, replay the entire **Seed → Tension → Growth** chain in 2 minutes. Start with zero structure and survive five escalating language traps—each trap snaps your current toolkit and unlocks the exact module that solves it.
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="growth-tension-simulator"></div>
+:::
+
 ## Chapter Output
 
 After this chapter, the reader should be able to ask eight placement questions:
@@ -146,4 +160,12 @@ Is this Value?
 ```
 
 The answer may be more than one. But one Theme usually speaks first.
+
+::: {.callout-important title="Stage 3 Closed Loop & Next Tension（第三阶闭环与生长边界）"}
+**What is already complete right now:**  
+You now hear all eight domain languages and can see the complete Eight-Theme Map without collapsing one domain into another.
+
+**The concrete tension that forces Stage 4 to grow:**  
+A map on a desk is clean; **real life is not.** Tomorrow morning, an article will throw a brand-new buzzword at you that isn't in any table—and an hour later, a real crisis will hit you as one tangled emotional knot (*"I can't focus, my teammate annoyed me, and AI makes my skills feel shaky"*). Knowing the eight languages passively is not enough; you need **live operational loops** to place unknown concepts and untangle messy knots under fire.
+:::
 

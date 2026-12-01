@@ -2,6 +2,10 @@
 title: "Diagnosing With the RU Tree（用 RU 树诊断问题）"
 ---
 
+::: {.callout-important title="Growth Tension from Chapter 13（生长张力：真实问题从来不是一个干净的词，而是一团乱麻）"}
+**Why this module had to appear:** Chapter 13 taught you how to place one incoming concept at a time. But real crises never announce themselves as neat vocabulary—they hit as fatigue, shame, procrastination, and friction all knotted together. You need a **diagnostic scalpel** to split Symptom, Structure, and Judgment before choosing an intervention.
+:::
+
 ## Opening Problem
 
 How can the RU Tree help when the reader is not learning a concept, but facing a messy problem?
@@ -175,3 +179,11 @@ First intervention:
 ```
 
 The reader does not need to solve everything at once. The first win is to stop solving the wrong problem.
+
+::: {.callout-important title="Stage 4 Closed Loop & Next Tension（第四阶闭环与生长边界）"}
+**What is already complete right now:**  
+You can now operate the RU Tree live under fire—placing brand-new concepts in six steps and untangling messy multi-domain knots into a single first intervention.
+
+**The concrete tension that forces Stage 5 to grow:**  
+Use this system for three months and a silent new enemy appears: **system rot（系统老化）**. Containers get overcrowded, early placements start feeling awkward, one overloaded word (*"stress"* or *"trust"*) quietly hides four different jobs, and two trendy terms do identical work. Without a renewal rhythm, a living language tree calcifies into a dusty museum.
+:::

@@ -2,6 +2,10 @@
 title: "Technology Toolbox（技术工具箱）"
 ---
 
+::: {.callout-important title="Growth Tension from Society（生长张力：看懂了社会规则，为什么工具和 AI 却在后台悄悄改写行动？）"}
+**Why this domain language had to appear next:** Society language revealed markets, rules, and platform ecologies—**but modern action is no longer bare-handed.** Software interfaces, data pipelines, automation scripts, and fluent AI models now sit between intention and outcome, scaling both leverage and silent failure. That tension forces **Technology** to grow out of Society.
+:::
+
 ## Opening Problem
 
 Why does a tool that promises clarity often create more confusion?

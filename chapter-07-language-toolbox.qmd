@@ -2,6 +2,10 @@
 title: "Language Toolbox（语言工具箱）"
 ---
 
+::: {.callout-important title="Growth Tension from Mind（生长张力：脑子里觉得「我懂了」，为什么一张嘴就糊成一团？）"}
+**Why this domain language had to appear next:** Mind language helped you observe attention, emotion, and mental models inside your head—**but inner clarity evaporates the moment you try to share, test, or instruct it.** Without crisp terms, definitions, diagnostic questions, claims, and prompts, thoughts stay private fog. That tension forces **Language** to grow out of Mind.
+:::
+
 ## Opening Problem
 
 Why can I understand something vaguely but fail to say it clearly?（为什么我模糊地懂了，却说不清楚？）

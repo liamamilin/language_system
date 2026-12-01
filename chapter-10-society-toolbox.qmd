@@ -2,6 +2,10 @@
 title: "Society Toolbox（社会工具箱）"
 ---
 
+::: {.callout-important title="Growth Tension from Relationship（生长张力：一对一沟通都没问题，为什么你还是被无形规则卡住？）"}
+**Why this domain language had to appear next:** Relationship language clarified 1-on-1 trust, boundaries, and roles—**yet it still cannot explain why your good work goes unseen, why salaries diverge from effort, or why platform algorithms and institutional rules override personal goodwill.** Interpersonal skill cannot name structural forces. That tension forces **Society** to grow out of Relationship.
+:::
+
 ## Opening Problem
 
 Why do personal problems often turn out to be social-position problems?

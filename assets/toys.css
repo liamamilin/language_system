@@ -353,3 +353,201 @@ body.quarto-dark {
   border-color: var(--toy-danger);
   color: var(--toy-danger);
 }
+
+/* Viral Contrast-Humor Quiz & Screenshot Poster Card */
+.ru-quiz-question {
+  font-size: 1.04rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--toy-text);
+  padding: 0.25rem 0;
+}
+
+.ru-quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.ru-quiz-opt {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  text-align: left;
+  width: 100%;
+  padding: 0.72rem 0.9rem;
+  border-radius: 10px;
+  border: 1.3px solid var(--toy-border);
+  background: var(--toy-bg-subtle);
+  color: var(--toy-text);
+  font-size: 0.9rem;
+  line-height: 1.45;
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.12s ease, background 0.15s ease;
+}
+
+.ru-quiz-opt:hover {
+  border-color: var(--toy-accent);
+  background: var(--toy-accent-bg);
+  transform: translateY(-1px);
+}
+
+.ru-quiz-letter {
+  flex: 0 0 auto;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  font-weight: 800;
+  background: var(--toy-accent-bg);
+  color: var(--toy-accent);
+}
+
+.ru-share-poster {
+  background: linear-gradient(145deg, #0f172a 0%, #1e293b 100%);
+  color: #f8fafc;
+  border: 1.5px solid rgba(56, 189, 248, 0.4);
+  border-radius: 14px;
+  padding: 1.4rem 1.45rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.28);
+}
+
+.ru-poster-tag {
+  display: inline-block;
+  width: fit-content;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.62rem;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.18);
+  color: #38bdf8;
+}
+
+.ru-poster-name {
+  font-size: 1.55rem;
+  font-weight: 800;
+  line-height: 1.22;
+  letter-spacing: -0.01em;
+  color: #ffffff;
+}
+
+.ru-poster-latin {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 0.88rem;
+  color: #94a3b8;
+  margin-top: -0.35rem;
+}
+
+.ru-poster-roast {
+  margin: 0.15rem 0;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: #e2e8f0;
+}
+
+.ru-poster-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 0.75rem 0.85rem;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.ru-poster-stats .ru-meter-head {
+  color: #cbd5e1;
+}
+
+.ru-poster-stats .ru-meter-track {
+  background: #334155;
+}
+
+.ru-poster-rx {
+  border-left: 4px solid #2dd4bf;
+  background: rgba(13, 148, 136, 0.16);
+  border-radius: 8px;
+  padding: 0.7rem 0.9rem;
+}
+
+.ru-poster-rx-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #2dd4bf;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25rem;
+}
+
+.ru-poster-rx-text {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #f1f5f9;
+  line-height: 1.5;
+}
+
+.ru-poster-foot {
+  font-size: 0.75rem;
+  color: #64748b;
+  text-align: right;
+  letter-spacing: 0.04em;
+}
+
+/* Dictionary vs Placed Brain Duel Cards */
+.ru-duel-card {
+  text-align: left;
+  padding: 0.85rem 0.95rem;
+  border-radius: 10px;
+  border: 1.5px solid var(--toy-border);
+  background: var(--toy-bg-subtle);
+  color: var(--toy-text);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  transition: all 0.15s ease;
+}
+
+.ru-duel-card:hover:not(:disabled) {
+  border-color: var(--toy-accent);
+  transform: translateY(-1px);
+}
+
+.ru-duel-card:disabled {
+  cursor: default;
+  opacity: 0.85;
+}
+
+.ru-duel-card.is-win {
+  border-color: var(--toy-success);
+  background: var(--toy-success-bg);
+  opacity: 1;
+}
+
+.ru-duel-card.is-trap {
+  border-color: var(--toy-amber);
+  background: var(--toy-amber-bg);
+  opacity: 1;
+}
+
+.ru-duel-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--toy-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.ru-duel-text {
+  font-size: 0.92rem;
+  line-height: 1.5;
+}

@@ -2,6 +2,10 @@
 title: "Value Toolbox（价值工具箱）"
 ---
 
+::: {.callout-important title="Growth Tension from Technology（生长张力：工具越跑越快，谁来决定我们到底该往哪儿跑？）"}
+**Why this final domain language had to appear:** Technology gave you leverage, speed, and automation—**which immediately exposes the ultimate danger: accelerating efficiently in the wrong direction.** A tool can tell you what is fast or fluent, never what is worth the opportunity cost, ethical under pressure, or meaningful in a human life. That final tension forces **Value** to complete the eight domain languages.
+:::
+
 ## Opening Problem
 
 Why is it so hard to decide what matters?

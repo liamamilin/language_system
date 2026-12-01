@@ -2,6 +2,10 @@
 title: "Maintaining and Training the System（维护与训练系统）"
 ---
 
+::: {.callout-important title="Growth Tension from Stage 4（生长张力：用久了之后，活系统为什么会悄悄变成博物馆？）"}
+**Why this final stage had to appear:** Stage 4 made the tree work in live placement and diagnosis. Yet over months of real life, success breeds drift—overcrowded containers, outdated placements, and overloaded words. Without light weekly/monthly renewal and clear Move/Split/Merge rules, your tree stops evolving and turns back into a static warehouse.
+:::
+
 ## Opening Problem
 
 How does the RU Tree stay alive after the book is finished?
@@ -145,3 +149,7 @@ By the end of this chapter, the reader has a maintenance rhythm:
 - concept movement, split, and merge rules.
 
 The RU Tree is complete enough to use and open enough to grow.
+
+::: {.callout-important title="Full Circle Back to The Seed（第五阶闭环：回到那颗种子）"}
+Every single stage grew out of one concrete tension—from the first floating word you couldn't call, to Subject Gain and RU (Stage 1), to the 4-layer address (Stage 2), to the eight causally unfolding domain languages (Stage 3), to live placement and diagnosis (Stage 4), and finally to lifelong drift renewal (Stage 5). Whenever life feels foggy again, return to the Seed's one question: **Which domain language would turn this into one callable sentence?**
+:::

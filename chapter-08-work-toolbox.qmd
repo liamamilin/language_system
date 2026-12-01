@@ -2,6 +2,10 @@
 title: "Work Toolbox（工作工具箱）"
 ---
 
+::: {.callout-important title="Growth Tension from Language（生长张力：话说得很清楚，为什么现实世界还是纹丝不动？）"}
+**Why this domain language had to appear next:** Language turned foggy thoughts into sharp claims and definitions—**yet a crisp sentence changes nothing in reality by itself.** People can write eloquent notes and still stall for weeks because an idea has not been broken into process goals, single action tasks, artifacts, and feedback loops. That tension forces **Work** to grow out of Language.
+:::
+
 ## Opening Problem
 
 Why does effort fail to become progress?（为什么努力没有变成进展？）

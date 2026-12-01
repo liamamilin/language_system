@@ -2,6 +2,10 @@
 title: "Body Toolbox（身体工具箱）"
 ---
 
+::: {.callout-important title="Growth Tension from Stage 2（生长张力：为什么第一棵长出的树必须是「身体」？）"}
+**Why this domain language had to appear first:** Stage 2 gave you the 4-layer address, yet the moment you try to name top-level Themes, **Domain Collapse（领域坍缩）** strikes—people call sleep debt *"laziness"* and nervous-system overload *"bad character."* Every higher thought runs on a physical machine. Until you can hear **Body** speak in energy, sleep, stress, and recovery, you will keep applying moral guilt to hardware deficits.
+:::
+
 ## Opening Problem
 
 Why do I feel unable to think, even when I know what to do?（为什么我明明知道该做什么，却没有能力去想、去做？）

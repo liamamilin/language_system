@@ -7,45 +7,43 @@ project:
 
 book:
   title: "Concepts Need a Place"
-  subtitle: "A Personal RU Tree for Reading, Thinking, and Action"
+  subtitle: "From One Seed to a Personal Language System（从一颗种子长出的个人语言安置系统）"
   author: "Lin Mi"
   date: today
-  description: "A practical book about concept placement: how to build a personal RU Tree, place concepts inside eight life domains, and turn reading into usable language."
+  description: "An organic, tension-driven guide to turning floating concepts into callable language—growing step by step from one core seed, paired with 2-minute interactive web toys."
   cover-image: assets/cover.svg
   favicon: assets/favicon.svg
   sidebar:
     style: docked
     search: true
-    collapse-level: 2
+    collapse-level: 1
   chapters:
     - index.qmd
     - chapter-00-foreword.qmd
-    - part: "Part 1: Method and Map"
+    - part: "Stage 1: Stop the Flood（第一阶：止住洪水）"
       chapters:
         - chapter-01-subject-gain-principle.qmd
         - chapter-02-referable-unit.qmd
+    - part: "Stage 2: Give Units an Address（第二阶：安上门牌）"
+      chapters:
         - chapter-03-four-layer-structure.qmd
-        - chapter-04-ru-tree-overview.qmd
-    - part: "Part 2: Body and Mind"
+    - part: "Stage 3: Hear the Domain Languages（第三阶：听懂领域语言）"
       chapters:
         - chapter-05-body-toolbox.qmd
         - chapter-06-mind-toolbox.qmd
-    - part: "Part 3: Language and Work"
-      chapters:
         - chapter-07-language-toolbox.qmd
         - chapter-08-work-toolbox.qmd
-    - part: "Part 4: Relationship and Society"
-      chapters:
         - chapter-09-relationship-toolbox.qmd
         - chapter-10-society-toolbox.qmd
-    - part: "Part 5: Technology and Value"
-      chapters:
         - chapter-11-technology-toolbox.qmd
         - chapter-12-value-toolbox.qmd
-    - part: "Part 6: Use and Training"
+        - chapter-04-ru-tree-overview.qmd
+    - part: "Stage 4: Under Live Fire（第四阶：进入真实火场）"
       chapters:
         - chapter-13-place-new-concept.qmd
         - chapter-14-diagnose-with-ru-tree.qmd
+    - part: "Stage 5: Keep the Tree Alive（第五阶：防止变成博物馆）"
+      chapters:
         - chapter-15-maintain-train-system.qmd
     - references.qmd
   appendices:

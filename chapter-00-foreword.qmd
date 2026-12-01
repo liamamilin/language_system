@@ -1,46 +1,43 @@
-# Foreword: Why Concepts Need a Place（为什么概念需要位置） {.unnumbered}
+# The Seed: Why Recognition Is Not Use（种子：为什么「认识」不等于「能用」） {.unnumbered}
 
-Large language models can produce an answer in seconds. Search engines can produce hundreds of sources. Social platforms can produce a river of terms, frameworks, and opinions. But none of them can answer the most personal question:
+## The One Fundamental Problem（唯一核心种子）
 
-> Does this concept have a stable place in my own system?
+Large language models can define any term in two seconds. Search engines can return ten thousand articles. Social feeds deliver a fresh "mental model" before breakfast every morning.
 
-If a concept has no place, more information does not help much. The concept enters, shines for a moment, and disappears. You may remember that it felt important, but you cannot call it when life asks for it.
+And yet, when real life presses on you, almost none of those words show up on time.
 
-This book begins from that problem.
+Why? Because **knowing what a word means in a dictionary is completely different from being able to call it in a sentence when you need it.**
 
-A concept needs more than a definition. It needs a **position**. It needs a domain language（领域语言）, a neighborhood, a boundary, a set of related actions, and a few sentences through which it can be used.
+Consider two people facing the exact same Friday night message from a coworker: *"Quick favor—can you review this tonight?"*
 
-For example, "boundary" is not just a word. Its primary position is Relationship. It often touches Body, Mind, Language, Work, and Value → Ethics. It can be misread as rejection, but it often functions as protection and clarity. Once placed, it becomes callable:
+- **Person A** recognizes the word *boundary*. They even liked three posts about it last week. Still, they feel a spike of guilt and think: *"If I say no, I'm being cold and unhelpful."* They say yes and resent it all weekend.
+- **Person B** has **placed** the concept. In two seconds, a callable sentence surfaces:
+  > *"This is not rejection; it is a boundary about what I can offer tonight. I can look at it Monday at 10 AM."*
 
-> "This is not rejection; it is a boundary about what I can offer."
+Notice what changed. Person B did not read a longer book, did not become a more ruthless person, and did not have a higher IQ. They simply had **one concept with a usable handle**—a clear sense of *what kind of thing this is, what it is not, and what sentence it unlocks.*
 
-That sentence is the point of the book.
+Everything in this book grows from this single driving force:
 
-The RU Tree is a structure for making such sentences possible. It has four layers:
+> **How do you turn a floating word you merely recognize into a callable unit that changes what you say and do?**
 
-- **Theme**: the large domain of life.
-- **Group**: a major family inside a Theme.
-- **Container**: the usable conceptual holder.
-- **Leaf**: the concrete concept, example, or case.
+## Play for 2 Minutes: Dictionary Brain vs. Placed Brain
 
-The eight Themes are:
+Before we invent a single rule or structure, play this 2-minute language duel. Five ordinary crises will hit you. Compare what happens when your brain reaches for a **floating word / moral label** versus a **placed callable sentence**.
 
-- Body / Mind
-- Language / Work
-- Relationship / Society
-- Technology / Value
+::: {.content-visible when-format="html"}
+<div data-ru-toy="seed-callable-duel"></div>
+:::
 
-The pairs matter, but the Themes remain separate. Body is not Mind. Language is not Work. Relationship is not Society. Technology is not Value. Each domain talks about the world differently, and reading becomes easier when the reader hears that difference.
+## Current Closed Loop & The Next Tension（当前闭环与下一步推演）
 
-This is not a book of knowledge accumulation. Knowledge appears here only when it helps placement. A list is useful only if it helps the reader locate, distinguish, connect, and call a concept.
+::: {.callout-important title="Growth Boundary（生长边界：此刻你已经掌握什么，又撞上了什么墙？）"}
+**What is already complete right now:**  
+You can now spot the difference between *recognizing a word* and *calling a sentence that changes action*. You don't need any complex theory to notice when a vague moral label (*"I'm lazy"*, *"I'm bad at this"*, *"they're selfish"*) is hijacking a real situation.
 
-I suggest reading in this order:
+**The concrete tension that forces Stage 1 to grow:**  
+Suppose you say, *"Great! From today on, I will give every useful concept a stable place and a callable sentence."*  
+Within 48 hours, you hit a brick wall: **the internet throws 500 smart-sounding concepts at you every week.** If you try to place every interesting word you meet, your personal system turns into a cluttered warehouse—and a warehouse is just as uncallable as chaos. Worse, half the words you try to store (like *"stress"* or *"better"*) are too slippery to pin down as a single usable thing.
 
-1. Read Part 1 to understand the method.
-2. Read any Theme Toolbox that matches a current life problem.
-3. Use Part 6 to place new concepts and diagnose messy problems.
-4. Return to the appendices when you need tables, cards, drills, or pressure tests.
-
-The goal is not to know more words. The goal is to become the kind of reader who can ask:
-
-> What kind of thing is this, where does it belong, and what can I now say or do because I placed it?
+**Question to carry into Stage 1:**  
+*How do we stop the flood at the door—and what makes a fuzzy word sharp enough to be placed at all?*
+:::

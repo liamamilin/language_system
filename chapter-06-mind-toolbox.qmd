@@ -2,6 +2,10 @@
 title: "Mind Toolbox（心智工具箱）"
 ---
 
+::: {.callout-important title="Growth Tension from Body（生长张力：身体吃饱睡好后，为什么人还是会卡死和内耗？）"}
+**Why this domain language had to appear next:** Body language stopped you from blaming sleep debt on character. Yet a new wall immediately appears: **even on a well-rested morning, you still lose focus, spiral in anxiety, fall for biases, or freeze under a limiting self-story.** Physical capacity alone cannot explain attention, framing, emotion, or belief. That tension forces **Mind** to grow out of Body.
+:::
+
 ## Opening Problem
 
 Why does my inner state keep changing what I notice, feel, decide, and do?（为什么我的内在状态总是在改变我注意什么、感受什么、决定什么、做什么？）

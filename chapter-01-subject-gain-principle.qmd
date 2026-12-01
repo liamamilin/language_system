@@ -2,6 +2,10 @@
 title: "Subject Gain Principle（主体增益原则）"
 ---
 
+::: {.callout-important title="Growth Tension from The Seed（生长张力：种子遇到了什么墙？）"}
+**Why this concept had to appear:** Once you try to turn floating words into callable units, you immediately hit **concept overload（概念洪水）**. Every feed, book, and AI chat hands you dozens of clever-sounding terms a day. If every interesting word enters your personal system, your system turns into a warehouse—and a warehouse is just as uncallable as chaos. You need a bouncer at the door before you store anything.
+:::
+
 ## Opening Problem
 
 What makes a concept worth entering your personal system?
@@ -120,4 +124,8 @@ Which repeated problem does it clarify?
 What sentence or action does it make possible?
 Should it enter the core tree, stay temporary, or remain external?
 ```
+
+::: {.callout-note title="Next Tension（继续推进：门卫拦住了洪水，但留下的词依然滑溜）"}
+Even after Subject Gain blocks the noise, look closely at the words that *pass* the gate: *"stress"*, *"better"*, *"focus"*, *"fairness"*. They clearly matter—yet you still cannot point to them as **one stable thing** because each word morphs depending on context. That tension forces our second Stage 1 building block: **the Referable Unit (RU)**.
+:::
 

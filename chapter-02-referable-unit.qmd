@@ -2,9 +2,13 @@
 title: "Referable Unit（可指称单位）"
 ---
 
+::: {.callout-important title="Growth Tension from Chapter 1（生长张力：通过门卫的词为什么还是抓不住？）"}
+**Why this concept had to appear:** Subject Gain stopped the flood of trendy jargon—but even useful words like *"stress"*, *"better"*, or *"lazy"* are too slippery to place. One word can mean four completely different things in four situations. Before you can build any map, you need to forge a fuzzy word into **one crisp, pointable unit**.
+:::
+
 ## Opening Problem
 
-What exactly is being placed in the tree?
+What exactly is being placed in your personal system?
 
 The RU Tree does not place every word. It places units that can be referred to, discussed, classified, connected, and used. These units are called **RU: Referable Unit（可指称单位）**.
 
@@ -43,11 +47,11 @@ Weak: "better."
 
 Stronger: "quality standard（质量标准）."
 
-### Can It Be Classified?
+### Can It Be Grouped?
 
-The unit should be placeable inside a Theme, Group, and Container.
+The unit should have a clear home neighborhood rather than floating everywhere at once.
 
-Example: "quality standard" belongs first to Value → Standard.
+Example: "quality standard" clearly speaks the language of judgment and standards, not physical fatigue.
 
 ### Can It Hold Examples?
 
@@ -134,11 +138,19 @@ After this chapter, the reader should be able to test a candidate RU:
 ```text
 Candidate RU:
 Can I point to it?
-Can I classify it?
+Can I group it?
 Can it hold examples?
 Can it connect?
 Does it serve Subject Gain?
 What is its primary position?
 What is its associated language?
 ```
+
+::: {.callout-important title="Stage 1 Closed Loop & Next Tension（第一阶闭环与生长边界）"}
+**What is already complete right now:**  
+You can now stop concept flooding with **Subject Gain** and mint crisp, testable **RUs** complete with verbs and callable sentences. Even with *only* Stage 1, your notes stop being a graveyard of buzzwords.
+
+**The concrete tension that forces Stage 2 to grow:**  
+Collect 40 clean RUs and keep them in a flat list or a single folder. Within two weeks, **a flat list collapses under pressure**: broad labels (*"judgment"*) are too vague to guide action, while concrete moments (*"the weekend I lost by saying yes"*) are too specific to reuse next month. You need a zoomable address system that connects broad worlds to concrete moments—without turning into a 10-level bureaucracy.
+:::
 

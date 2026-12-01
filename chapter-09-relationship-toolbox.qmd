@@ -2,6 +2,10 @@
 title: "Relationship Toolbox（关系工具箱）"
 ---
 
+::: {.callout-important title="Growth Tension from Work（生长张力：独自执行很顺畅，为什么一跟人合作就处处碰壁？）"}
+**Why this domain language had to appear next:** Work language made solo execution legible—**and then another human walked into the room.** Suddenly tasks collide with unspoken expectations, crossed boundaries, broken trust, and role confusion. Managing people like solo to-do items breaks both the work and the bond. That tension forces **Relationship** to grow out of Work.
+:::
+
 ## Opening Problem
 
 Why do relationships become confusing even when everyone seems reasonable?
