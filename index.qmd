@@ -2,39 +2,37 @@
 title: "Concepts Need a Place（概念需要位置）"
 subtitle: "From One Seed to a Personal Language System"
 author: "Lin Mi"
-description: "Why recognizing a concept is not the same as being able to call it—and how a personal language system grows organically out of one tension at a time."
+description: "An organic, Cognitive-First language guide to turning passive English concepts into callable domain language—growing step by step from one core seed."
 lang: en
 ---
 
-You already know hundreds of sharp words: *burnout, boundary, cognitive load, opportunity cost, feedback loop, sleep debt*.
+You already recognize hundreds of sharp English words and phrases: *sleep debt, working memory, attention residue, claim, single action task, time boundary, platform rule, opportunity cost*.
 
-You nod when you read them. You highlight them. You save them into a folder you will never open again.
+You nod when you read them. You highlight them. You save them into a vocabulary list you never open again.
 
-Then Tuesday afternoon arrives, your head feels heavy, your project stalls, and the only sentence that actually comes out of your mouth is:
+Then you try to read a dense English essay—or express a real situation in English—and you still pause to decode terms word by word, or fall back on the same four blunt words: *"tired"*, *"busy"*, *"confused"*, *"important"*.
 
-> *"I'm just lazy."* or *"I'm overwhelmed."*
-
-That gap is the **single seed（唯一核心种子）** of this entire book:
+That gap is the **single seed（唯一核心种子）** of this entire language book:
 
 > **Recognition is not callability（识别不等于可调用）.**  
-> You know the word, yet you still cannot say the sentence that changes what you do.
+> Recognizing a word in a dictionary is completely different from owning its place, its orbiting verbs, and the exact sentence it unlocks.
 
 ## Before We Begin: Take the 60-Second Self-Check
 
-Don't look at any framework or table of contents yet. Play this 60-second minimalist test first to see how your brain currently stores—and accidentally misplaces—the concepts you collect.
+Don't look at any taxonomy or table of contents yet. Play this 60-second minimalist test first to see how your brain currently stores—and accidentally strands—the concepts you collect.
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="viral-concept-hoarder-quiz"></div>
 :::
 
-## Why This Book Does Not Show You a Map Upfront
+## How This Language Book Grows
 
-Most books about thinking hand you a giant taxonomy on page 1 and ask you to memorize it. That fails for the exact same reason saving 500 articles fails: **a structure you didn't feel the need for will never become callable under pressure.**
+Most vocabulary or thinking books hand you a giant classified list on page 1 and expect you to memorize it. That fails for the same reason saving 500 articles fails: **a linguistic structure you never felt the need for will never become callable when you read or speak.**
 
-Instead, this book grows organically through **Seed → Tension → Growth（种子 → 张力 → 生长）**:
+Instead, this book follows **Cognitive-First（认知优先）** and **Seed → Tension → Growth（种子 → 张力 → 生长）**:
 
-- We start with **one problem**—a word that floats instead of working.
-- We do **not** spoil later concepts before you hit the wall that forces them to exist.
-- Every time the current stage breaks against real life, that exact **tension（张力）** forces only **1–2 new ideas** to grow—and you can test them immediately in **2-minute interactive web toys**.
+- We start from **one concrete language gap**—words you recognize passively but cannot call smoothly.
+- Every time the current stage hits a real linguistic wall, that exact **tension（张力）** forces only **1–2 new mechanisms** to grow.
+- You build the **semantic model first**, compress it into stable **Referable Units (RUs)** + orbiting **Associated Language (verbs & adjectives)**, and test transfer immediately in **2-minute interactive web toys**.
 
 Turn the page to plant **The Seed**.

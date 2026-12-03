@@ -2,154 +2,92 @@
 title: "Maintaining and Training the System（维护与训练系统）"
 ---
 
-::: {.callout-important title="Growth Tension from Stage 4（生长张力：用久了之后，活系统为什么会悄悄变成博物馆？）"}
-**Why this final stage had to appear:** Stage 4 made the tree work in live placement and diagnosis. Yet over months of real life, success breeds drift—overcrowded containers, outdated placements, and overloaded words. Without light weekly/monthly renewal and clear Move/Split/Merge rules, your tree stops evolving and turns back into a static warehouse.
+::: {.callout-important title="Growth Tension from Stage 4（生长张力：用久了之后，活语言树为什么会悄悄僵化成博物馆？）"}
+**Why this final stage had to appear:** Stage 4 made the RU Tree work live under fire. Yet over months of real reading and speaking, success breeds **drift（漂移）**—containers bloat, early placements turn awkward, and synonym buzzwords pile up. Without a light maintenance rhythm and explicit **Move / Split / Merge** rules, a living personal language system turns back into a static warehouse.
 :::
 
-## Opening Problem
+## Starting From a Real Language Bottleneck（从真实语言卡点出发）
 
-How does the RU Tree stay alive after the book is finished?
+Every note-taking or vocabulary system fails in one of two ways:
+- **Too loose**: you stop placing new terms, so words float again and you fall back on *"tired / busy / good."*
+- **Too heavy**: you spend Sunday afternoons polishing folders instead of reading, writing, and speaking.
 
-A personal knowledge system fails when it becomes a museum（博物馆）. The RU Tree should not become a static list of concepts. It should remain a living placement practice: concepts enter, move, connect, split, merge, and become easier to use.
+Maintenance is not clerical housekeeping—it is **keeping your active vocabulary lean, accurate, and fast to call.**
 
-Maintenance is not clerical work. It is how the reader keeps language usable.
+## The Two Light Rhythms（周练 + 月检：轻盈保活）
 
-## The Maintenance Principle
+### Weekly 10-Minute Placement Drill（每周 10 分钟三件套）
 
-The system should be light enough to use and stable enough to trust.
+Once a week, pick just **three real inputs** from your actual week:
+1. One new English term from reading or podcasts;
+2. One recurring blurry phrase you caught yourself saying;
+3. One sharp English sentence whose phrasing you want to make callable.
 
-If it is too light, concepts float again. If it is too heavy, the reader stops using it. The right system has three routines:
-
-1. **Capture**: notice new concepts and problems.
-2. **Place**: assign primary and associated positions.
-3. **Review**: revise positions when use reveals a better structure.
-
-## Weekly Practice
-
-Once a week, choose three items:
-
-- one new concept;
-- one recurring problem;
-- one sentence from a book, conversation, article, or project.
-
-For each item, write:
-
+For each, write one four-line check:
 ```text
-What is this about?
-Which Theme speaks first?
-Which Group holds it?
-Which Container makes it usable?
-What sentence can I now say more clearly?
+Term / Phrase:
+Primary Position (Theme → Group → Container):
+Orbiting Verbs / Adjectives (Associated Language):
+One Callable Sentence:
 ```
 
-This practice keeps reading tied to language rather than memorization.
+### Monthly Drift Audit（每月一次三类漂移检查）
 
-## Monthly Review
-
-Once a month, review the tree for three kinds of drift（漂移）:
-
-- **Overcrowding**: too many concepts are placed under one Container.
-- **Misplacement**: a concept is used often but feels awkward in its current position.
-- **Missing container**: repeated concepts need a new Container.
-
-Do not redesign the whole tree every month. Change only what repeated use has exposed.
+Once a month, scan your tree for **three concrete signs of drift**—and edit *only* what real use exposed:
+- **Overcrowding（容器爆满）**: One Container holds 15+ unrelated Leaves and has become vague.
+- **Misplacement（位置别扭）**: A concept keeps getting used inside a different domain's causal chain than where you first parked it.
+- **Duplicate synonyms（同义冗余）**: Two fashionable terms are doing the exact same work with identical sentences.
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch15-drift-maintenance-sim"></div>
 :::
 
-## Training Through Sentences
+## Sentence Upgrade Training（核心训练：把模糊句改写成可调用英文）
 
-The system becomes real when it changes the sentences the reader can say.
+The true benchmark of a personal language system is never how neat your notes look—it is **how your live English sentences change**:
 
-Weak sentence:
+| Blurry Default Sentence | Trained RU-Tree English Sentence |
+|---|---|
+| *"I am completely overwhelmed."* | *"My **sleep debt** (`Body`) drained my **mental energy**, my **project** lacks a **single action task** (`Work`), and I haven't set a clear **priority** (`Value`)."* |
+| *"People are disappointing."* | *"We blurred **coordination** (`Cooperation`), an unstated **time boundary** (`Boundary`), and incomplete **trust repair** (`Trust`) into one vague verdict."* |
+| *"AI is changing everything."* | *"A **language model** (`Technology`) accelerates drafting, yet **evidence** (`Language`), **labor-market** positioning (`Society`), and **responsibility** (`Value`) remain distinct."* |
 
-> “I am overwhelmed.”
+## Three Structural Renewal Operations（移动 / 拆分 / 合并三法则）
 
-Trained sentence:
+Keep the eight top-level Themes stable, and evolve Containers cleanly with three operations:
 
-> “My Body has low energy, my Work has undefined next actions, and my Value system is treating everything as equally important.”
+### 1. Move（移动）
 
-Weak sentence:
+Move a concept when repeated real-world use shows its **causal chain** reads cleaner from another domain.
+- *Example*: You first placed `confidence` under `Value` because it sounds admirable—yet every real sentence you write about it involves `feedback`, `practice`, and `self-narrative`. Move its Primary Position to `Mind`, keeping `Work` and `Value` as Associated Positions.
 
-> “People are disappointing.”
+### 2. Split（拆分）
 
-Trained sentence:
+Split one overloaded word when it secretly hides multiple distinct Containers and verbs.
+- *Example*: Split raw `"stress"` into `Body → Stress Response`, `Mind → Negative Emotion`, `Work → Workload`, and `Society → Role Demand`. Split raw `"trust"` into `Reliability`, `Emotional Safety`, and `Trust Repair`.
+- *Boundary*: Split **only** when the split produces genuinely different sentences and actions—never to look clever.
 
-> “I am mixing trust repair, boundary, and relational role into one emotional judgment.”
+### 3. Merge（合并）
 
-Weak sentence:
-
-> “AI is changing everything.”
-
-Trained sentence:
-
-> “AI changes the workflow, the labor market, the skill standard, and the value question of what human judgment should govern.”
-
-Training does not make life cold. It makes life more legible（更可读）.
-
-## When to Move a Concept
-
-Move a concept when:
-
-- the current position does not help you use it;
-- the concept repeatedly appears in another domain’s language;
-- the causal chain becomes clearer from another position;
-- the concept was placed by association, not function;
-- the same misreading keeps happening.
-
-Example:
-
-If “confidence” was placed under Value because it feels important, but every real use involves attention, emotion, action readiness, and feedback, it may belong first to Mind, with Work and Value as associated positions.
-
-## When to Split a Concept
-
-Split a concept when one word hides several different containers.
-
-Examples:
-
-- “Stress” may split into Body load, Mind appraisal（评估）, Work pressure, and Society role demand.
-- “Productivity” may split into Work output, Technology workflow, Body energy, and Value priority.
-- “Trust” may split into reliability, emotional safety, evidence, and repair.
-
-Splitting is useful only when it improves use. Do not split concepts to look sophisticated.
-
-## When to Merge a Concept
-
-Merge concepts when two names repeatedly do the same job.
-
-Ask:
-
-- Do they solve different problems?
-- Do they belong to different Groups?
-- Do they produce different sentences?
-- Do they lead to different action?
-
-If not, merge them or keep one as a synonym（同义表达）.
+Merge two terms when they sit in the same Group, solve the same distinction, and generate the same sentences. Keep the sharper English term as the Container and tuck the other inside as a Leaf synonym.
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch15-split-merge-router"></div>
 :::
 
-## The Final Habit
+## Variants & Counterexamples（变式与反例检验）
 
-Whenever a sentence feels vague, ask:
+1. **Variant（变式）**: You realize your personal tree has both `deep focus` and `uninterrupted concentration` as separate Containers under `Mind → Attention`. Which renewal operation applies?
+   - *Check*: **Merge** them under `Mind → Attention → Focus`, keeping both as Leaf RUs so your tree stays lean.
+2. **Counterexample（反例）**: You feel bored with your notes and decide to invent a 9th top-level Theme called `Time` and reorganize all 8 chapters. Good maintenance?
+   - *Check*: **No.** Redesigning the trunk out of boredom breaks callability. `Time` already lives precisely where it functions: `Work → Plan → Timeline`, `Relationship → Boundary → Time Boundary`, and `Value → Cost → Time Cost`.
 
-> Which domain language would make this readable?
+## Chapter Output（本章输出）
 
-This is the core habit of the book. The reader is not collecting knowledge. The reader is training the ability to place meaning.
+Whenever a paragraph feels foggy or a vague word slips out, return to the one habit this entire book built:
 
-## Chapter Output
-
-By the end of this chapter, the reader has a maintenance rhythm:
-
-- weekly placement practice;
-- monthly structure review;
-- sentence training;
-- concept movement, split, and merge rules.
-
-The RU Tree is complete enough to use and open enough to grow.
+> **Which domain language, spine RU, and orbiting verb would make this crystal clear in one sentence?**
 
 ::: {.callout-important title="Full Circle Back to The Seed（第五阶闭环：回到那颗种子）"}
-Every single stage grew out of one concrete tension—from the first floating word you couldn't call, to Subject Gain and RU (Stage 1), to the 4-layer address (Stage 2), to the eight causally unfolding domain languages (Stage 3), to live placement and diagnosis (Stage 4), and finally to lifelong drift renewal (Stage 5). Whenever life feels foggy again, return to the Seed's one question: **Which domain language would turn this into one callable sentence?**
+Every single stage grew out of one concrete language tension—from the first floating word you couldn't call (**The Seed**), to **Subject Gain & RU + Associated Language** (Stage 1), to the **4-layer zoom address** (Stage 2), to the **eight causally unfolding domain languages** (Stage 3), to **live placement & multi-domain diagnosis** (Stage 4), and finally to **Move / Split / Merge renewal** (Stage 5). Keep the tree lean, keep calling the sentences, and let the language stay alive.
 :::

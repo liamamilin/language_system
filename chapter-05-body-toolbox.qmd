@@ -2,441 +2,396 @@
 title: "Body Toolbox（身体工具箱）"
 ---
 
-::: {.callout-important title="Growth Tension from Stage 2（生长张力：为什么第一棵长出的树必须是「身体」？）"}
-**Why this domain language had to appear first:** Stage 2 gave you the 4-layer address, yet the moment you try to name top-level Themes, **Domain Collapse（领域坍缩）** strikes—people call sleep debt *"laziness"* and nervous-system overload *"bad character."* Every higher thought runs on a physical machine. Until you can hear **Body** speak in energy, sleep, stress, and recovery, you will keep applying moral guilt to hardware deficits.
+::: {.callout-important title="Growth Tension from Stage 2（生长张力：为什么第一套要精修的领域语言是 Body？）"}
+**Why this domain language comes first:** Stage 2 gave you the 4-layer address (`Theme → Group → Container → Leaf`). Yet the moment you try to read or speak in English about everyday physical states, blunt words like *"tired"*, *"bad"*, or *"lazy"* collapse completely different realities into one foggy label. Before you can talk cleanly about thinking or work, you need the **Body domain language**—not textbook physiology, but the exact English RUs, native collocations, and everyday-idiom-to-RU ladders that name capacity, recovery, signals, and physical limits.
 :::
 
-## Opening Problem
+## Starting From a Real Language Bottleneck（从真实语言卡点出发）
 
-Why do I feel unable to think, even when I know what to do?（为什么我明明知道该做什么，却没有能力去想、去做？）
+Compare three ways of describing the exact same Tuesday afternoon in English:
 
-This is the first problem Body helps us name. A person may say, "I am lazy," "I am unfocused," or "I have no discipline." But the real issue may be lower than motivation. It may be sleep debt（睡眠负债）, low mental energy（脑力不足）, chronic stress response（长期压力反应）, physical fatigue（身体疲劳）, dehydration（水分不足）, or a pain signal（疼痛信号） that has been ignored for too long.
+- **240p Blunt English**: *"I am very tired today and I feel bad, so I can't work."*
+- **Everyday Idiomatic English**: *"I'm running on fumes—my brain is totally fried after five back-to-back calls."*
+- **Domain-Precise RU English**: *"Two nights of **fragmented sleep** built up **sleep debt**, **draining** my **cognitive stamina**. By 4 PM, **decision fatigue** **set in** and **lowered** my **sensory threshold**."*
 
-Body is the operating base of the personal system.（身体是个人系统的运行底盘。）It is not a medical textbook, and it is not a fitness manual. In this book, Body means the domain language（领域语言） you need in order to notice, name, and regulate the physical conditions that support thinking, work, relationship, learning, and creation.
+Notice what a great language book does here: it does **not** replace natural idioms (*running on fumes, brain is fried*) with robotic textbook sentences (*"My physical energy is low"*). Instead, it connects **everyday idioms** to **placed RUs** and **exact native collocations** (`sleep debt` + `build up / repay`; `decision fatigue` + `set in`; `sensory threshold` + `lower`).
 
-::: {.callout-note title="Scope & Boundary"}
-This chapter helps with naming and placement, not diagnosis or treatment. Sudden, severe, persistent, or worsening symptoms（突发、严重、持续或恶化的症状） call for professional medical judgment.
-:::
+- **Object of Study（语言研究对象）**: The English vocabulary of physical operating conditions—capacity & pacing, sleep restoration, nutrition & hydration, daily movement & training, health status & symptoms, somatic signals & sensory thresholds, physiological stress, and fatigue/pain.
+- **Validity Boundary（成立条件与边界）**: Body language names **physical conditions and signals for reading and expression**, never clinical diagnosis or medical treatment. Persistent, severe, sudden, or worsening symptoms belong to professional medical evaluation.
 
-The sentence "I feel bad today" is too vague to guide action. Body turns it into more usable sentences:
+## Building the Semantic Model First（先建语义模型，再看 8 个分组）
 
-- My mental energy is low because my sleep quality was poor.（我脑力低，因为睡眠质量差。）
-- My stress response is activated, so I should regulate before deciding.（我的压力反应被激活，所以做决定前要先调节。）
-- This is physical fatigue, not a motivation problem.（这是身体疲劳，不是动机问题。）
-- This pain signal is telling me to stop and inspect.（这个疼痛信号在提醒我停下来检查。）
+Every Body word you encounter in English falls into **two coupled semantic halves**:
 
-The goal is not to collect body knowledge. The goal is to make body states more readable and more callable（让身体状态更可读、更可调用）.
-
-## Domain Language
-
-Body talks about the world through state, energy, recovery, signal, and limit.（Body 用状态、能量、恢复、信号和限制来谈论世界。）
-
-When Body language is weak, the reader tends to use moral language for physical problems:
-
-- "I am lazy" instead of "my physical energy is low."
-- "I am stupid today" instead of "my mental energy is depleted."
-- "I am overreacting" instead of "my stress response is activated."
-- "I should push through" instead of "this pain signal needs attention."
-
-Body language does not remove responsibility. It makes responsibility more precise. If the problem is sleep debt, the next action is different from the action for a vague lack of discipline. If the problem is dehydration, the answer is not a new productivity system. If the problem is chronic stress, the answer is not simply "try harder."
-
-Body gives the reader a vocabulary for physical causality（身体因果）:
+1. **Supply & Pacing Vocabulary（供给与配速词汇）**: How physical capacity is generated, spent, paced, and replenished—**Energy**, **Sleep**, **Diet**, and **Movement**.
+2. **Signal & Limit Vocabulary（信号与限位词汇）**: How the body reports its operating status and warns before overload—**Health**, **Sensation**, **Stress**, and **Fatigue & Pain**.
 
 ```text
-sleep quality → mental energy → attention stability → task execution
-（睡眠质量 → 脑力 → 注意稳定性 → 任务执行）
-
-stress response → window of tolerance → conflict behavior
-（压力反应 → 耐受窗口 → 冲突行为）
-
-nutrition / hydration → physical state → mood and focus
-（营养 / 水分 → 身体状态 → 情绪和专注）
+[Supply & Pacing RUs]                    [Signal & Limit RUs]
+Sleep + Diet + Movement ──► Energy ──► Operating Capacity
+                                              │
+          Adjustment / Recovery ◄── Health + Sensation + Stress + Fatigue & Pain
 ```
 
-Once this language is familiar, the reader can follow arguments about body states without decoding every term. That is the point of this chapter.
+**Mechanism vs. Convention（语义机制 vs 命名约定）**:
+Separating *supply/pacing* from *signal/limit* is a real semantic distinction—confusing *sleep debt* (supply deficit) with *laziness* (moral label) breaks meaning. Dividing those two halves into **8 Groups** is a practical **memory convention（人为约定）** designed for fast recall while reading or speaking.
 
-## Group Map
+| Semantic Half | Group | What Confusion It Resolves | Core Question in Body Language |
+|---|---|---|---|
+| Supply & Pacing | Energy（精力） | Collapsing sore legs, fried brain, and scattered tabs into *"tired"* | Is physical tank, mental tank, or pacing failing? |
+| Supply & Pacing | Sleep（睡眠） | Confusing hours in bed with restorative depth and cumulative debt | Was sleep restorative, or is debt mounting? |
+| Supply & Pacing | Diet（饮食） | Moralizing food (*"good/bad"*) instead of naming functional input | Is nutrition or hydration destabilizing state? |
+| Supply & Pacing | Movement（运动） | Treating 60-min workouts as the only valid movement | Is daily baseline activity maintained? |
+| Signal & Limit | Health（健康） | Mixing ordinary run-down days with persistent clinical symptoms | Is this normal fluctuation or a symptom? |
+| Signal & Limit | Sensation（感官） | Blaming a "louder room" when fatigue lowered your threshold | Did the stimulus change, or my threshold? |
+| Signal & Limit | Stress（压力） | Treating automatic bodily alarm as purely cognitive worry | Is my nervous system inside its window? |
+| Signal & Limit | Fatigue & Pain（疲劳与疼痛） | Confusing normal post-load soreness with localized warning pain | Is this normal recovery or a pain signal? |
 
-Body has eight Groups. They are not eight topics to memorize. They are eight ways the body talks to the rest of the personal system.
+## Core Containers, Exact Collocations & Register Ladders（核心容器、地道搭配与语域阶梯）
 
-| Group | What It Names | Typical Question |
-|---|---|---|
-| Energy（精力） | available capacity for action and cognition（行动和认知的可用容量） | Do I have the energy this task requires? |
-| Sleep（睡眠） | recovery through sleep and sleep rhythm（通过睡眠和节律恢复） | Did I actually recover? |
-| Diet（饮食） | energy input and material support（能量输入与身体材料支持） | Is my input supporting my state? |
-| Movement（运动） | activity, training, and physical maintenance（活动、训练与身体维护） | Is my body being maintained? |
-| Health（健康） | monitoring, prevention, and illness signals（监测、预防与疾病信号） | Is this a state change or a symptom? |
-| Sensation（感官） | body signals and sensory thresholds（身体信号与感官阈值） | What is my body telling me? |
-| Stress（压力） | stress activation and regulation（压力激活与调节） | Is my system inside or outside its tolerance range? |
-| Fatigue & Pain（疲劳与疼痛） | warning signals and recovery needs（警告信号与恢复需求） | Should I continue, recover, or inspect? |
-
-## Core Containers
-
-The following containers are not a complete body encyclopedia. They are stable handles（稳定抓手） for reading body states. Some containers are explained in full; others are kept brief when a smaller handle is enough.
+> **Collocation Rule（搭配铁律）**: Never memorize a flat list of nouns on one line and verbs on another—English does **not** allow arbitrary cross-pairing (native speakers say *build stamina* and *decision fatigue sets in*, never *expend vitality* or *do stamina*). Below, every Leaf RU is locked directly to its **verified native collocations**.
 
 ### Energy
 
-Energy talks about capacity, cost, recovery, and pacing. It asks: what can this body do now, what will the action cost, and what kind of recovery does the system need?
+**Why one word *"tired"* breaks down（概念生成现场）**:
+Consider three completely different afternoons that learners all call *"I'm tired"*:
+1. You just ran 10 km—your legs feel like lead, yet you can still read a dense essay with total clarity (**Physical tank empty, Mental tank full**).
+2. You sat in a chair all day through five back-to-back architecture reviews—your legs are fine, yet you can't even choose what to eat for dinner (**Physical tank full, Mental tank empty → Decision Fatigue**).
+3. You slept 8 hours and feel fresh at 9 AM, yet 15 open Slack/browser tabs keep snapping your focus (**Both Body tanks full → this is `Mind → Attention`, NOT `Body → Energy`!**).
+
+That three-way contrast forces **Energy** to split into three crisp Containers: **Physical Energy**, **Mental Energy**, and **Energy Pacing**.
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch05-energy-three-tank"></div>
+:::
 
 #### Physical Energy
 
-**Primary position:** Body → Energy → Physical Energy
+- **Primary position**: `Body → Energy → Physical Energy`
+- **Distinction**: Usable bodily fuel for walking, lifting, commuting, and physical endurance—distinct from *desire* (`Mind → Motivation`).
+- **Associated positions**: `Body → Movement → Exercise`; `Body → Fatigue & Pain → Physical Fatigue`; `Value → Cost → Energy Cost`
+- **Common misplacement**: Saying *"I'm lazy"* or *"I lack willpower"* when the physical tank is simply empty.
 
-Physical Energy is the capacity for physical action: walking, commuting, cleaning, exercising, standing, and doing work that requires the body.
-
-It solves the problem of confusing "I do not want to move" with "my body does not have enough usable energy."（它解决的是把“不想动”和“身体可用能量不足”混在一起的问题。）
-
-It can hold RU such as stamina, vitality, strength level, and endurance capacity.
-
-**Common misplacement:** Physical Energy is often misplaced under Mind → Motivation. The person thinks the problem is desire, when the real problem is capacity. That misplacement leads to self-blame instead of recovery, food, rest, or gradual training.
-
-**Associated positions:** Body → Movement → Exercise; Body → Fatigue & Pain → Physical Fatigue; Value → Cost → Energy Cost.
-
-**Associated language:** restore, deplete, conserve, expend; high, low, stable, fluctuating.
-
-**Use sentences:**
-
-- My physical energy is low today.
-- This task has a high physical energy cost.（这个任务的体力成本很高。）
-- I need to restore physical energy before I push harder.
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `stamina` | `build / lack / run out of` · `physical, lasting` | *"A month of steady walks helped me **build** **stamina** for long travel days."* |
+| `energy reserves` | `tap into / dip into / run low on / replenish` | *"By Friday afternoon I'm **running low on** **energy reserves**."* |
+| `endurance` | `test / boost / sustain` · `aerobic, muscular` | *"That uphill hike really **tested** my **endurance**."* |
+| `physical slump` | `hit / pull out of` · `midday, sudden` | *"I **hit** a **physical slump** right after commuting in the heat."* |
 
 #### Mental Energy
 
-**Primary position:** Body → Energy → Mental Energy
+- **Primary position**: `Body → Energy → Mental Energy`
+- **Distinction**: The bodily fuel supporting sustained thinking and judgment—distinct from `Mind → Attention` (which aims the spotlight) and `Mind → Working Memory` (scratchpad slots). *Quick test*: if closing 14 tabs fixes it immediately, it was `Attention`; if even a quiet room leaves your brain heavy and indecisive, it is `Mental Energy`.
+- **Associated positions**: `Body → Sleep → Sleep Debt`; `Mind → Attention → Focus`; `Work → Task → Single Action Task`
+- **Common misplacement**: Calling a fuel-depleted brain *"stupid"* or trying to force deep writing with willpower at 5 PM.
 
-Mental Energy is the bodily capacity for cognitive work（认知工作的身体容量）. It holds RU such as focus capacity, cognitive stamina, mental clarity, and decision stamina.
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `cognitive stamina` | `drain / preserve / stretch` · `limited, steady` | *"Five back-to-back calls **drained** my **cognitive stamina** before I even opened the draft."* |
+| `decision fatigue` | `set in / creep in / kick in` · `late-day, severe` | *"**Decision fatigue** **sets in** around 4 PM, so I make high-stakes calls in the morning."* |
+| `mental clarity` | `preserve / cloud / regain` · `sharp, crisp` | *"A heavy lunch **clouded** my **mental clarity** for two hours."* |
+| `brain fog` | `clear / lift / trigger` · `thick, lingering` | *"A brisk walk outside finally helped the **brain fog** **lift**."* |
 
-**Common misplacement:** It is often placed too quickly under Mind → Attention. Attention is where resources are directed; Mental Energy is part of the bodily capacity that supplies them.
+#### Energy Pacing
 
-**Use sentence:** I do not have enough mental energy for complex work right now.
+- **Primary position**: `Body → Energy → Energy Pacing`
+- **Distinction**: Matching high-cost work to your natural peak windows and inserting resets before total depletion—because energy is rhythmic, not a flat constant line.
+- **Associated positions**: `Work → Plan → Timeline`; `Value → Importance → Priority`
+- **Common misplacement**: Treating every hour of the day as interchangeable calendar blocks (*Work → Timeline* without *Body → Energy*).
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `peak window` | `protect / guard / waste` · `morning, two-hour` | *"Don't **waste** your **morning peak window** answering routine emails."* |
+| `afternoon slump` | `hit / ride out / cushion` · `post-lunch, 3 PM` | *"I schedule mechanical formatting during my **3 PM afternoon slump**."* |
+| `energy drain` | `spot / cut / minimize` · `silent, recurring` | *"Unstructured status meetings are my biggest **recurring energy drain**."* |
+| `energy reset` | `take / build in / schedule` · `brief, 15-min` | *"A 15-minute walk without my phone works as a clean **energy reset**."* |
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch05-energy-collocation-lock"></div>
+:::
+
+**Register & Precision Ladder（语域阶梯：从模糊词到地道口语再到精准 RU）**:
+
+| 240p Blunt | Natural Everyday Idiom | Domain-Precise RU Sentence |
+|---|---|---|
+| *"I'm very tired."* | *"I'm running on fumes."* / *"I'm wiped out."* | *"I'm **running low on energy reserves** after three travel days."* |
+| *"My brain is bad."* | *"My brain is fried."* | *"**Decision fatigue** has **set in**; let's move the spec review to tomorrow morning."* |
+| *"I can't focus now."* | *"I hit a wall around 3 PM."* | *"I **hit** my **afternoon slump**—time for a brief **energy reset**."* |
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch05-energy-register-dial"></div>
+:::
 
 ### Sleep
 
-Sleep talks about recovery, rhythm, restoration, and deficit. It asks: did the system actually recover, or did it only spend time in bed?
+**Why *"hours of sleep"* isn't enough（概念生成现场）**:
+You spent 8.5 hours in bed, tossed and turned twice, and woke up groggy—clock duration looked fine, yet **Sleep Quality** broke. Conversely, sleeping 5.5 hours for four straight nights while masking it with iced lattes looks survivable on Day 2, until cumulative **Sleep Debt** crashes your focus on Day 4.
 
 #### Sleep Quality
 
-**Primary position:** Body → Sleep → Sleep Quality
+- **Primary position**: `Body → Sleep → Sleep Quality`
+- **Distinction**: How deeply and continuously sleep actually restored the body—independent of total time in bed.
+- **Associated positions**: `Body → Energy → Mental Energy`; `Mind → Memory → Working Memory`
+- **Common misplacement**: Treating sleep purely as a calendar slot (*"I allocated 8 hours"*).
 
-Sleep Quality names how restorative sleep was（睡眠是否真正恢复了身体和心智）. It is not the same as sleep duration. A person can sleep for eight hours and still wake up unrestored.
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `deep sleep` | `disrupt / get enough / cut into` · `uninterrupted` | *"Late caffeine **cuts into** **deep sleep** even if you fall asleep fast."* |
+| `sleep fragmentation` | `cause / reduce / experience` · `chronic, mild` | *"Checking notifications at 2 AM causes **sleep fragmentation**."* |
+| `restorative sleep` | `get / sacrifice / prioritize` · `solid, truly` | *"Eight hours in bed isn't the same as **solid, restorative sleep**."* |
+| `sleep hygiene` | `improve / tighten / neglect` · `basic, consistent` | *"Dimming screens an hour before bed is basic **sleep hygiene**."* |
 
-It can hold RU such as deep sleep, sleep efficiency, wake after sleep onset, and restorative sleep.
-
-**Common misreading:** Sleep Quality is often reduced to time management. The person asks, "Did I allocate enough hours?" but misses whether the sleep actually restored the system.
-
-**Associated positions:** Mind → Memory → Long-term Memory; Body → Energy → Mental Energy; Mind → Emotion → Emotional Stability.
-
-**Associated language:** improve, track, disrupt, restore; deep, light, fragmented, restorative.
-
-**Use sentences:**
-
-- My sleep quality was poor last night.
-- I slept long enough, but the sleep was not restorative.（我睡的时间够了，但没有恢复感。）
-- Poor sleep quality may explain my low mental energy today.
+*Everyday idioms to know*: *toss and turn*（翻来覆去）, *sleep through the night*（一觉到天亮）, *wake up groggy*（醒来昏沉）.
 
 #### Sleep Debt
 
-**Primary position:** Body → Sleep → Sleep Debt
+- **Primary position**: `Body → Sleep → Sleep Debt`
+- **Distinction**: Cumulative recovery deficit across multiple short nights—stimulants *mask* it without ever *repaying* it.
+- **Associated positions**: `Body → Energy → Mental Energy`; `Mind → Attention → Focus`
+- **Common misplacement**: Blaming an afternoon **caffeine crash** on sudden loss of discipline.
 
-Sleep Debt is the recovery deficit that accumulates when actual sleep stays below bodily need.（睡眠负债是实际睡眠长期低于身体需要时积累的恢复赤字。） It holds RU such as recovery need, catch-up sleep, chronic deficit, and sleep restriction.
-
-**Common misreading:** Sleep Debt is often treated as something caffeine or stimulants can solve. Caffeine can mask sleep debt, but it cannot repay it.
-
-**Use sentence:** I have been accumulating sleep debt this week.
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `sleep debt` | `build up / accumulate / repay / carry` · `mounting` | *"You can't out-caffeinate **mounting sleep debt**—you have to **repay** it."* |
+| `recovery deficit` | `close / carry / compound` · `cumulative` | *"Four short nights left a **cumulative recovery deficit** by Friday."* |
+| `caffeine crash` | `hit / trigger / ride out` · `sharp, 2 PM` | *"That **sharp caffeine crash** is just masked **sleep debt** surfacing."* |
+| `catch-up sleep` | `get / rely on / schedule` · `weekend` | *"One morning of **catch-up sleep** helps, though steady rhythm beats binges."* |
 
 ### Diet
 
-Diet talks about input, stability, adequacy, and support. It asks: is what enters the body supporting the state the person is trying to maintain?
+**Why moral food words fail（概念生成现场）**:
+Calling lunch *"good"* or *"bad"* puts food under `Value → Ethics` (guilt) and tells you nothing about why your focus cratered at 2 PM. Body language reads diet functionally: did **Nutrition** keep energy steady, and did mild **Hydration** loss trigger a dull headache before thirst even registered?
 
 #### Nutrition
 
-**Primary position:** Body → Diet → Nutrition
+- **Primary position**: `Body → Diet → Nutrition`
+- **Distinction**: Functional balance of macronutrients and micronutrients supporting stable energy, immunity, and focus.
+- **Associated positions**: `Body → Energy → Physical Energy`; `Body → Health → Physical State`
+- **Common misplacement**: Moralizing food (*"I cheated on my diet"*) instead of reading functional cause and effect.
 
-Nutrition names the quality of material input: protein, carbohydrate, fat, vitamins, minerals, fiber, and other basic supports.
-
-It solves the problem of making "eating well" too vague. Nutrition helps the reader ask whether food is supporting energy, mood, immunity, and recovery.
-
-It can hold RU such as protein, carbohydrate, fat, vitamin, mineral, and fiber.
-
-**Common misplacement:** Nutrition is often misplaced under Value → Ethics when food is moralized as "good" or "bad." In the Body tree, the first question is functional: does this input support the system?
-
-**Associated positions:** Body → Energy → Physical Energy; Body → Health → Physical State; Value → Benefit → Health Benefit.
-
-**Associated language:** consume, balance, improve, neglect; adequate, deficient, excessive, balanced.
-
-**Use sentences:**
-
-- My nutrition has been poor this week.
-- I need more stable nutrition before heavy cognitive work.
-- This is a nutrition problem, not only a motivation problem.
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `blood-sugar crash` | `trigger / avoid / experience` · `post-lunch, sharp` | *"A pastry-only lunch **triggered** a **post-lunch blood-sugar crash**."* |
+| `protein intake` | `boost / track / neglect` · `adequate, steady` | *"**Adequate protein intake** keeps my afternoon focus far steadier."* |
+| `balanced meal` | `prep / grab / skip` · `simple, sustaining` | *"When I **skip** a **balanced meal**, my patience drops within two hours."* |
 
 #### Hydration
 
-**Primary position:** Body → Diet → Hydration
+- **Primary position**: `Body → Diet → Hydration`
+- **Distinction**: Fluid and electrolyte balance; mild deficits degrade clarity and trigger headaches *before* obvious thirst arrives.
+- **Associated positions**: `Body → Energy → Mental Energy`; `Body → Sensation → Body Signal`
+- **Common misplacement**: Calling dehydration fatigue a mysterious *"bad mood."*
 
-Hydration is the state of water balance in the body. Mild dehydration（轻度脱水） can affect focus, mood, and physical comfort before the person consciously feels thirsty.
-
-**Common misreading:** Hydration often disappears into a vague "bad state." That makes it easy to overlook a simple physical cause of fatigue or poor focus.
-
-**Use sentence:** Before I diagnose this as a deep problem, I should check hydration.
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `mild dehydration` | `cause / creep in / correct` · `subtle` | *"**Mild dehydration** can **cause** a dull headache long before you feel thirsty."* |
+| `water intake` | `keep up / track / neglect` · `steady, low` | *"Check **water intake** first before diagnosing a deep cognitive slump."* |
+| `electrolyte balance` | `replenish / restore / lose` · `post-workout` | *"After a hot run, **replenish** **electrolyte balance**, not just plain water."* |
 
 ### Movement
 
-Movement talks about maintenance, training, mobility, and recovery. It asks: is the body being maintained through ordinary activity and appropriate training?
+**Why *"I didn't work out"* hides a trap（概念生成现场）**:
+If *"movement"* only means a 60-minute gym session, busy weeks collapse into 10 hours of unbroken sitting. Separating baseline **Physical Activity** from structured **Exercise** gives you exact English for both daily maintenance and intentional training load.
 
 #### Physical Activity
 
-**Primary position:** Body → Movement → Physical Activity
+- **Primary position**: `Body → Movement → Physical Activity`
+- **Distinction**: Non-training everyday movement (walking, standing, stairs) that keeps circulation and alertness steady.
+- **Associated positions**: `Body → Energy → Energy Pacing`; `Body → Health → Physical State`
+- **Common misplacement**: Collapsing all movement into formal `Exercise`.
 
-Physical Activity is non-training movement: walking, standing, stairs, household work, and other daily movement.
-
-It solves the problem of treating exercise as the only form of movement. A person may not need an intense program first; they may need less sitting and more daily movement.
-
-It can hold RU such as walking, standing, stair climbing, and household labor.
-
-**Common misplacement:** Physical Activity is often collapsed into Body → Movement → Exercise. This makes the person think the only solution is formal training, while the first intervention may be daily walking.
-
-**Associated positions:** Body → Energy → Physical Energy; Body → Health → Physical State; Technology → Tool → Wearable Device.
-
-**Associated language:** increase, maintain, reduce, track; sedentary, light, moderate, active.
-
-**Use sentences:**
-
-- My physical activity has been low this week.
-- I need to increase daily walking before adding intense exercise.
-- Low physical activity may be affecting my energy.
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `sedentary stretch` | `break up / interrupt / sit through` · `long, unbroken` | *"Take five minutes to **break up** a **long sedentary stretch**."* |
+| `daily walk` | `fit in / keep up / take` · `brisk, 20-min` | *"A **brisk daily walk** clears afternoon fog better than a third espresso."* |
+| `baseline movement` | `maintain / drop below / restore` · `steady` | *"During deadline weeks, protect **baseline movement** even if workouts pause."* |
 
 #### Exercise
 
-**Primary position:** Body → Movement → Exercise
+- **Primary position**: `Body → Movement → Exercise`
+- **Distinction**: Intentional training with structured intensity, progression, and explicit recovery cost.
+- **Associated positions**: `Body → Fatigue & Pain → Physical Fatigue`; `Work → Practice → Skill Drill`
+- **Common misplacement**: Treating workouts as moral proof and overtraining an already sleep-deprived body.
 
-Exercise is intentional physical training. It holds RU such as strength training, cardio, stretching, HIIT, and yoga.
-
-**Common misreading:** Exercise is often turned into moral proof. In the Body tree, it is first a maintenance and training unit, with intensity, recovery, and progression.
-
-**Use sentence:** Exercise should maintain the system, not break it.
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `training load` | `scale back / ramp up / manage` · `heavy, weekly` | *"When sleep drops, **scale back** **training load** instead of forcing a PR."* |
+| `strength training` | `schedule / stick with / recover from` · `progressive` | *"**Progressive strength training** requires planned rest days to pay off."* |
+| `mobility drill` | `run through / add / skip` · `brief, daily` | *"Five minutes of **mobility drills** keeps my shoulders from stiffening."* |
 
 ### Health
 
-Health talks about monitoring, prevention, symptoms, and care-seeking. It asks: is this a normal state variation, a signal to monitor, or a symptom that needs outside judgment?
+**Why *"feeling off"* splits in two（概念生成现场）**:
+Waking up run-down after a heavy travel week is ordinary **Physical State** fluctuation. A dizzy spell or chest tightness persisting for ten days is a **Symptom** crossing out of self-tracking into clinical territory.
 
 #### Physical State
 
-**Primary position:** Body → Health → Physical State
+- **Primary position**: `Body → Health → Physical State`
+- **Distinction**: Your everyday structured baseline reading of *"how my body feels today"*—never a medical diagnosis.
+- **Associated positions**: `Mind → Emotion → Negative Emotion`; `Body → Energy → Mental Energy`
+- **Common misplacement**: Treating a run-down **physical state** as pure psychological gloom.
 
-Physical State is the overall bodily condition as experienced by the person. It is not a diagnosis. It is the structured version of "how my body feels today."
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `recovery status` | `check / gauge / track` · `low, solid, declining` | *"My **recovery status** feels **low** today, so I'm capping heavy meetings."* |
+| `baseline vitality` | `restore / protect / dip below` · `steady` | *"Two calm weekends brought me back to **baseline vitality**."* |
+| `malaise` | `shake off / feel / notice` · `mild, lingering` | *"I've felt a **mild malaise** since yesterday—better to rest early."* |
 
-It can hold RU such as wellness, malaise, vitality, and recovery status.
-
-**Common misplacement:** Physical State is often misplaced under Emotion. A poor physical state may create a bad mood, but the primary place may still be Body.
-
-**Associated positions:** Mind → Emotion → Mood; Body → Energy → Mental Energy; Body → Sensation → Body Signal.
-
-**Associated language:** monitor, improve, maintain, detect; good, fair, poor, declining.
-
-**Use sentences:**
-
-- My physical state is not great today.
-- I should monitor my physical state before increasing workload.
-- This bad mood may be partly a physical state issue.
+*Everyday idiom*: *feel run-down*（感觉身体被掏空/精力透支）, *under the weather*（身体有点不舒服）.
 
 #### Symptom
 
-**Primary position:** Body → Health → Symptom
+- **Primary position**: `Body → Health → Symptom`
+- **Distinction**: A persistent, unusual, or worsening sign with potential clinical significance—calling for objective logging and professional evaluation.
+- **Associated positions**: `Body → Fatigue & Pain → Pain Signal`; `Language → Question → Diagnostic Question`
+- **Common misplacement**: Brushing off a **persistent symptom** as *"just tired,"* or self-diagnosing via search results.
 
-Symptom is a describable sign that something may be physically wrong. It turns "I feel off" into something trackable.
-
-**Common misplacement:** Symptom is often collapsed into Body → Sensation → Body Signal. A body signal may be ordinary information; a symptom is a signal with possible health significance.
-
-**Use sentence:** The symptom is mild, but it has been persistent.
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `persistent symptom` | `log / monitor / get checked` · `mild, worsening` | *"The dizziness is mild, yet a **persistent symptom** needs to **get checked**."* |
+| `flare-up` | `trigger / manage / document` · `sudden, recurring` | *"Keep a short log of what preceded the **sudden flare-up**."* |
+| `warning sign` | `spot / heed / dismiss` · `early, clinical` | *"Don't **dismiss** shortness of breath as ordinary fatigue—it's a **warning sign**."* |
 
 ### Sensation
 
-Sensation talks about signal, threshold, interpretation, and response. It asks: what information is the body giving, and how clearly can the person detect it?
+**Why *"everyone is so loud today"* is often a language error（概念生成现场）**:
+The café decibel level didn't double between 10 AM and 5 PM—your **Sensory Threshold** dropped. Separating the raw **Body Signal** from your shifting **Sensory Threshold** stops you from mistaking somatic sensitivity for external hostility.
 
 #### Body Signal
 
-**Primary position:** Body → Sensation → Body Signal
+- **Primary position**: `Body → Sensation → Body Signal`
+- **Distinction**: Direct somatic cues arriving *before* conscious narrative—hunger, jaw tension, shallow breathing, eye strain.
+- **Associated positions**: `Body → Stress → Stress Response`; `Body → Health → Physical State`
+- **Common misplacement**: Ignoring subtle cues until they explode into irritation or exhaustion.
 
-Body Signal is information from the body: hunger, thirst, temperature, heartbeat, breathing, tension, and other felt signals.
-
-It solves the problem of noticing the body only after a signal becomes disruptive. A readable body signal allows earlier adjustment.
-
-It can hold RU such as hunger, thirst, temperature, heartbeat, and breathing.
-
-**Common misplacement:** Body Signal is often misplaced under Mind → Emotion. Some bodily signals are felt emotionally, but their first position may still be sensory and physical.
-
-**Associated positions:** Body → Health → Physical State; Body → Stress → Stress Response; Language → Question → Diagnostic Question.
-
-**Associated language:** sense, ignore, interpret, respond; subtle, clear, urgent, chronic.
-
-**Use sentences:**
-
-- I have been ignoring my body signals this week.
-- This body signal means I should pause.
-- I need to interpret the signal before I react.
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `jaw tension` | `notice / unclench / carry` · `subtle, chronic` | *"**Unclench** your jaw—**jaw tension** is an early **body signal** that pressure spiked."* |
+| `shallow breathing` | `catch / slow down / slip into` · `rapid` | *"I **caught** myself **slipping into shallow breathing** mid-call."* |
+| `eye strain` | `ease / build up / ignore` · `screen-induced` | *"Twenty minutes off screens **eased** the **eye strain** immediately."* |
 
 #### Sensory Threshold
 
-**Primary position:** Body → Sensation → Sensory Threshold
+- **Primary position**: `Body → Sensation → Sensory Threshold`
+- **Distinction**: The sensitivity line where light, noise, or interruptions feel overwhelming—pulled downward by sleep debt and stress.
+- **Associated positions**: `Body → Fatigue & Pain → Physical Fatigue`; `Body → Stress → Window of Tolerance`
+- **Common misplacement**: Blaming *"annoying coworkers"* when fatigue lowered your own threshold.
 
-Sensory Threshold is the level at which a signal becomes noticeable.（感官阈值是信号变得可感知的门槛。）Fatigue, stress, and attention can raise or lower it.
-
-**Common misreading:** Sensory Threshold is often mistaken for the signal itself. The person says, "The world is louder today," when the threshold may have shifted because of fatigue or stress.
-
-**Use sentence:** The signal may not have changed; my threshold may have changed.
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `sensory threshold` | `drop / lower / cross` · `low, fragile` | *"The room didn't get louder—sleep debt **lowered** my **sensory threshold**."* |
+| `noise sensitivity` | `spike / heighten / trigger` · `acute, late-day` | *"Sudden **noise sensitivity** is my clearest cue to step outside for ten minutes."* |
+| `sensory overload` | `hit / prevent / step away from` · `mild, full` | *"Putting on noise-canceling headphones prevented **sensory overload**."* |
 
 ### Stress
 
-Stress talks about demand, activation, regulation, and tolerance range. It asks: is the system responding to pressure in a way that still allows useful action?
+**Why *"just think positive"* misses the target（概念生成现场）**:
+Before a tense negotiation, your heart races and palms sweat *before* you form a single logical sentence. That is a physiological **Stress Response**—and once it pushes you past your **Window of Tolerance**, clever arguments stop landing until the nervous system cools down.
 
 #### Stress Response
 
-**Primary position:** Body → Stress → Stress Response
+- **Primary position**: `Body → Stress → Stress Response`
+- **Distinction**: Automatic bodily mobilization (elevated heart rate, cortisol, muscle bracing) triggered by perceived threat or demand.
+- **Associated positions**: `Mind → Emotion → Negative Emotion`; `Relationship → Conflict → Conflict Resolution`
+- **Common misplacement**: Treating bodily alarm as purely a thought error (`Mind`).
 
-Stress Response is the automatic bodily reaction to demand or threat: heart rate increase, shallow breathing, muscle tension, cortisol release, and alertness shifts.
-
-It solves the problem of treating stress only as a thought or feeling. Stress is also a body state.
-
-It can hold RU such as cortisol release, heart rate increase, muscle tension, and shallow breathing.
-
-**Common misplacement:** Stress Response is often misplaced under Mind → Emotion → Anxiety. Anxiety may be part of the experience, but the body response has its own position and its own regulation path.
-
-**Associated positions:** Mind → Emotion → Negative Emotion; Body → Sensation → Body Signal; Relationship → Conflict → Escalation.
-
-**Associated language:** trigger, regulate, calm, amplify; acute, chronic, proportional, disproportionate.
-
-**Use sentences:**
-
-- This situation is triggering a stress response.
-- I need to regulate my stress response before continuing.
-- My stress response is real, but it may not be proportional.
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `stress response` | `trigger / dial down / regulate` · `acute, chronic` | *"That abrupt message **triggered** an **acute stress response**; I'll **dial it down** before replying."* |
+| `muscle bracing` | `release / hold / notice` · `unconscious` | *"Hours of **unconscious muscle bracing** leave you exhausted without moving."* |
+| `adrenaline spike` | `ride out / calm / trigger` · `sudden` | *"Pause two minutes to **ride out** the **adrenaline spike** before sending that email."* |
 
 #### Window of Tolerance
 
-**Primary position:** Body → Stress → Window of Tolerance
+- **Primary position**: `Body → Stress → Window of Tolerance`
+- **Distinction**: The physiological operating band where pressure stays workable—above it lies *hyperarousal* (panic/snapping), below it lies *hypoarousal* (shutdown/numbness).
+- **Associated positions**: `Mind → Emotion → Emotional Regulation`; `Value → Standard → Quality Standard`
+- **Common misplacement**: Judging shutdown or snapping as a character flaw (`Value`).
 
-Window of Tolerance is the range in which a person can handle stress effectively. Outside it, the person may move into hyperarousal（过度唤醒） or hypoarousal（过低唤醒）.
-
-**Common misplacement:** Window of Tolerance is often placed under Value → Standard. The person judges themselves for not coping well, instead of noticing that their system is outside its current processing range.
-
-**Use sentence:** When stress pushes me out of my window of tolerance, I need regulation before problem-solving.
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `window of tolerance` | `stay within / push past / return to` · `narrowed` | *"Lack of sleep leaves a **narrowed window of tolerance** all afternoon."* |
+| `hyperarousal` | `tip into / calm down from` · `agitated` | *"Once I **tip into hyperarousal**, debating details only escalates conflict."* |
+| `operating bandwidth` | `exceed / protect / widen` · `current` | *"That request **exceeds** my **current operating bandwidth**; let's re-scope."* |
 
 ### Fatigue & Pain
 
-Fatigue & Pain talks about warning, recovery need, continuation, and inspection. It asks: should the person continue, reduce load, recover, or seek help?
+**Why *"push through it"* conflates two opposite signals（概念生成现场）**:
+Heavy, even soreness across both legs 24 hours after squats is normal **Physical Fatigue** asking for recovery. A sharp, localized pinch in one shoulder every time you reach overhead is a **Pain Signal** warning you to stop and inspect.
 
 #### Physical Fatigue
 
-**Primary position:** Body → Fatigue & Pain → Physical Fatigue
+- **Primary position**: `Body → Fatigue & Pain → Physical Fatigue`
+- **Distinction**: Legitimate recovery demand after physical output—never a workflow flaw.
+- **Associated positions**: `Body → Energy → Physical Energy`; `Body → Movement → Exercise`
+- **Common misplacement**: Misplacing fatigue under `Work → Task` and blaming your productivity setup.
 
-Physical Fatigue is the recovery need after physical expenditure. It is a normal signal, not a failure of will.
-
-It can hold RU such as exercise-induced fatigue, recovery need, muscle soreness, and overuse.
-
-**Common misplacement:** Physical Fatigue is often misplaced under Work → Productivity. The person sees lower output and tries to optimize workflow, when the body is asking for recovery.
-
-**Associated positions:** Body → Energy → Physical Energy; Body → Movement → Exercise; Value → Cost → Energy Cost.
-
-**Associated language:** accumulate, recover from, ignore, manage; mild, moderate, severe, chronic.
-
-**Use sentences:**
-
-- I am feeling physical fatigue after today's workout.
-- I need rest to recover from this fatigue.
-- This is a recovery signal, not a productivity failure.
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `muscle soreness` | `ease / work through / recover from` · `delayed, mild` | *"**Delayed muscle soreness** after squats calls for light walking, not panic."* |
+| `overuse` | `prevent / slide into / recover from` · `repetitive` | *"Ignoring tight wrists lets minor strain **slide into repetitive overuse**."* |
+| `recovery lag` | `notice / account for / shorten` · `post-travel` | *"Build a buffer day to **account for** **post-travel recovery lag**."* |
 
 #### Pain Signal
 
-**Primary position:** Body → Fatigue & Pain → Pain Signal
+- **Primary position**: `Body → Fatigue & Pain → Pain Signal`
+- **Distinction**: Protective warning information carried by pain, calling for calm localization and inspection rather than denial or panic.
+- **Associated positions**: `Body → Health → Symptom`; `Body → Sensation → Body Signal`
+- **Common misplacement**: Pushing through a sharp localized warning until it becomes an injury.
 
-Pain Signal is the warning information carried by pain. It is not the same as the whole medical cause of pain, but it is the signal the person must interpret.
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `pain signal` | `localize / heed / inspect / dismiss` · `sharp, recurring` | *"**Heed** a **sharp, localized pain signal** instead of trying to push through it."* |
+| `neck strain` | `relieve / trigger / trace` · `recurring, desk-related` | *"That **recurring neck strain** **traces** straight back to my low monitor height."* |
+| `joint ache` | `monitor / flare up / rest` · `localized, persistent` | *"When a **localized joint ache** **flares up**, pause heavy load and **inspect** form."* |
 
-**Common misreading:** Pain Signal is often read in two opposite ways: ignored as "nothing," or inflated into catastrophe. The Body tree helps the reader ask what kind of signal it is and what action it calls for.
-
-**Use sentence:** I should interpret this signal instead of ignoring it.
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch05-body-signal-triage"></div>
+:::
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch05-body-energy-sim"></div>
 :::
 
-## Misplacement Patterns
+## Reading a Full Causal Chain in Body Language（用领域语言读通完整因果链）
 
-The individual containers above show specific mistakes. The deeper pattern is this: body states often feel like mental, moral, or productivity problems. The table below summarizes the recurring error types.
+Read this authentic English paragraph at full speed—notice how every RU and its locked verb glides cleanly without pausing to translate:
 
-| Misplaced As | Better Placement | Why It Matters |
-|---|---|---|
-| laziness（懒） | Body → Energy → Physical Energy / Mental Energy | Low capacity needs recovery or pacing, not only self-blame. |
-| poor discipline（自律差） | Body → Sleep → Sleep Debt | Sleep loss can weaken attention and impulse control. |
-| anxiety only（只是焦虑） | Body → Stress → Stress Response | Regulation may need breath, movement, rest, or environmental change. |
-| productivity problem（效率问题） | Body → Fatigue & Pain → Physical Fatigue | Workflow cannot replace recovery. |
-| vague bad mood（模糊坏心情） | Body → Health → Physical State | Mood may be partly driven by bodily state. |
-| overreaction（反应过度） | Body → Stress → Window of Tolerance | The system may be outside its current processing range. |
-
-The point is not to reduce everything to the body. The point is to stop skipping the body when the body is part of the causal chain.
-
-![Body → Mind coupling and the misplacement trap](assets/diagrams/body-mind-loop.svg)
-
-## Causal Chain
-
-Here is a common Body chain:
+> *"Three nights of **sleep fragmentation** **built up** **mounting sleep debt**, which **drained** my **cognitive stamina** and **lowered** my **sensory threshold**. By 3 PM, **decision fatigue** **set in**, a sharp **caffeine crash** hit, and one tense message **triggered** an **acute stress response** that pushed me past my **window of tolerance**."*
 
 ```text
-sleep debt
-→ lower mental energy
-→ unstable attention
-→ weaker task execution
-→ more stress
-→ worse sleep
-
-（睡眠负债 → 脑力下降 → 注意不稳 → 任务执行变弱 → 压力增加 → 睡眠更差）
+sleep fragmentation (Sleep Quality)
+→ mounting sleep debt (Sleep Debt)
+→ drained cognitive stamina & decision fatigue (Mental Energy)
+→ lowered sensory threshold (Sensory Threshold)
+→ acute stress response past window of tolerance (Stress)
 ```
 
-This chain shows why Body is not a side topic. A small body deficit can become a work problem, a mind problem, a relationship problem, and eventually a value problem if the person starts judging the whole self through one depleted state.
-
-The useful move is to place the first RU correctly. If the first RU is Sleep Debt, the system should not start with "I need a better personality." It should start with recovery, schedule repair, and reduced cognitive load.
+![Body → Mind coupling and the misplacement trap](assets/diagrams/body-mind-loop.svg)
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch05-body-misplacement-lab"></div>
 :::
 
-## Placement Practice
+## Language Transfer & Counterexample Check（变式、反例与语言边界检验）
 
-Place each RU. Give a primary position, one associated position, and one use sentence.
+1. **Collocation Trap Check（搭配纠错检验）**: Why does *"I expended my vitality and did stamina"* sound unnatural in English, and how do you fix it?
+   - *Fix*: Lock each Leaf RU to its true native verb: *"I **drained** my **energy reserves** and need to **build** **stamina** gradually."*
+2. **Three-Way Boundary Check（三方边界变式）**: You slept 8 restorative hours and feel physically energized at 9 AM, yet 15 open tabs keep breaking your train of thought. Is this `Body → Mental Energy`?
+   - *Fix*: **No.** Hardware fuel is full; the bottleneck is `Mind → Attention` (`attention residue` / `distraction`). Closing the tabs fixes it immediately—proving it wasn't a Body fuel deficit.
+3. **Clinical Boundary Counterexample（临床边界反例）**: You notice mild dizziness every afternoon for 10 straight days even after good sleep and hydration. Should you keep tuning `Energy Pacing`?
+   - *Fix*: **No.** Duration and persistence move this into `Body → Health → Symptom` (`persistent symptom`)—log it objectively and get professional medical evaluation.
 
-1. caffeine crash
-2. neck pain
-3. low morning energy
-4. shallow breathing
-5. noise sensitivity
-
-Example:
-
-```text
-RU: shallow breathing
-Primary position: Body → Stress → Stress Response
-Associated position: Body → Sensation → Body Signal
-Use sentence: My shallow breathing may mean my stress response is activated.（呼吸变浅可能说明我的压力反应被激活。）
-```
-
-Possible placements:
-
-| RU | Primary Position | Associated Position | Use Sentence |
-|---|---|---|---|
-| caffeine crash | Body → Energy → Mental Energy | Body → Sleep → Sleep Debt | My afternoon crash may be masked sleep debt, not a lack of discipline. |
-| neck pain | Body → Fatigue & Pain → Pain Signal | Body → Health → Symptom | This neck pain is a signal I should interpret, not ignore. |
-| low morning energy | Body → Energy → Physical Energy / Mental Energy | Body → Sleep → Sleep Quality | My low morning energy may come from poor sleep quality. |
-| shallow breathing | Body → Stress → Stress Response | Body → Sensation → Body Signal | My shallow breathing may mean my stress response is activated. |
-| noise sensitivity | Body → Sensation → Sensory Threshold | Body → Fatigue & Pain → Physical Fatigue | My noise sensitivity may mean my sensory threshold is lower today. |
-
-## Chapter Output
-
-After this chapter, the reader should have a Body language that can turn vague state judgments into placed concepts:
+## Chapter Output & Next Tension（本章输出与下一张力）
 
 ```text
-"I feel bad"
-→ Sleep Debt / Mental Energy / Stress Response / Physical Fatigue / Pain Signal
-→ clearer action
+Blunt 240p: "I'm tired / I feel bad."
+Idiomatic:  "I'm running on fumes / My brain is fried."
+Placed RU:  [Sleep Debt / Cognitive Stamina / Decision Fatigue / Sensory Threshold / Pain Signal]
+            + [locked native verb: build up / drain / set in / lower / heed]
 ```
 
-Body is not the whole system. But it is often the first layer to inspect, because every other Theme runs through a body.
+::: {.callout-note title="Next Tension（继续推进：身体语言说清了底盘，但睡饱之后为什么还会分心、陷入偏见、越读越糊涂？）"}
+The second counterexample above exposed Body's exact language limit: **when sleep is solid, hydration is fine, and both physical and mental tanks are full, Body vocabulary has zero words for why 15 open tabs shatter focus, why a neutral email sounds hostile, or why rereading a chapter feels familiar without producing recall.** To read and speak accurately about inner processing, **Mind** language must grow next.
+:::

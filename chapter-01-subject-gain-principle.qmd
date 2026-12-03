@@ -3,129 +3,93 @@ title: "Subject Gain Principle（主体增益原则）"
 ---
 
 ::: {.callout-important title="Growth Tension from The Seed（生长张力：种子遇到了什么墙？）"}
-**Why this concept had to appear:** Once you try to turn floating words into callable units, you immediately hit **concept overload（概念洪水）**. Every feed, book, and AI chat hands you dozens of clever-sounding terms a day. If every interesting word enters your personal system, your system turns into a warehouse—and a warehouse is just as uncallable as chaos. You need a bouncer at the door before you store anything.
+**Why this principle had to appear:** The moment you try to turn floating English words into callable language, you hit **concept overload（概念洪水）**. Every feed, book, and AI chat hands you dozens of impressive-sounding terms a day. If every interesting word enters your personal language system, your system bloats into a dictionary warehouse—and a warehouse is just as uncallable as chaos. You need a gatekeeper before storing anything.
 :::
 
-## Opening Problem
+## Starting From a Real Language Bottleneck（从真实语言卡点出发）
 
-What makes a concept worth entering your personal system?
+Open almost any learner's vocabulary notebook and you will see the same cemetery: obscure literary adjectives, trendy academic buzzwords, and narrow specialist terms sitting side by side—almost none of them ever spoken or read again.
 
-The world offers too many concepts. Some are useful. Some are fashionable. Some are precise but irrelevant. Some sound impressive but do not change how you understand, judge, act, speak, or live.
+Why did collecting more words fail to make reading or speaking easier? Because **storage volume is not callable power.** Every word you place in your active system competes for finite human recall bandwidth.
 
-The first rule of the RU Tree is the **Subject Gain Principle（主体增益原则）**:
+- **Object of Study（研究对象）**: The admission gate separating your compact **core personal language system** from infinite **external knowledge**.
+- **Original Problem（原始问题）**: How to decide which concepts deserve permanent placement in your active RU Tree, which belong on a temporary shelf, and which should stay outside in dictionaries or search engines.
+- **Validity Boundary（成立条件与边界）**: This gate filters *active personal storage*, not human curiosity. Leaving a term outside your core tree does not mean it is worthless—only that you can look it up externally when needed rather than carrying it in active recall.
 
-> A concept deserves a stable place in the personal tree only if it increases the subject's capacity to understand, judge, act, regulate, express, create, or grow.
+## Building the Cognitive Model First（先建认知模型，再看七类增益）
 
-The subject（主体） is the living person who reads, thinks, chooses, works, relates, and changes. The tree serves that person.
+Before memorizing a checklist, anchor on one simple **three-lane routing model**:
 
-## Why Filtering Matters
+```text
+Incoming English Concept / Term
+   ├── Repeatedly improves reading, judgment, action, or expression? ──► Core Tree（核心主树）
+   ├── Promising, but not yet tested in live reading/speaking?       ──► Temporary Shelf（临时架）
+   └── Narrow specialist trivia or decorative jargon?                ──► External Knowledge（外部查用）
+```
 
-Without a filtering principle, the tree becomes a warehouse（仓库）. Every attractive term enters. Soon the system looks rich but becomes hard to call.
+We compress this gatekeeper into the **Subject Gain Principle（主体增益原则）**:
 
-The RU Tree must stay selective. A concept should enter the core tree because it increases usable capacity, not because it is popular, academic, elegant, or difficult.
+> A concept deserves a stable place in your personal RU Tree only if it increases the subject's capacity to understand, judge, act, regulate, express, create, or grow.
 
-## Seven Kinds of Gain
+**Mechanism vs. Convention（机制 vs 约定）**:
+Filtering active vocabulary by recurring personal utility is a real cognitive necessity (human active recall has tight bandwidth). Grouping Subject Gain into **seven dimensions** below is a practical **scanning convention（人为约定）** so you can test a candidate word in ten seconds:
 
-### Clearer Understanding
-
-A concept gives clearer understanding when it helps the reader distinguish what was previously vague.
-
-Example: "attention residue（注意力残留）" helps separate ordinary tiredness from the cost of task switching.
-
-### Better Judgment
-
-A concept improves judgment when it changes evaluation.
-
-Example: "opportunity cost（机会成本）" helps the reader judge a choice by what it prevents, not only by what it offers.
-
-### More Effective Action
-
-A concept supports action when it points to a next move.
-
-Example: "single action task（单一行动任务）" helps turn a vague project into one executable step.
-
-### More Stable State
-
-A concept supports regulation when it helps the reader notice, name, and adjust body or mind conditions.
-
-Example: "window of tolerance（耐受窗口）" helps explain why some states cannot be solved by willpower alone.
-
-### Stronger Expression
-
-A concept improves expression when it helps thought become sayable.
-
-Example: "claim（主张）" helps separate an opinion from evidence, support, and counterargument.
-
-### More Continuous Creation
-
-A concept supports creation when it helps ideas move into artifacts, drafts, systems, or repeated practice.
-
-Example: "feedback loop（反馈回路）" helps creation become iterative rather than dramatic.
-
-### Wider Long-Term Capacity
-
-A concept increases capacity when it enlarges what the person can learn, notice, connect, and sustain.
-
-Example: "deliberate practice（刻意练习）" changes skill growth from hope into method.
+| Gain Dimension | What Language Upgrade It Produces | Concrete English Example |
+|---|---|---|
+| **Clearer Understanding** | Separates two ideas previously blurred by one vague word | `attention residue` separates task-switching cost from ordinary tiredness. |
+| **Better Judgment** | Sharpens evaluation and trade-off phrasing | `opportunity cost` names what a choice displaces, not just cash price. |
+| **More Effective Action** | Turns vague effort into executable phrasing | `single action task` converts a stalled project into one 15-min step. |
+| **More Stable State** | Names physical/mental states accurately before reacting | `window of tolerance` replaces vague *"I'm overreacting."* |
+| **Stronger Expression** | Separates thesis, proof, and objection cleanly | `claim` separates an assertion from `evidence` and `counterargument`. |
+| **More Continuous Creation** | Replaces dramatic perfectionism with iterative craft language | `feedback loop` turns drafting into `ship → observe → adjust`. |
+| **Wider Long-Term Capacity** | Names how skills actually compound over time | `deliberate practice` separates active recall from passive rereading. |
 
 ![Subject Gain Filter: routing incoming concepts into Core Tree, Temporary Shelf, or External Knowledge](assets/diagrams/subject-gain-filter.svg)
 
-## Core System and External Knowledge
+## The Four Screening Questions（四问筛门）
 
-Not every useful fact belongs in the core tree.
+Before giving any new English concept a permanent drawer, ask:
 
-**Core system（核心系统）** concepts are repeatedly useful across life. They shape reading, thinking, action, and self-management.
+1. Does this concept help me read or name something I repeatedly encounter?
+2. Does it draw a sharper distinction than the vague word I currently use?
+3. Does it unlock a concrete sentence, judgment, or action?
+4. Will I likely call it again in the next 30 days?
 
-**External knowledge（外部知识）** may be important inside a narrow domain but does not need to live in the personal core tree.
-
-The boundary is practical:
-
-> If a concept repeatedly changes how I read, decide, act, or explain, it belongs closer to the core system.
-
-## The Four Screening Questions
-
-Before placing a concept, ask:
-
-1. Does this concept help me understand something I repeatedly meet?
-2. Does it help me make a better distinction?
-3. Does it help me act, speak, or judge differently?
-4. Will I likely need to call it again?
-
-If most answers are yes (3–4), place the concept in the core tree; if only 1–2 apply, hold it on a temporary shelf; if none apply, leave it as external knowledge.
+- **3–4 Yes** → Place in **Core Tree**.
+- **1–2 Yes** → Hold on **Temporary Shelf** until live use proves its value.
+- **0 Yes** → Leave as **External Knowledge** (let search engines or LLMs hold it).
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch01-gain-filter"></div>
 :::
 
-## Misuse
+## Boundary & Misuse（边界与两种误用）
 
-The Subject Gain Principle can be misused in two ways.
+The Subject Gain Principle breaks in two opposite directions:
 
-First, the reader may become too narrow and reject everything that is not immediately useful. That weakens imagination. Some concepts need time before their gain appears.
-
-Second, the reader may call everything "useful" and place everything. That destroys the tree.
-
-The balanced rule is:
-
-> Give promising concepts a temporary position. Give repeatedly useful concepts a stable position.
+- **Too narrow**: Rejecting every word that isn't useful *today* starves curiosity. Solution: use the **Temporary Shelf** for promising concepts whose use hasn't matured yet.
+- **Too loose**: Calling every clever term "useful" turns the Core Tree back into an uncallable warehouse. Solution: promote a concept to the Core Tree only after it proves itself in real reading or speaking.
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch01-gain-radar"></div>
 :::
 
-## Chapter Output
+## Variants & Counterexamples（变式与反例检验）
 
-After this chapter, the reader should be able to ask:
+1. **Variant（变式）**: You read an essay mentioning *confirmation bias* and *epistemic supervenience*. Both sound smart—where should each go?
+   - *Check*: `confirmation bias` passes all 4 questions (recurs daily in reading, decisions, and AI evaluation) → **Core Tree**. `epistemic supervenience` is specialist philosophy jargon → **External Knowledge**.
+2. **Counterexample（反例）**: You are preparing for a 2-week medical exam, so you need 40 anatomy terms right now—should all 40 permanently live in your personal Core Tree?
+   - *Check*: **No.** Exam-specific terms belong on a **Temporary Shelf** or dedicated study deck; once the exam ends, only terms that keep serving daily life stay in the Core Tree.
+
+## Chapter Output & Next Tension（本章输出与下一张力）
 
 ```text
-Concept:
-What gain does it give?
-Which repeated problem does it clarify?
-What sentence or action does it make possible?
-Should it enter the core tree, stay temporary, or remain external?
+Candidate Concept:
+1. What vague word does it replace?
+2. What sentence does it make callable?
+3. Routing: Core Tree / Temporary Shelf / External Knowledge
 ```
 
-::: {.callout-note title="Next Tension（继续推进：门卫拦住了洪水，但留下的词依然滑溜）"}
-Even after Subject Gain blocks the noise, look closely at the words that *pass* the gate: *"stress"*, *"better"*, *"focus"*, *"fairness"*. They clearly matter—yet you still cannot point to them as **one stable thing** because each word morphs depending on context. That tension forces our second Stage 1 building block: **the Referable Unit (RU)**.
+::: {.callout-note title="Next Tension（继续推进：门卫拦住了噪音，但留下的词为什么依然滑溜、放不进树里？）"}
+Subject Gain blocks 90% of vocabulary bloat. Yet look closely at the words that *pass* the gate: *"efficient"*, *"quickly"*, *"better"*, *"stress"*. They all feel useful—yet you still cannot hang them cleanly on a tree because half are modifiers (adjectives/adverbs) and the other half morph across four different domains. That exact linguistic tension forces our second Stage 1 mechanism: **the Referable Unit (RU)** and its separation from **Associated Language**.
 :::
-

@@ -551,3 +551,47 @@ body.quarto-dark {
   font-size: 0.92rem;
   line-height: 1.5;
 }
+
+/* Stage 3 Language-Book Toys: Collocation Forge & Reading X-Ray */
+.ru-btn-err {
+  border-color: var(--toy-danger);
+  background: var(--toy-danger-bg);
+  color: var(--toy-danger);
+}
+
+.ru-xray-para {
+  margin: 0.2rem 0 0;
+  font-size: 0.98rem;
+  line-height: 1.85;
+  color: var(--toy-text);
+}
+
+.ru-xray-token {
+  display: inline;
+  padding: 0.1rem 0.42rem;
+  margin: 0 0.08rem;
+  border-radius: 6px;
+  border: 1.3px solid var(--toy-accent);
+  background: var(--toy-accent-bg);
+  color: var(--toy-accent);
+  font-weight: 700;
+  font-size: 0.94rem;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.ru-xray-token:hover {
+  transform: translateY(-1px);
+}
+
+.ru-xray-token.is-current {
+  background: var(--toy-accent);
+  color: #ffffff;
+  box-shadow: 0 0 0 2px var(--toy-accent-bg);
+}
+
+.ru-xray-token.is-done {
+  border-color: var(--toy-success);
+  background: var(--toy-success-bg);
+  color: var(--toy-success);
+}

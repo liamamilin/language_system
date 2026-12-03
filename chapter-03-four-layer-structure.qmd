@@ -3,169 +3,96 @@ title: "Four-Layer Structure（四层结构）"
 ---
 
 ::: {.callout-important title="Growth Tension from Stage 1（生长张力：平铺的 RU 列表为什么两周就失效？）"}
-**Why this module had to appear:** Stage 1 gave you clean, high-gain RUs—but stored in a flat list, they still fail under pressure. A single broad label (*"Value"*) is too vague to change action, while a raw daily case (*"I accepted another project and lost my weekend"*) is too specific to reuse. To make an RU callable in seconds, you need a **zoomable address** with just enough depth.
+**Why this structure had to appear:** Stage 1 gave you clean, high-gain RUs with orbiting verbs and adjectives—yet stored in a flat list, 40 RUs still stall under pressure. A broad word (*"Value"*) is too abstract to shape a sentence, while a raw daily anecdote (*"losing Saturday to an extra favor"*) is too specific to reuse. To make an RU callable in seconds, you need a **zoomable address** with just enough depth.
 :::
 
-## Opening Problem
+## Starting From a Real Language Bottleneck（从真实语言卡点出发）
 
-How should a concept be placed so that it becomes easy to call?
+Watch what happens when you describe the exact same situation at four different zoom levels in English:
 
-A concept cannot simply be thrown into a flat folder. It needs a structure that is broad enough to organize life and specific enough to guide use. The RU Tree uses four layers:
+- **Too broad (1 layer)**: *"This is about Value."* → True, yet useless; gives you no next word.
+- **Still broad (2 layers)**: *"This is about Value → Cost."* → Narrower, yet still misses *which* kind of cost.
+- **Usable handle (3 layers)**: *"This is about Value → Cost → **Opportunity Cost**."* → Immediately unlocks the concept, its verbs (`weigh, count, overlook`), and dozens of reusable cases.
+- **Anchored to live life (4 layers)**: *"Saying yes to this free committee carries a steep **opportunity cost**: it displaces the weekend I need for recovery and drafting."* → Full callable English!
 
-> Theme → Group → Container → Leaf
+- **Object of Study（研究对象）**: The 4-layer zoom architecture (`Theme → Group → Container → Leaf`) that gives every RU a fast, reusable address.
+- **Original Problem（原始问题）**: How deep should a personal language tree be so it is neither too flat (vague) nor too deep (bureaucratic)?
+- **Mechanism vs. Convention（机制 vs 约定）**: Needing a **mid-level reusable drawer** between broad domains and infinite daily examples is a real cognitive mechanism (the "basic-level category" sweet spot). Fixing the tree at **exactly 4 layers** is a lean **design convention（人为约定）** that stops users from building 9-level nested folders they never navigate.
 
-Each layer answers a different question.
-
-## Theme
-
-**Theme（主题域）** is the largest life domain—the top-level world a concept speaks from.
-
-Theme answers:
-
-> What kind of world is this concept talking about?
-
-For example, a physical-condition world (*Body*) talks about sleep, energy, and recovery; an action-and-output world (*Work*) talks about tasks and feedback; a judgment world (*Value*) talks about cost, risk, and standards. We will not dump a master list of Themes here—in Stage 3, you will watch each distinct life world grow out of real tension one by one.
-
-## Group
-
-**Group（分组）** is a major family inside a Theme.
-
-Example:
-
-Inside Value, the Groups include Importance, Benefit, Cost, Risk, Purpose, Standard, Ethics, and Meaning.
-
-Group answers:
-
-> Which neighborhood does this concept belong to?
-
-Group prevents a Theme from becoming too large and vague.
-
-## Container
-
-**Container（容器）** is the most important layer for use. It is specific enough to hold repeated examples, but broad enough to connect many cases.
-
-Example:
-
-Inside Value → Cost, the Containers include Opportunity Cost, Sunk Cost, and Time Cost.
-
-Container answers:
-
-> What usable holder makes this concept callable?
-
-A good Container has five qualities:
-
-- It is more specific than a Group.
-- It is more general than a single example.
-- It can hold several concrete cases.
-- It creates useful sentences.
-- It prevents common misplacement.
-
-Container is where the book does most of its work.
-
-## Leaf
-
-**Leaf（叶子）** is the concrete concept, case, example, quote, task, tool, symptom, or sentence.
-
-Example:
+## Building the 4-Layer Model（四层缩放模型）
 
 ```text
-Theme: Value
-Group: Cost
-Container: Opportunity Cost
-Leaf: The weekend I cannot spend resting because I accepted another project.
+Theme      (Which domain language is speaking?)
+  └─ Group       (Which semantic neighborhood inside that domain?)
+       └─ Container   (★ The golden callable drawer — holds multiple Leaves + orbiting verbs)
+            └─ Leaf        (Concrete term, phrase, or real-life case)
 ```
 
-Leaf answers:
+| Layer | Question It Answers | Concrete Example | Finite or Infinite? |
+|---|---|---|---|
+| **Theme（主题域）** | What kind of world is this concept talking about? | e.g., physical substrate (*Body*), execution (*Work*), evaluation (*Value*) | Small, fixed set (grows in Stage 3) |
+| **Group（分组）** | Which semantic family inside that Theme? | e.g., `Cost` inside evaluation | Compact neighborhood |
+| **Container（容器）** | ★ What reusable handle makes this callable? | e.g., `Opportunity Cost`, `Sunk Cost` | Core working set (book's main focus) |
+| **Leaf（叶子）** | What exact term, phrase, or live case am I placing? | e.g., `forgone alternative`, or *"the weekend I lost saying yes"* | Infinite (never memorize exhaustively) |
 
-> What exact thing am I placing right now?
-
-Leaves are infinite. The book does not try to list them all. It trains the reader to place them.
+Notice we are **not** dumping the full list of Themes or Groups here—in Stage 3, you will watch each domain language grow one by one out of real linguistic tension.
 
 ![The Four-Layer RU Tree Architecture from Theme to Leaf](assets/diagrams/four-layer-architecture.svg)
 
-## Why Four Layers?
+## Why Container Is the Golden Layer（为什么容器层承担了 80% 的调用力）
 
-One layer is too vague:
+Leaves are infinite; Themes are too broad. **Container** is the exact cognitive sweet spot where language becomes callable. A strong Container has five properties:
 
-> "This is about Value."
-
-Two layers are better but still broad:
-
-> "This is about Value → Cost."
-
-Three layers become usable:
-
-> "This is about Value → Cost → Opportunity Cost."
-
-Four layers connect structure to life:
-
-> "This project has an opportunity cost: it takes the weekend I need for recovery."
-
-The fourth sentence is where reading becomes action.
+1. More specific than a Group, more general than a single case.
+2. Holds a clean cluster of concrete **Leaf RUs** (`forgone alternative`, `displaced work`, `hidden price`).
+3. Attracts stable **Associated Language** (`weigh`, `count`, `overlook`; `hidden`, `steep`).
+4. Produces crisp, reusable **Use sentences** immediately.
+5. Prevents a recurring **misplacement** (such as confusing $0 cash price with zero opportunity cost).
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch03-four-layer-stepper"></div>
 :::
 
-## Placement Card
+## The Placement Card（四层安置卡）
 
-Use this card:
-
-```text
-Leaf:
-Primary Theme:
-Group:
-Container:
-Associated positions:
-Common misplacement:
-Use sentence:
-Action or judgment it supports:
-```
-
-## Example
-
-Concept: "AI workflow."
+Every time you seat a new concept, compress it onto one compact card:
 
 ```text
-Primary Theme: Technology
-Group: Workflow
-Container: AI Workflow
-Associated positions: Language → Prompt; Work → Process; Value → Quality Standard
-Common misplacement: treating the AI model as the whole workflow
-Use sentence: The model is one step; the workflow includes input, review, storage, and use.
-Action supported: design the full process instead of only choosing a tool
+Leaf / Concept: AI workflow
+Primary Position: Technology → Workflow → AI Workflow
+Associated Positions: Language → Instruction → Prompt; Value → Standard → Acceptance Criteria
+Associated Language: orchestrate, ground, verify; grounded, auditable, ad-hoc
+Common Misplacement: treating one chat prompt as the whole workflow
+Use Sentence: The language model is one step; an auditable AI workflow includes grounding and human verification.
 ```
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch03-placement-card-studio"></div>
 :::
 
-## Common Mistakes
+## Variants & Counterexamples（变式、反例与边界检验）
 
-- Placing a Leaf directly under a Theme.
-- Treating Group names as if they were enough for action.
-- Creating too many Containers that hold only one case.
-- Forgetting that Containers should produce language.
-- Treating the tree as fixed instead of revisable.
+1. **Counterexample — Over-splitting Containers（容器过细反例）**: Suppose you create a separate Container called `Friday-Night-Coworker-PPT-Request`. What went wrong?
+   - *Check*: That is a **Leaf** (one concrete case), not a reusable Container. Place it as a Leaf under `Relationship → Boundary → Time Boundary` so one Container handles fifty similar cases.
+2. **Counterexample — Skipping Container（跳层反例）**: Suppose you place `sleep debt` directly under `Body` without a Group or Container. What breaks?
+   - *Check*: Once `Body` holds 30 ungrouped leaves, it degrades back into a flat list and you lose the distinction between `Sleep Quality` and `Sleep Debt`.
 
-## Chapter Output
-
-After this chapter, the reader should be able to produce a four-layer placement:
+## Chapter Output & Next Tension（本章输出与下一张力）
 
 ```text
-This concept belongs first to ___,
-inside ___,
-under the Container ___,
-with this concrete Leaf: ___.
+Four-Layer Placement Formula:
+This concept belongs first to [Theme],
+inside [Group],
+under the Container [Container] (with verbs: [___]),
+holding this concrete Leaf: [___].
 ```
 
 ::: {.callout-important title="Stage 2 Closed Loop & Next Tension（第二阶闭环与生长边界）"}
 **What is already complete right now:**  
-You now have a complete 4-layer address template (**Theme → Group → Container → Leaf**) and a **Placement Card** that turns any abstract idea into a concrete, callable sentence.
+You now own the 4-layer zoom address (**Theme → Group → Container → Leaf**) and the **Placement Card** linking every Container to its Leaf RUs, Associated Positions, and orbiting verbs.
 
 **The concrete tension that forces Stage 3 to grow:**  
-Try actually filling in the top line (`Primary Theme: ___`) for ten messy problems from your week. Immediately you hit the deadliest trap in everyday thinking: **Domain Collapse（领域坍缩）**—naming sleep debt as *"laziness"*, naming an unclear workflow as *"weak discipline"*, or naming a market rule as *"personal worthlessness."* Why? Because if you invent top-level Themes ad hoc, you mix worlds that speak completely different **domain languages（领域语言）**.  
+Try filling in the top line (`Theme: ___`) for ten real English sentences from your week. Immediately you hit **Domain Collapse（领域坍缩）**—if you invent top-level Themes ad hoc, you mix words that speak completely different domain languages: calling `sleep debt` *"laziness"*, calling an unsplit `project` *"lack of passion"*, or calling a `platform rule` *"low quality."*
 
-To break Domain Collapse, we must grow the real life worlds one by one—starting from the lowest physical substrate you cannot bypass: **Body**.
+To break Domain Collapse, we must learn the **eight domain languages** one by one—starting from the physical operating base you cannot bypass: **Body**.
 :::
-

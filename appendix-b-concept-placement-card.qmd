@@ -2,106 +2,73 @@
 title: "Concept Placement Card（概念安置卡）"
 ---
 
-Use this card whenever a new concept appears.
+Use this card whenever you meet a new English term or concept worth keeping in your active language system. It keeps placement light, prevents lonely nouns, and guarantees every placed RU produces a callable sentence.
 
-## Short Card
+## Standard Card Template
+
+```text
+Leaf / Concept:
+Primary Position (Theme → Group → Container):
+Associated Positions:
+Associated Language (2–4 verbs + 2–4 adjectives — NOT on spine):
+What Distinction It Names:
+Common Misplacement / Misreading:
+Use Sentence (live English):
+```
+
+## Quick 30-Second Card (During Live Reading)
+
+When you are reading an article and don't want to break flow, capture just four lines:
 
 ```text
 Concept:
-Primary Theme:
-Group:
-Container:
-Problem it helps solve:
-Common misplacement:
-Common misreading:
-Associated positions:
-Use sentence:
-One real example:
+Primary Position:
+Orbiting Verbs:
+Use Sentence:
 ```
 
-## Full Card
+## Filled Examples
+
+### Example 1: `sleep debt`
 
 ```text
-Concept:
-
-1. Subject Gain
-What does this concept help me understand, judge, do, regulate, express, create, or grow?
-
-2. Primary Position
-Theme:
-Group:
-Container:
-
-3. Associated Positions
-Which other Themes does it touch?
-
-4. Boundary
-What is this concept not?
-
-5. Misplacement
-Where do I often place it incorrectly?
-
-6. Misreading
-What misunderstanding does this concept invite?
-
-7. Associated Language
-Useful verbs:
-Useful adjectives:
-Useful questions:
-
-8. Use Sentence
-Write one sentence that makes the concept callable.
-
-9. Real Case
-Where did I meet this concept in life, reading, work, or conversation?
+Leaf / Concept: sleep debt
+Primary Position: Body → Sleep → Sleep Debt
+Associated Positions: Body → Energy → Mental Energy; Mind → Attention → Focus
+Associated Language: verbs (accumulate, repay, mask, carry); adjectives (chronic, acute, mounting)
+What Distinction It Names: Cumulative physiological recovery deficit vs. a single late night or "laziness"
+Common Misplacement: Treating afternoon brain fog as Mind → Motivation or character weakness
+Use Sentence: Coffee only masks sleep debt; I have to repay the recovery deficit before deep writing.
 ```
 
-## Example 1: Boundary
+### Example 2: `working definition`
 
 ```text
-Concept: Boundary
-Primary Theme: Relationship
-Group: Boundary
-Container: Personal Boundary
-Problem it helps solve: confusion about access, responsibility, and limits
-Common misplacement: treating boundary as rejection
-Common misreading: thinking a boundary means lack of care
-Associated positions: Body → Access; Mind → Regulation; Value → Ethics
-Use sentence: This is not rejection; it is a boundary about what I can offer.
-One real example: declining a late-night work request because recovery time is protected
+Leaf / Concept: working definition
+Primary Position: Language → Concept → Definition
+Associated Positions: Mind → Cognition → Mental Model; Value → Standard → Acceptance Criteria
+Associated Language: verbs (clarify, narrow, agree on, test); adjectives (operational, shared, fuzzy)
+What Distinction It Names: An operational inclusion/exclusion boundary vs. vague dictionary gloss
+Common Misplacement: Debating an argument for 40 minutes without stabilizing its key term
+Use Sentence: Before we disagree, let's agree on a shared working definition—and one case that does not count.
 ```
 
-## Example 2: AI Workflow
+### Example 3: `opportunity cost`
 
 ```text
-Concept: AI Workflow
-Primary Theme: Technology
-Group: Workflow
-Container: AI Workflow
-Problem it helps solve: treating the model as the whole process
-Common misplacement: placing everything under AI Model
-Common misreading: assuming better output only requires a better prompt
-Associated positions: Language → Prompt; Work → Process; Value → Quality Standard
-Use sentence: The model is one step; the workflow includes input, review, storage, and use.
-One real example: using AI to draft a report, then checking evidence, revising claims, and saving the result
+Leaf / Concept: opportunity cost
+Primary Position: Value → Cost → Opportunity Cost
+Associated Positions: Value → Importance → Priority; Work → Plan → Timeline
+Associated Language: verbs (weigh, count, incur, overlook); adjectives (hidden, steep, invisible)
+What Distinction It Names: The best forgone alternative vs. visible $0 cash price
+Common Misplacement: Saying yes to "free" commitments while ignoring displaced recovery or flagship work
+Use Sentence: That committee costs zero dollars, yet its hidden opportunity cost is my weekend recovery.
 ```
 
-## Example 3: Opportunity Cost
+## Interactive Card Studio
 
-```text
-Concept: Opportunity Cost
-Primary Theme: Value
-Group: Cost
-Container: Opportunity Cost
-Problem it helps solve: ignoring the option lost by choosing another option
-Common misplacement: counting only money
-Common misreading: thinking all cost is visible
-Associated positions: Work → Priority; Society → Market; Body → Recovery
-Use sentence: The real cost includes the opportunity I cannot pursue.
-One real example: accepting one more project and losing the weekend needed for rest
-```
+Build, validate, and export your own placement card below:
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="appb-card-exporter"></div>
 :::
-

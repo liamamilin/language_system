@@ -2,111 +2,71 @@
 title: "RU Tree Stress Test（RU 树压力测试）"
 ---
 
-Use this appendix to test whether the tree can handle real pressure. A good tree should place common concepts, mixed problems, and ambiguous cases without collapsing into vague language.
+Use this appendix to test whether your personal language system holds up under real reading and speaking speed—without collapsing back into vague catch-all words or part-of-speech soup.
 
-## Test 1: Theme Recognition
+## Test 1: Fast Theme Recognition
 
-Place each item under a primary Theme:
+Route each RU to its Primary Theme in under 15 seconds:
 
-| Item | Primary Theme |
+| RU | Primary Theme |
 |---|---|
-| sleep debt | |
-| cognitive bias | |
-| definition | |
-| milestone | |
-| trust repair | |
-| labor market | |
-| data pipeline | |
-| sunk cost | |
+| `sleep debt` | |
+| `cognitive bias` | |
+| `working definition` | |
+| `milestone` | |
+| `trust repair` | |
+| `labor market` | |
+| `data pipeline` | |
+| `sunk cost` | |
 
-Check yourself:
+*Check*: `sleep debt` → Body · `cognitive bias` → Mind · `working definition` → Language · `milestone` → Work · `trust repair` → Relationship · `labor market` → Society · `data pipeline` → Technology · `sunk cost` → Value.
 
-- sleep debt → Body
-- cognitive bias → Mind
-- definition → Language
-- milestone → Work
-- trust repair → Relationship
-- labor market → Society
-- data pipeline → Technology
-- sunk cost → Value
+## Test 2: RU Spine vs. Associated Language (Part-of-Speech Boundary)
 
-## Test 2: Misplacement Detection
+Which items below belong on the **RU Tree spine**, and which belong outside as **Associated Language**?
 
-For each sentence, name the likely misplacement.
+1. `deplete`
+2. `attention residue`
+3. `deterministic`
+4. `opportunity cost`
+5. `throttle`
+6. `quickly`
 
-1. "I am lazy because I cannot focus after sleeping four hours."
-2. "The AI gave a fluent answer, so it must be true."
-3. "They apologized, so trust should be restored."
-4. "This job pays less, so I am worth less."
-5. "Everyone agrees, so the claim is evidence-based."
+*Check*: **Spine RUs**: `attention residue` (`Mind → Attention → Distraction`), `opportunity cost` (`Value → Cost → Opportunity Cost`). **Associated Language** (orbiting verbs/adj/adv, never spine): `deplete`, `deterministic`, `throttle`, `quickly`.
 
-Possible answers:
+## Test 3: Misplacement Detection
 
-1. Body signal misplaced as character flaw.
-2. Language fluency misplaced as evidence.
-3. Apology misplaced as completed trust repair.
-4. Market price misplaced as human value.
-5. Social proof misplaced as evidence.
+Name the exact domain collapse in each sentence:
 
-## Test 3: Causal Chain
+1. *"I am lazy because I cannot focus after sleeping four hours."* → `Body → Sleep Debt` collapsed into moral/character label.
+2. *"The AI wrote a super fluent paragraph, so the numbers must be true."* → `Technology → Language Model` fluency collapsed into `Language → Evidence`.
+3. *"They apologized warmly, so trust should be back to 100%."* → Verbal apology collapsed into completed `Relationship → Trust Repair`.
+4. *"My post got 20 views, so my thinking has no value."* → `Society → Platform Rule` collapsed into `Value → Quality Standard`.
+5. *"Everyone in the meeting nodded, so the claim is proven."* → `Relationship → Social Proof` collapsed into `Language → Evidence`.
 
-Choose one messy problem and write:
+## Test 4: Associated Positions & Orbiting Verbs
 
-```text
-Because ___,
-I experience ___,
-so I interpret it as ___,
-then I do ___,
-which produces ___.
-```
+Give **two Associated Positions** and **two orbiting verbs** for each RU without moving its Primary Position:
 
-Then place each part.
+| RU | Primary Position | Associated Positions | Orbiting Verbs |
+|---|---|---|---|
+| `prompt` | `Language → Instruction → Prompt` | | |
+| `time boundary` | `Relationship → Boundary → Time Boundary` | | |
+| `hybrid workflow` | `Technology → Workflow → Hybrid Workflow` | | |
+| `sunk cost` | `Value → Cost → Sunk Cost` | | |
 
-Example:
+## Test 5: Live Callable Sentence Upgrade
 
-```text
-Because my project has no clear next action,
-I experience friction,
-so I interpret it as lack of discipline,
-then I avoid the project,
-which produces more shame.
-```
+Upgrade each RU into one natural, callable English sentence (not a dictionary definition):
 
-Placement:
-
-- Work → Single Action Task.
-- Mind → Emotional Regulation.
-- Value → Standard / Meaning.
-
-## Test 4: Associated Positions
-
-Give three associated positions for each concept.
-
-| Concept | Primary Position | Associated Positions |
-|---|---|---|
-| prompt | Language → Instruction | |
-| burnout | Body → Stress / Energy | |
-| boundary | Relationship → Boundary | |
-| creator economy | Society → Platform Ecology | |
-| language model | Technology → AI Model | |
-
-This test checks whether the tree can connect without losing primary position.
-
-## Test 5: Use Sentence
-
-Write one usable sentence for each concept:
-
-- attention residue
-- emotional boundary
-- acceptance criteria
-- platform rule
-- compound return
-
-Good use sentences do not merely define the concept. They change judgment or action.
+- `working memory` (hint verb: `offload`)
+- `single action task` (hint verb: `carve out`)
+- `platform rule` (hint verb: `throttle`)
+- `acceptance criteria` (hint verb: `meet / verify`)
+- `compound return` (hint verb: `accumulate`)
 
 Example:
-
-> Acceptance criteria tell me when work is complete; effort alone is not a completion standard.
+> *"Clear **acceptance criteria** tell me when a draft is ready to ship—effort alone never defines done."*
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="appd-stress-test-arena"></div>
@@ -114,13 +74,8 @@ Example:
 
 ## Passing Standard
 
-The tree passes the stress test when you can:
-
-- identify a primary Theme quickly;
-- name at least one Group or Container;
-- detect a common misplacement;
-- write one sentence that changes action or judgment;
-- add associated positions without making the concept vague.
-
-If the tree fails, do not add more concepts first. Strengthen the placement language.
-
+Your RU Tree passes when you can:
+- route any core RU to its Primary Theme and Container in seconds;
+- keep verbs, adjectives, and adverbs cleanly outside the spine as Associated Language;
+- spot cross-domain misplacements while reading or listening;
+- produce one natural English sentence that pairs the RU with a fitting domain verb.

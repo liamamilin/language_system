@@ -2,440 +2,305 @@
 title: "Language Toolbox（语言工具箱）"
 ---
 
-::: {.callout-important title="Growth Tension from Mind（生长张力：脑子里觉得「我懂了」，为什么一张嘴就糊成一团？）"}
-**Why this domain language had to appear next:** Mind language helped you observe attention, emotion, and mental models inside your head—**but inner clarity evaporates the moment you try to share, test, or instruct it.** Without crisp terms, definitions, diagnostic questions, claims, and prompts, thoughts stay private fog. That tension forces **Language** to grow out of Mind.
+::: {.callout-important title="Growth Tension from Mind（生长张力：脑内过程说清了，如何谈论「表达、定义、论证与指令」本身？）"}
+**Why this domain language comes next:** Mind language named what happens inside your head, yet the moment thought moves outward—into a memo, a debate, a question, or an AI prompt—vague words like *"unclear"*, *"good point"*, or *"bad prompt"* cannot pinpoint what broke in the text. To read, write, argue, and instruct precisely, **Language** must grow out of Mind.
 :::
 
-## Opening Problem
+## Starting From a Real Language Bottleneck（从真实语言卡点出发）
 
-Why can I understand something vaguely but fail to say it clearly?（为什么我模糊地懂了，却说不清楚？）
+Compare two English critiques of the exact same paragraph or meeting:
 
-Language is the interface between the inner system and the outside world. It is how thought becomes visible, shareable, testable, and executable. Without language, many mental events stay private and vague. With better language, a vague thought can become a term, a statement, a question, an argument, a narrative, or an instruction.
+- **Vague learner sentence**: *"What they said was kind of confusing, and the AI didn't write a good answer either."*
+- **Domain-language passage**: *"The debate stalled because we never agreed on a **working definition** for the key **term**. Once I asked a **clarifying question**, separated the **claim** from its **evidence**, and tightened the **prompt** constraints, the output became **verifiable**."*
 
-When Language is weak, a person says:
+This chapter teaches the **meta-language of language itself**: the exact RUs (*term, working definition, clarifying question, claim, evidence, counterargument, prompt*) and **associated verbs/adjectives** (*define, qualify, verify, narrow, challenge, verifiable, ambiguous*) that let you inspect and repair communication directly.
 
-- "This feature has a problem."
-- "I kind of understand it."
-- "The AI did not give me what I wanted."
-- "We are not aligned."
+- **Object of Study（语言研究对象）**: The external symbolic units—words, sentences, documents, concepts, questions, arguments, narratives, and instructions—that make thought shareable, testable, and executable.
+- **Original Problem（原始语言问题）**: How to pinpoint *where* a text, conversation, or prompt failed—at the term, definition, question, claim, or instruction—instead of saying *"it's confusing."*
+- **Key Boundary（领域语言边界）**: Language names **expression, reasoning structure, and instructions**, not real-world execution, task splitting, or artifact shipping (`Work`, next chapter).
 
-These sentences may be true, but they are not yet useful. Language turns them into clearer units:
+## Building the Semantic Model First（先建语义模型，再看 8 个分组）
 
-- This feature exceeds the response-time criterion.（这个功能超过了响应时间标准。）
-- I understand the term, but I cannot define the concept boundary.（我懂这个术语，但说不清概念边界。）
-- My prompt lacks context, constraints, and output format.（我的提示词缺少上下文、约束和输出格式。）
-- We have different claims about the same problem.（我们对同一个问题有不同主张。）
+All practical language units perform one of **three linguistic functions**:
 
-The goal of this chapter is not eloquence（文采）. It is placement. Language gives concepts a form that can be called, tested, revised, and acted on.
-
-::: {.callout-note title="Scope & Boundary"}
-This chapter is not a grammar manual, rhetoric course, or vocabulary list. It focuses on language as a concept interface（概念接口）: naming, distinguishing, questioning, arguing, narrating, and instructing.
-:::
-
-## Domain Language
-
-Language talks about the world through naming, statement, structure, definition, question, argument, narrative, and instruction. It asks:
-
-- What is this called?
-- What exactly am I saying?
-- What kind of sentence is this?
-- What question am I asking?
-- What claim am I making?
-- What story am I using?
-- What action should this language produce?
-
-Language is central to this book because RU placement depends on language. A concept is not fully placed until the reader can say it, write it, question it, and use it in a sentence.
-
-Language gives the reader a vocabulary for expressive causality（表达因果）:
+1. **Packaging Meaning（封装意义）**: Locking ideas into stable containers—**Word & Phrase**, **Concept**, **Sentence**, and **Text**.
+2. **Testing Validity（检验真伪与清晰度）**: Stress-testing whether a statement holds up—**Question** and **Argument**.
+3. **Directing Attention & Action（引导叙事与执行）**: Framing a storyline (**Narrative**) or specifying executable constraints for humans or AI (**Instruction**).
 
 ```text
-vague term → vague definition → vague question → weak answer
-（术语模糊 → 定义模糊 → 问题模糊 → 答案变弱）
-
-unclear claim → weak evidence → unstable argument
-（主张不清 → 证据弱 → 论证不稳定）
-
-vague prompt → noisy output → poor workflow
-（提示词模糊 → 输出噪声大 → 工作流变差）
+[Packaging Meaning]               [Testing Validity]         [Directing Action]
+Word/Phrase → Concept → Sentence/Text ──► Question + Argument ──► Narrative + Instruction
 ```
 
-Once this language is familiar, the reader can read, write, ask, argue, and instruct without stopping at every unclear unit.
+**Mechanism vs. Convention（语义机制 vs 命名约定）**:
+Separating *meaning-packaging* (definition), *validity-testing* (claim + evidence), and *direction* (prompt/instruction) is a core linguistic mechanism. Splitting those three functions into **8 Groups** is a clean **recall convention（人为约定）**.
 
-## Group Map
+| Function | Group | What Distinction It Names | Core Question in Language |
+|---|---|---|---|
+| Packaging | Word & Phrase（词与短语） | Precise domain term vs. loaded judgment label | Is this a sharp term or a lazy label? |
+| Packaging | Sentence（句子） | Checkable statement vs. callable action sentence | Does this sentence state a fact or drive action? |
+| Packaging | Text（文本） | Bounded structured document vs. scattered notes | Is this a coherent, reusable document? |
+| Packaging | Concept（概念） | Operational working definition vs. vague buzzword | What falls inside—and outside—this concept? |
+| Testing | Question（问题） | Root-narrowing diagnostic vs. ambiguity-clearing question | Does this question narrow the cause or clarify scope? |
+| Testing | Argument（论证） | Thesis claim vs. grounded evidence vs. countercase | Where are the claim, evidence, and counterargument? |
+| Directing | Narrative（叙事） | Selective storyline vs. complete factual record | What story arc is linking these events? |
+| Directing | Instruction（指令） | Constrained prompt/template vs. vague wish | Are goal, constraints, and format explicit? |
 
-Language has eight Groups. They are eight ways language makes the world usable.
-
-| Group | What It Names | Typical Question |
-|---|---|---|
-| Word & Phrase（词与短语） | naming units and short expressions（命名单元与短表达） | What should this be called? |
-| Sentence（句子） | units of judgment or action（判断或行动单位） | What exactly does this sentence do? |
-| Text（文本） | structured written or spoken wholes（结构化文本整体） | How is this expression organized? |
-| Concept（概念） | definitions, boundaries, and relations（定义、边界和关系） | What does this concept include and exclude? |
-| Question（问题） | inquiry structures（提问结构） | What kind of answer does this question seek? |
-| Argument（论证） | claim plus support（主张与支持） | What is being claimed, and why should anyone accept it? |
-| Narrative（叙事） | meaning through story and frame（通过故事和框架产生意义） | What story makes this event intelligible? |
-| Instruction（指令） | language that makes action happen（让行动发生的语言） | What should the receiver do next? |
-
-## Core Containers
-
-The following containers are not a complete language curriculum. They are the handles most needed for turning vague expression into callable language.
+## Core Containers & Associated Language（核心容器与关联语言）
 
 ### Word & Phrase
 
-Word & Phrase talks about naming, compression, retrieval, and shared reference. It asks: can this concept be named precisely enough to be called later?
+Separates **precision naming** from **blunt labeling**.
 
 #### Term
 
-**Primary position:** Language → Word & Phrase → Term
-
-Term is a word or phrase that precisely names a concept. A good term compresses a longer explanation into a stable handle.
-
-It solves the problem of repeating long explanations every time the concept appears. Once "RU" is defined, it can carry a whole concept efficiently.
-
-It can hold RU such as RU, Theme, Container, Subject Gain Principle, and domain language.
-
-**Common misplacement:** Term is often misplaced under Concept → Definition. A term names; a definition explains the boundary of what is named.
-
-**Associated positions:** Language → Concept → Definition; Mind → Memory → Retrieval Cue; Society → Group → Jargon Community.
-
-**Associated language:** define, adopt, borrow, clarify; precise, vague, accepted, disputed.
-
-**Use sentences:**
-
-- This term captures a concept I have been trying to name.
-- Using the right term reduces the need for long explanation.
-- I know the word, but I do not yet know the term.
+- **Primary position**: `Language → Word & Phrase → Term`
+- **Distinction**: A stable, bounded word pointing to a specific mechanism or object inside a domain.
+- **Leaf RUs**: `domain term`, `technical term`, `key phrase`, `referable unit`, `jargon`
+- **Associated language**: *verbs* `define`, `adopt`, `clarify`, `coin`; *adjectives* `precise`, `vague`, `standard`, `disputed`
+- **Associated positions**: `Language → Concept → Definition`; `Mind → Memory → Working Memory`
+- **Common misplacement**: Dropping impressive **jargon** without anchoring its working boundary.
+- **Use sentences**:
+  - *"Before we debate, let's **clarify** what this **domain term** actually covers."*
+  - *"A **precise** **term** compresses a whole paragraph into two callable words."*
 
 #### Label
 
-**Primary position:** Language → Word & Phrase → Label
-
-Label is a light classification tag. It holds RU such as tag, category, status, and priority label.
-
-**Common misreading:** A label is often treated as a definition. A label helps retrieval and navigation; it does not explain the concept.
-
-**Use sentence:** A label is not a definition, but it helps with retrieval.
+- **Primary position**: `Language → Word & Phrase → Label`
+- **Distinction**: A lightweight classification or status tag—useful for sorting, dangerous when a moral label replaces explanation.
+- **Leaf RUs**: `tag`, `category`, `status label`, `moral label`, `shorthand`
+- **Associated language**: *verbs* `attach`, `strip`, `replace`, `misapply`; *adjectives* `broad`, `loaded`, `provisional`, `blunt`
+- **Associated positions**: `Mind → Perception → Framing`; `Value → Standard → Quality Standard`
+- **Common misplacement**: Treating a **loaded label** (*"lazy"*, *"toxic"*) as a causal explanation.
+- **Use sentences**:
+  - *"Let's **strip** the **loaded label** and describe the concrete behavior instead."*
+  - *"Treat this **category** as a **provisional** **tag**, not a permanent verdict."*
 
 ### Sentence
 
-Sentence talks about judgment, action, definition, and classification. It asks: what function does this sentence perform?
+Separates **checkable propositions** from **action-triggering sentences**.
 
 #### Statement
 
-**Primary position:** Language → Sentence → Statement
-
-Statement is a sentence that makes a judgment about something. It turns a vague feeling into something that can be tested, qualified, or challenged.
-
-It solves the problem of hiding claims inside feelings. "I feel uneasy" may be real, but "This plan has an unpriced risk" is a clearer statement.
-
-It can hold RU such as assertion, observation, conclusion, and hypothesis.
-
-**Common misplacement:** Statement is often misplaced under Argument → Claim. A claim is a statement inside an argument; not every statement is yet an argued claim.
-
-**Associated positions:** Language → Argument → Claim; Mind → Cognition → Judgment; Value → Risk → Failure Risk.
-
-**Associated language:** make, verify, challenge, qualify; true, false, partial, unverified.
-
-**Use sentences:**
-
-- Can you turn that feeling into a clear statement?
-- This statement needs evidence.
-- The statement is too broad to be useful.
+- **Primary position**: `Language → Sentence → Statement`
+- **Distinction**: A clear proposition that can be verified, qualified, or falsified.
+- **Leaf RUs**: `assertion`, `observation`, `hypothesis`, `conclusion`, `premise`
+- **Associated language**: *verbs* `make`, `verify`, `qualify`, `challenge`; *adjectives* `checkable`, `unverified`, `partial`, `explicit`
+- **Associated positions**: `Language → Argument → Claim`; `Value → Standard → Acceptance Criteria`
+- **Common misplacement**: Speaking in vague hints that cannot be tested or confirmed.
+- **Use sentences**:
+  - *"Turn that hunch into one **explicit**, **checkable** **statement**."*
+  - *"We should **qualify** this **conclusion** until the primary numbers are **verified**."*
 
 #### Action Sentence
 
-**Primary position:** Language → Sentence → Action Sentence
-
-Action Sentence is a sentence that names a concrete action. It holds RU such as request, call to action, command, and single-step instruction.
-
-**Common misreading:** Action Sentence is often confused with a goal. A goal points to a desired state; an action sentence tells someone what to do next.
-
-**Use sentence:** "Write 500 words before noon" is clearer than "make progress."
+- **Primary position**: `Language → Sentence → Action Sentence`
+- **Distinction**: A short, live sentence that directly triggers a concrete next step or boundary.
+- **Leaf RUs**: `call to action`, `request`, `next-step line`, `boundary line`, `callable sentence`
+- **Associated language**: *verbs* `say`, `issue`, `trigger`, `commit to`; *adjectives* `crisp`, `callable`, `direct`, `executable`
+- **Associated positions**: `Work → Task → Single Action Task`; `Relationship → Boundary → Time Boundary`
+- **Common misplacement**: Knowing abstract definitions while lacking one **callable sentence** to actually speak.
+- **Use sentences**:
+  - *"Every core container should end with one **crisp** **action sentence** you can say under pressure."*
+  - *"Replace vague complaints with a **direct** **request**."*
 
 ### Text
 
-Text talks about structure, sequence, context, and reuse. It asks: how are sentences organized into a usable whole?
+Separates **bounded, reusable documents** from **ephemeral chat fragments**.
 
 #### Document
 
-**Primary position:** Language → Text → Document
-
-Document is a structured text that records information, rules, processes, or decisions for reuse.
-
-It solves the problem of keeping knowledge inside one person's head. A document turns personal understanding into a shared artifact.
-
-It can hold RU such as manual, specification, guide, contract, reference, and design doc.
-
-**Common misplacement:** Document is often misplaced under Work → Project Artifact. It may be a project artifact, but its language function is to preserve and transmit structured meaning.
-
-**Associated positions:** Work → Project → Project Artifact; Technology → System → Documentation; Society → Organization → Procedure.
-
-**Associated language:** create, update, reference, archive; current, outdated, complete, minimal.
-
-**Use sentences:**
-
-- I need to document this process.
-- A good document reduces repeated explanations.
-- The document is outdated, so the workflow keeps drifting.
+- **Primary position**: `Language → Text → Document`
+- **Distinction**: A structured written artifact with an explicit reader, scope, and versioned truth.
+- **Leaf RUs**: `specification`, `memo`, `design doc`, `reference guide`, `brief`
+- **Associated language**: *verbs* `draft`, `structure`, `update`, `archive`; *adjectives* `current`, `outdated`, `concise`, `authoritative`
+- **Associated positions**: `Work → Project → Project Artifact`; `Technology → System → API`
+- **Common misplacement**: Letting scattered chat threads act as an undocumented source of truth.
+- **Use sentences**:
+  - *"Compress the chat thread into a half-page **brief** so everyone reads the same **current** **document**."*
+  - *"Mark the old **specification** as **outdated** before publishing v2."*
 
 ### Concept
 
-Concept talks about definition, boundary, relation, and hierarchy. It asks: what does this unit mean, and where does its meaning stop?
+Separates **shared working boundaries** from **assumed dictionary meanings**.
 
 #### Definition
 
-**Primary position:** Language → Concept → Definition
-
-Definition is a boundary statement for a concept. It tells the reader what something is and what it is not.
-
-It solves the problem of using a concept before knowing its edges. A concept without a definition cannot be reliably called.
-
-It can hold RU such as formal definition, working definition, operational definition, and boundary condition.
-
-**Common misplacement:** Definition is often misplaced under Word & Phrase → Term. The term names; the definition sets the boundary.
-
-**Associated positions:** Mind → Cognition → Mental Model; Language → Word & Phrase → Term; Value → Standard → Acceptance Criteria.
-
-**Associated language:** define, refine, challenge, apply; precise, vague, formal, operational.
-
-**Use sentences:**
-
-- I need a clearer definition of this concept.
-- A good definition tells me what the concept includes and excludes.
-- Without a definition, this term is only a label.
+- **Primary position**: `Language → Concept → Definition`
+- **Distinction**: An operational boundary stating what a concept includes, what it excludes, and how to test borderline cases.
+- **Leaf RUs**: `working definition`, `operational definition`, `boundary condition`, `inclusion rule`
+- **Associated language**: *verbs* `define`, `refine`, `narrow`, `test`; *adjectives* `operational`, `fuzzy`, `precise`, `shared`
+- **Associated positions**: `Mind → Cognition → Mental Model`; `Value → Standard → Acceptance Criteria`
+- **Common misplacement**: Arguing for an hour because two speakers hold different **working definitions**.
+- **Use sentences**:
+  - *"Give me a **working definition**—and one example that does **not** count."*
+  - *"A **shared** **operational definition** ends half of all meeting debates in two minutes."*
 
 #### Core Concept
 
-**Primary position:** Language → Concept → Core Concept
-
-Core Concept is a foundational idea inside a domain. It holds RU such as first principle, key idea, central thesis, and foundational concept.
-
-**Common misreading:** A core concept is often treated as a buzzword. It becomes core only when it explains many other units in the domain.
-
-**Use sentence:** Once I grasp the core concept, the rest of the domain becomes easier to read.
+- **Primary position**: `Language → Concept → Core Concept`
+- **Distinction**: A load-bearing idea that organizes dozens of smaller cases into one generative principle.
+- **Leaf RUs**: `first principle`, `central thesis`, `anchor idea`, `organizing concept`
+- **Associated language**: *verbs* `anchor`, `derive`, `unpack`, `compress`; *adjectives* `foundational`, `load-bearing`, `central`, `generative`
+- **Associated positions**: `Mind → Cognition → Mental Model`; `Mind → Learning → Deliberate Practice`
+- **Common misplacement**: Burying the **load-bearing** idea beneath ten minor side details.
+- **Use sentences**:
+  - *"What is the one **central thesis** **anchoring** this entire chapter?"*
+  - *"Once you grasp the **foundational** **core concept**, the examples derive naturally."*
 
 ### Question
 
-Question talks about diagnosis, exploration, clarification, and answer type. It asks: what kind of answer is this language trying to produce?
+Separates **diagnostic narrowing** from **scope clarification**.
 
 #### Diagnostic Question
 
-**Primary position:** Language → Question → Diagnostic Question
-
-Diagnostic Question is a question used to identify the current state, cause, or failure point.
-
-It solves the problem of asking broad questions when the situation needs narrowing. "Why is this bad?" is weaker than "What changed before the failure appeared?"
-
-It can hold RU such as what question, where question, why question, how question, and root-cause question.
-
-**Common misplacement:** Diagnostic Question is often misplaced under Work → Problem. It serves problem-solving, but its primary function is linguistic: it shapes what can be found.
-
-**Associated positions:** Work → Problem → Root Problem; Body → Health → Symptom; Mind → Cognition → Mental Model.
-
-**Associated language:** ask, refine, sequence, answer; narrow, broad, leading, useful.
-
-**Use sentences:**
-
-- The diagnostic question should be: what changed?
-- A good diagnostic question narrows possible causes.
-- This question is too broad to diagnose anything.
+- **Primary position**: `Language → Question → Diagnostic Question`
+- **Distinction**: A targeted question that rules out whole branches of wrong causes (*"What changed right before it broke?"*).
+- **Leaf RUs**: `root-cause question`, `triage question`, `elimination query`, `boundary probe`
+- **Associated language**: *verbs* `ask`, `narrow`, `isolate`, `sequence`; *adjectives* `targeted`, `sharp`, `broad`, `leading`
+- **Associated positions**: `Work → Problem → Root Problem`; `Body → Health → Symptom`
+- **Common misplacement**: Asking vague venting questions (*"Why does this always happen?"*) that widen fog.
+- **Use sentences**:
+  - *"One **sharp** **diagnostic question** **isolates** the bottleneck faster than an hour of guessing."*
+  - *"Avoid **leading** questions when running root-cause triage."*
 
 #### Clarifying Question
 
-**Primary position:** Language → Question → Clarifying Question
-
-Clarifying Question removes ambiguity and checks shared understanding. It holds RU such as paraphrase check, specificity question, confirmation question, and definition check.
-
-**Common misreading:** Clarifying questions are often treated as interruptions. In complex work and relationships, they prevent expensive misunderstanding.
-
-**Use sentence:** Let me ask a clarifying question before I respond.
+- **Primary position**: `Language → Question → Clarifying Question`
+- **Distinction**: A question that surfaces hidden assumptions and ambiguous scope *before* execution starts.
+- **Leaf RUs**: `paraphrase check`, `scope check`, `specificity question`, `confirmation query`
+- **Associated language**: *verbs* `verify`, `surface`, `confirm`, `disambiguate`; *adjectives* `brief`, `concrete`, `explicit`, `preventive`
+- **Associated positions**: `Relationship → Conflict → Misunderstanding`; `Work → Plan → Step`
+- **Common misplacement**: Staying silent on fuzzy requirements out of politeness.
+- **Use sentences**:
+  - *"One **preventive** **clarifying question** today saves three days of rework."*
+  - *"Let me do a quick **paraphrase check** to **confirm** we mean the same deliverable."*
 
 ### Argument
 
-Argument talks about claim, support, evidence, counterargument, and testability. It asks: what is being asserted, and why should it be accepted?
+Separates **thesis**, **supporting proof**, and **stress-testing opposition**.
 
 #### Claim
 
-**Primary position:** Language → Argument → Claim
-
-Claim is the statement an argument tries to support. Without a claim, there is no argument; there is only information.
-
-It solves the problem of confusing facts, feelings, and conclusions. A claim must be inspectable.
-
-It can hold RU such as main claim, sub-claim, implicit claim, and rebuttal.
-
-**Common misplacement:** Claim is often misplaced under Sentence → Statement. A claim is a statement with argumentative pressure: it asks to be supported.
-
-**Associated positions:** Mind → Cognition → Judgment; Value → Standard → Evidence Standard; Language → Sentence → Statement.
-
-**Associated language:** state, support, defend, withdraw; strong, weak, controversial, accepted.
-
-**Use sentences:**
-
-- What is the main claim of this argument?
-- This claim needs stronger evidence.
-- You gave information, but I cannot find the claim.
+- **Primary position**: `Language → Argument → Claim`
+- **Distinction**: The exact thesis being asserted—stripped of tone and background filler.
+- **Leaf RUs**: `thesis`, `assertion`, `proposition`, `main point`, `position`
+- **Associated language**: *verbs* `state`, `support`, `qualify`, `rebut`; *adjectives* `bold`, `narrow`, `defensible`, `unsupported`
+- **Associated positions**: `Mind → Cognition → Cognitive Bias`; `Value → Standard → Benchmark`
+- **Common misplacement**: Reacting to a speaker's tone without isolating their actual **claim**.
+- **Use sentences**:
+  - *"State the **main point** in one sentence so we can test whether the **claim** is **defensible**."*
+  - *"An **unsupported** **assertion** stays an opinion no matter how fluently it is phrased."*
 
 #### Evidence
 
-**Primary position:** Language → Argument → Evidence
-
-Evidence is information used to support or challenge a claim. It holds RU such as data point, case study, source reference, empirical finding, and anecdote.
-
-**Common misreading:** Evidence is often confused with confidence. Feeling certain is not evidence.
-
-**Use sentence:** Where is the evidence for this claim?
+- **Primary position**: `Language → Argument → Evidence`
+- **Distinction**: Observable records, primary data, or concrete cases that actually bear on a claim.
+- **Leaf RUs**: `primary source`, `empirical data`, `benchmark record`, `concrete example`, `citation`
+- **Associated language**: *verbs* `cite`, `verify`, `weigh`, `corroborate`; *adjectives* `verifiable`, `anecdotal`, `primary`, `weak`
+- **Associated positions**: `Technology → Data → Dataset`; `Value → Ethics → Integrity`
+- **Common misplacement**: Mistaking AI fluency or confident style for **verifiable evidence**.
+- **Use sentences**:
+  - *"Always **verify** the **primary source** before **citing** a statistic."*
+  - *"**Anecdotal** stories illustrate a point, but they don't **corroborate** a general rule."*
 
 #### Counterargument
 
-**Primary position:** Language → Argument → Counterargument
-
-Counterargument is a serious challenge to a claim. It holds RU such as objection, opposing view, alternative explanation, and rebuttal.
-
-**Common misreading:** Counterargument is often treated as hostility. In strong thinking, it is a test of whether the claim can survive pressure.
-
-**Use sentence:** The best way to test this argument is to find the strongest counterargument.
-
-### Narrative
-
-Narrative talks about story, frame, event, meaning, and audience. It asks: what story makes this event intelligible?
-
-#### Personal Narrative
-
-**Primary position:** Language → Narrative → Personal Narrative
-
-Personal Narrative is the language form of a person's story about their experience and identity.
-
-It solves the problem of treating experience as raw fact. Experience becomes actionable meaning through narrative.
-
-It can hold RU such as life story, turning point, identity narrative, and origin story.
-
-**Common misplacement:** Personal Narrative is often misplaced under Mind → Self → Self-narrative. Mind holds the inner self-story; Language holds the expressed narrative form.
-
-**Associated positions:** Mind → Self → Self-narrative; Relationship → Connection → Bond; Society → Role → Public Identity.
-
-**Associated language:** tell, shape, rewrite, share; limiting, empowering, fixed, evolving.
-
-**Use sentences:**
-
-- My personal narrative shapes how I interpret events.
-- I can tell a different story about this failure.
-- This narrative is limiting what I think is possible.
-
-### Instruction
-
-Instruction talks about command, constraint, procedure, prompt, and execution. It asks: what should the receiver do next?
-
-#### Prompt
-
-**Primary position:** Language → Instruction → Prompt
-
-Prompt is an instruction given to AI or another language-processing agent. It translates a need into executable language.
-
-It solves the problem of expecting good output from vague input. A good prompt gives context, constraints, and expected output format.
-
-It can hold RU such as system prompt, user prompt, prompt template, prompt chain, and output format.
-
-**Common misplacement:** Prompt is often misplaced under Technology → AI Model. The model executes, but the prompt is primarily a language unit.
-
-**Associated positions:** Technology → AI Model → Language Model; Work → Workflow → AI Workflow; Language → Instruction → Instruction Template.
-
-**Associated language:** write, refine, test, constrain; vague, precise, short, detailed.
-
-**Use sentences:**
-
-- This prompt needs clearer constraints.
-- A good prompt includes context, constraints, and expected output format.
-- Prompt quality is language quality, not only tool skill.
-
-#### Instruction Template
-
-**Primary position:** Language → Instruction → Instruction Template
-
-Instruction Template is a reusable instruction pattern. It holds RU such as prompt pattern, standard instruction, reusable directive, and instruction format.
-
-**Common misreading:** A template is often treated as a shortcut. A good template is not a shortcut around thinking; it preserves thinking that has already been clarified.
-
-**Use sentence:** A good instruction template prevents me from forgetting key requirements.
+- **Primary position**: `Language → Argument → Counterargument`
+- **Distinction**: The strongest competing explanation or boundary case capable of weakening or falsifying a claim.
+- **Leaf RUs**: `counterexample`, `objection`, `edge case`, `steelman critique`, `falsifier`
+- **Associated language**: *verbs* `raise`, `address`, `steelman`, `refute`; *adjectives* `strongest`, `valid`, `overlooked`, `decisive`
+- **Associated positions**: `Mind → Cognition → Cognitive Bias`; `Mind → Learning → Deliberate Practice`
+- **Common misplacement**: Attacking weak strawmen instead of testing against the **strongest counterexample**.
+- **Use sentences**:
+  - *"If you cannot **steelman** the **strongest** **counterargument**, you don't fully understand your own claim."*
+  - *"One **decisive** **counterexample** forces us to narrow the rule's boundary."*
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch07-claim-evidence-lab"></div>
 :::
 
-## Misplacement Patterns
+### Narrative
 
-Language concepts are often misplaced because expression feels like thought, and wording feels like meaning.
+Separates **a structured story arc** from **neutral completeness**.
 
-| Misplaced As | Better Placement | Why It Matters |
-|---|---|---|
-| "I know the word" | Language → Concept → Definition | Knowing a word is not the same as knowing its boundary. |
-| "This is just a sentence" | Language → Sentence → Statement | A sentence may carry a judgment that needs evidence. |
-| "I asked a question" | Language → Question → Diagnostic Question / Clarifying Question | The type of question determines the type of answer. |
-| "This is a fact" | Language → Argument → Claim | Many "facts" in conversation are unsupported claims. |
-| "The AI is bad" | Language → Instruction → Prompt | Weak output may come from vague instruction. |
-| "This is my story" | Language → Narrative → Personal Narrative | A story can organize meaning without being the only possible frame. |
+#### Personal Narrative
 
-The point is not to reduce thought to language. The point is to notice when unclear language is making thought, work, or relationship harder than necessary.
+- **Primary position**: `Language → Narrative → Personal Narrative`
+- **Distinction**: The spoken or written storyline connecting your past events, turning points, and direction.
+- **Leaf RUs**: `origin story`, `turning point`, `story arc`, `case study`, `framing story`
+- **Associated language**: *verbs* `craft`, `retell`, `edit`, `reframe`; *adjectives* `coherent`, `selective`, `compelling`, `limiting`
+- **Associated positions**: `Mind → Self → Self-narrative`; `Value → Meaning → Narrative Significance`
+- **Common misplacement**: Forgetting that every **coherent** narrative is **selective** and omits competing facts.
+- **Use sentences**:
+  - *"My **origin story** sounds **compelling**, but let me check what facts that **story arc** left out."*
+  - *"**Editing** how I tell this **turning point** changes what options look possible next."*
 
-![From clear Domain Language to executable Work and feedback loops](assets/diagrams/language-work-pipeline.svg)
+### Instruction
 
-## Causal Chain
+Separates **explicit executable specifications** from **vague hopes**.
 
-Here is a common Language chain:
+#### Prompt
 
-```text
-vague term
-→ unclear definition
-→ weak question
-→ noisy answer
-→ poor action
+- **Primary position**: `Language → Instruction → Prompt`
+- **Distinction**: A structured input specifying goal, audience, constraints, and acceptance format for an AI or human collaborator.
+- **Leaf RUs**: `system prompt`, `task prompt`, `constraint block`, `output schema`, `few-shot example`
+- **Associated language**: *verbs* `specify`, `constrain`, `iterate`, `tighten`; *adjectives* `explicit`, `ambiguous`, `reproducible`, `grounded`
+- **Associated positions**: `Technology → AI Model → Language Model`; `Technology → Workflow → AI Workflow`
+- **Common misplacement**: Typing one **ambiguous** line and blaming the model for generic output.
+- **Use sentences**:
+  - *"When an LLM outputs fluff, **tighten** the **prompt** with explicit **constraints** and one **few-shot example**."*
+  - *"A **reproducible** **prompt** states both what to include and what to exclude."*
 
-（术语模糊 → 定义不清 → 问题变弱 → 答案噪声大 → 行动变差）
-```
+#### Instruction Template
 
-The useful move is to place the first RU correctly. If the first RU is Term, the system should not start with "I need more information." It should start with naming, defining, and checking whether everyone is using the same language.
+- **Primary position**: `Language → Instruction → Instruction Template`
+- **Distinction**: A reusable specification skeleton for recurring tasks (bug reports, briefs, review checklists).
+- **Leaf RUs**: `prompt template`, `brief template`, `checklist spec`, `review rubric`, `SOP block`
+- **Associated language**: *verbs* `standardize`, `reuse`, `adapt`, `maintain`; *adjectives* `reusable`, `lean`, `consistent`, `modular`
+- **Associated positions**: `Work → Method → Template`; `Technology → Automation → Rule-based Automation`
+- **Common misplacement**: Rewriting instructions from scratch every week and omitting critical edge cases.
+- **Use sentences**:
+  - *"Turn that recurring request into a **lean**, **reusable** **instruction template**."*
+  - *"A clear **review rubric** keeps feedback **consistent** across drafts."*
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch07-prompt-precision-lab"></div>
 :::
 
-## Placement Practice
+## Reading a Full Causal Chain in Language（用领域语言读通完整因果链）
 
-Place each RU. Give a primary position, one associated position, and one use sentence.
-
-1. acceptance criteria
-2. vague prompt
-3. "this is obviously true"
-4. personal origin story
-5. "what changed before the bug appeared?"
-
-Example:
+> *"An **ambiguous term** hid two conflicting **working definitions**. Once we asked one **clarifying question**, isolated the exact **claim**, checked **primary evidence**, and **tightened** the **instruction template**, the whole team aligned in five minutes."*
 
 ```text
-RU: vague prompt
-Primary position: Language → Instruction → Prompt
-Associated position: Technology → AI Model → Language Model
-Use sentence: The output is weak because my prompt did not specify context or constraints.（输出弱，是因为我的提示词没有说明上下文或约束。）
+ambiguous term (Term)
+→ conflicting working definitions (Definition)
+→ clarifying question (Clarifying Question)
+→ verified claim & evidence (Argument)
+→ tightened instruction template (Instruction)
 ```
 
-Possible placements:
+![Language → Work pipeline showing how sharp units power real execution](assets/diagrams/language-work-pipeline.svg)
 
-| RU | Primary Position | Associated Position | Use Sentence |
-|---|---|---|---|
-| acceptance criteria | Language → Concept → Definition | Value → Standard → Acceptance Criteria | We need a clearer definition of what counts as done. |
-| vague prompt | Language → Instruction → Prompt | Technology → AI Model → Language Model | My prompt is too vague for the output I want. |
-| "this is obviously true" | Language → Argument → Claim | Mind → Cognition → Cognitive Bias | This claim feels obvious, but it still needs support. |
-| personal origin story | Language → Narrative → Personal Narrative | Mind → Self → Self-narrative | My origin story shapes what I think I am allowed to become. |
-| "what changed before the bug appeared?" | Language → Question → Diagnostic Question | Work → Problem → Root Problem | This diagnostic question narrows the search space. |
+## Language Transfer & Counterexample Check（变式、反例与语言边界检验）
 
-## Chapter Output
+1. **RU vs. Associated Language（词性边界检验）**: In *"We must **verify** the **primary source** before **citing** that **claim**,"* which words are RUs?
+   - *Answer*: `primary source` (`Evidence`) and `claim` (`Claim`) are **RUs**; `verify` and `citing` are **Associated Verbs**.
+2. **Primary vs. Associated Position（主位置 vs 关联位置变式）**: Where does `prompt` live primarily, and where does it connect?
+   - *Answer*: Primary: `Language → Instruction → Prompt`; Associated: `Technology → Workflow → AI Workflow` and `Work → Task → Single Action Task`.
+3. **Domain Boundary Counterexample（领域边界反例）**: *"Our specification document has crisp definitions, verified evidence, and zero ambiguity—yet two weeks later nothing has been built."*
+   - *Answer*: Language has finished its job; the missing vocabulary is **Work** (*process goals, single action tasks, milestones, project artifacts,* and *feedback loops*).
 
-After this chapter, the reader should have a Language map that can turn vague expression into placed language units:
+## Chapter Output & Next Tension（本章输出与下一张力）
 
 ```text
-"I can't say it clearly"
-→ Term / Definition / Statement / Diagnostic Question / Claim / Prompt
-→ clearer expression and better action
+Vague: "It's confusing / I can't explain it."
+Placed Language Units:
+  RU (Working Definition / Clarifying Question / Claim + Evidence / Prompt)
+  + Associated Verb/Adj (clarify / qualify / verify / tighten / operational)
+  → shareable, testable, executable English
 ```
 
-Language is not decoration. It is how concepts become usable in thought, work, relationships, and technology.
+::: {.callout-note title="Next Tension（继续推进：话说清楚了，但如何谈论「把想法做成真实产物」的执行语言？）"}
+The counterexample above marks Language's boundary: **a spotless document changes nothing in reality until it enters execution.** Language has no words for *task granularity, milestones, deliverables,* or *error-driven iteration*. That language gap forces **Work** to grow next.
+:::

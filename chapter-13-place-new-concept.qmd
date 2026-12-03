@@ -2,148 +2,120 @@
 title: "Placing a New Concept（安置一个新概念）"
 ---
 
-::: {.callout-important title="Growth Tension from Stage 3（生长张力：地图画好了，但陌生概念不会自己排队入座）"}
-**Why this module had to appear:** Stage 3 gave you all eight domain languages and the full map. Yet the very next day, a podcast or article throws an unfamiliar term at you (*"attention residue"*, *"platform lock-in"*, *"cognitive offloading"*). Reading a definition is not enough—you need a repeatable **6-step live placement loop** to seat any new concept on the fly.
+::: {.callout-important title="Growth Tension from Stage 3（生长张力：八大领域语言都听懂了，但明天遇到陌生新词怎么办？）"}
+**Why this live loop had to appear:** Stage 3 gave you the core RUs and orbiting verbs of all eight domain languages. Yet tomorrow morning, an English article or podcast will throw a brand-new term at you that isn't printed in any chapter—like *"cognitive offloading"*, *"platform lock-in"*, or *"attention residue."* Looking up a dictionary gloss is not enough; you need a fast **6-step live placement loop** to seat any unfamiliar term into callable language on the fly.
 :::
 
-## Opening Problem
+## Starting From a Real Language Bottleneck（从真实语言卡点出发）
 
-What should the reader do when a new concept appears?
+Most learners react to an unfamiliar English term by opening a dictionary, reading a 15-word definition, nodding once, and forgetting it by Thursday.
 
-Most people react to a new concept by trying to understand its definition immediately. That is useful, but incomplete. A concept becomes readable only after the reader knows what kind of world it belongs to. The first question is not “What does this word mean?” The first question is:
+Why does a dictionary definition fail to stick? Because it tells you *what words translate it* without telling you **which domain world it speaks from, which Container holds it, which verbs operate on it, and what sentence it unlocks.**
 
-> Where does this concept speak from?
+The first question when a new term arrives is never *"What is its dictionary translation?"* It is:
 
-This chapter turns the eight Theme Toolboxes into a placement method.
+> **Which domain language is this term speaking from—and is it a spine RU or Associated Language?**
 
 ![Dual operational loops for placing a new concept (Ch 13) and diagnosing messy problems (Ch 14)](assets/diagrams/placement-diagnosis-flow.svg)
 
-## Step 1: Hear the Domain Language
+## The Six-Step Live Placement Loop（六步现场安置法）
 
-Before defining a concept, listen to the kind of language around it.
+### Step 1: Run the RU & Subject Gain Gate（先过门卫与词性边界）
 
-- If the text talks about sleep, pain, energy, breathing, fatigue, or sensation, begin with **Body**.
-- If it talks about attention, emotion, memory, belief, bias, or decision, begin with **Mind**.
-- If it talks about terms, claims, definitions, arguments, prompts, or documents, begin with **Language**.
-- If it talks about tasks, projects, skills, feedback, workflow, or output, begin with **Work**.
-- If it talks about trust, boundary, intimacy, conflict, or roles between people, begin with **Relationship**.
-- If it talks about institutions, markets, rules, organizations, or platforms, begin with **Society**.
-- If it talks about tools, software, data, models, systems, or automation, begin with **Technology**.
-- If it talks about cost, risk, purpose, standards, ethics, or meaning, begin with **Value**.
+Check two things in five seconds:
+1. **Subject Gain**: Will this term sharpen recurring reading, speaking, or judgment? If not, leave it as External Knowledge.
+2. **Spine vs. Orbit**: Is it a pointable **RU** (`platform lock-in`, `cognitive offloading`), or a verb/adjective (`throttle`, `deterministic`)? If it is a verb or adjective, attach it as **Associated Language** to an existing Container instead of forcing it onto the tree spine!
 
-This first placement does not need to be perfect. It only needs to stop the concept from floating.
+### Step 2: Hear the Domain Language (Primary Theme)
 
-## Step 2: Locate the Group
+Listen to the surrounding words and causal verbs to identify which Theme speaks *first*:
 
-After choosing a Theme, ask which Group is active. A Group is the concept’s first neighborhood（第一邻域）.
+- capacity, sleep, pain, breathing, recovery → **Body**
+- attention, framing, working memory, bias, self-story → **Mind**
+- term, working definition, claim, evidence, prompt → **Language**
+- goal, single action task, artifact, root problem, feedback → **Work**
+- trust, boundary, intimacy, coordination, relational role → **Relationship**
+- organization, labor market, platform rule, social norm → **Society**
+- tool, AI model, data pipeline, API, automation, workflow → **Technology**
+- priority, opportunity cost, risk, acceptance criteria, ethics → **Value**
 
-For example:
+This first placement does not need to be eternal—it only needs to stop the term from floating.
 
-- “Burnout” may begin in Body → Energy and Mind → Emotional Regulation.
-- “Prompt” belongs first to Language → Instruction, with a link to Technology → AI Workflow.
-- “Salary” may belong to Society → Market and Value → Benefit.
-- “Boundary” belongs to Relationship → Boundary, with links to Body, Mind, Language, Work, and Value → Ethics.
+### Step 3: Locate the Group & Container
 
-If one concept seems to belong everywhere, do not panic. Choose the primary position first, then write the associated positions separately.
+Narrow from Theme to **Group** (the semantic neighborhood), then seat the term inside a reusable **Container**:
 
-## Step 3: Choose the Container
+- `platform lock-in` → `Technology → Technology Platform → Cloud Platform` (Leaf RU)
+- `cognitive offloading` → `Mind → Memory → Working Memory` (Leaf RU)
+- `proxy error` → `Value → Risk → Assessment Risk` (Leaf RU)
 
-A Container is the level where the concept becomes actionable. It is specific enough to guide use, but general enough to hold many examples.
+Ask: *What confusion does this Container resolve, and what nearby concept is it easily confused with?*
 
-Use these questions:
+### Step 4: Add Associated Positions（补上跨树关联，不复制主树）
 
-- What problem does this concept help solve?
-- What mistaken concept is it often confused with?
-- What action does it make possible?
-- What sentence can I say with it?
+Strong concepts touch multiple worlds. Keep **one Primary Position** and list cross-domain links as **Associated Positions**:
 
-Example:
+- `cognitive offloading` — Primary: `Mind → Memory → Working Memory`; Associated: `Technology → Tool → Cognitive Tool`; `Language → Text → Document`.
+- `platform lock-in` — Primary: `Technology → Technology Platform → Cloud Platform`; Associated: `Society → Platform Ecology → Creator Economy`; `Value → Risk → Failure Risk`.
 
-Concept: “Opportunity cost.”
+> **Rule**: Primary Position says *what the concept is*. Associated Positions say *what else it touches*.
 
-- Theme: Value.
-- Group: Cost.
-- Container: Opportunity Cost.
-- Problem solved: it shows what is lost by choosing one path.
-- Common misplacement: only counting money.
-- Use sentence: “The real cost includes the option I cannot pursue.”
+### Step 5: Attach Associated Language（绑定高频动词与形容词）
 
-## Step 4: Add Associated Positions
-
-Many strong concepts have one primary position and several associated positions（关联位置）.
-
-For example:
-
-- “Sleep” begins in Body, but affects Mind, Work, Relationship, and Value.
-- “AI workflow” begins in Technology, but links to Language, Work, and Value.
-- “Trust repair” begins in Relationship, but uses Language and requires Value.
-- “Career path” begins in Society, but links to Work, Value, and Mind → Self.
-
-The rule is:
-
-> Primary position tells the reader what the concept is. Associated positions tell the reader what the concept touches.
-
-## Step 5: Write a Placement Card
-
-Use this short card:
+Never store a "lonely noun." Capture 2–4 verbs and adjectives that native speakers actually pair with this RU:
 
 ```text
-Concept:
-Primary Theme:
-Group:
-Container:
-Problem it helps solve:
-Common misplacement:
-Common misreading:
-Associated positions:
-Use sentence:
-One real example:
+Leaf RU: platform lock-in
+Primary Position: Technology → Technology Platform → Cloud Platform
+Associated Positions: Society → Rule → Platform Rule; Value → Cost → Opportunity Cost
+Associated Language: verbs (avoid, deepen, migrate off, hedge against); adjectives (tight, costly, portable)
+Common Misplacement: blaming "bad tech" instead of naming vendor coupling
 ```
 
-This card turns reading into a repeatable practice. It also prevents the book from becoming an encyclopedia.
+### Step 6: Test With One Callable Sentence（用一句真实英文验收）
 
-## Step 6: Test With a Sentence
+A concept is placed only when it produces a live, natural English sentence—not a textbook gloss.
 
-A concept is placed well when it can produce a clear sentence.
-
-Weak placement:
-
-> “Motivation is important.”
-
-Better placement:
-
-> “Motivation belongs first to Mind because it describes action readiness（行动准备度）, but it must be linked to Work when I design tasks and to Value when I decide whether the action matters.”
-
-The better sentence is longer because it carries position, function, and connection.
+- **Weak (dictionary gloss)**: *"Cognitive offloading means using external tools to reduce mental load."*
+- **Placed (callable sentence)**: *"My working memory is overloaded, so I'll use **cognitive offloading** onto a one-page outline before drafting."*
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch13-six-step-placer"></div>
 :::
 
-## Placement Errors
+## Seven Recurring Placement Errors（七类高频错位）
 
-Common errors include:
+Watch for these seven language-collapse traps when placing new concepts:
 
-- placing everything under Mind because it is felt internally;
-- placing everything under Value because it seems important;
-- placing a social structure as personal weakness;
-- placing a technical workflow as a tool problem;
-- placing a language problem as intelligence;
-- placing a body signal as laziness;
-- placing relational boundary as rejection.
-
-The cure is not more information. The cure is better position.
+- Placing bodily signals under `Mind` or `Value` (*"laziness"* for `sleep debt`).
+- Placing everything felt internally under `Mind` (*"anxiety"* for `Body → Stress Response`).
+- Placing a structural/platform rule under `Value` (*"my ideas are bad"* for `Society → Platform Rule`).
+- Placing an ambiguous instruction under `Technology` (*"AI is dumb"* for `Language → Prompt`).
+- Placing a missing habit under `Technology` (*"this app doesn't work"* for `Work → Recurring Task`).
+- Placing a protective limit under `Conflict` (*"being cold"* for `Relationship → Time Boundary`).
+- Dropping raw verbs or adjectives (`efficient`, `quickly`) onto the RU spine instead of into **Associated Language**.
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch13-placement-error-audit"></div>
 :::
 
-## Chapter Output
+## Variants & Counterexamples（变式与反例检验）
 
-After this chapter, the reader should be able to take a new concept and produce a placement card. The minimum output is:
+1. **Variant（变式）**: You encounter the English phrase *"scope creep"* in a product article. Run Steps 1–6 in 20 seconds.
+   - *Check*: Spine RU (`Work → Project → Milestone` or `Work → Plan → Step`); Associated: `Language → Concept → Definition` + `Value → Importance → Trade-off Decision`; Verbs: `prevent, contain, flag, cut`; Sentence: *"Explicit acceptance criteria help us **flag** **scope creep** before it breaks the timeline."*
+2. **Counterexample（反例）**: You read the verb *"de-escalate"* and try to make it a new Container under `Relationship → Conflict`. What went wrong?
+   - *Check*: `de-escalate` is a verb (**Associated Language**), not a Container. Attach `de-escalate` to `Relationship → Conflict → Conflict Resolution` (or use the nominal RU `de-escalation` as a Leaf inside it).
 
-> This concept belongs first to ___, under ___, inside ___, because it helps me understand ___.
+## Chapter Output & Next Tension（本章输出与下一张力）
 
-::: {.callout-note title="Next Tension（继续推进：新概念会安置了，但真实困境根本不是单个概念）"}
-Placing a single neat concept from a book is clean. Real life is rarely that polite: Tuesday arrives as a single tangled emotional knot (*"I'm exhausted, my project is stuck, and I feel resentful"*). That tension forces the second Stage 4 loop: **Conceptual Diagnosis**.
+```text
+Minimum Live Output:
+[New Term] sits first in [Theme → Group → Container],
+links to [Associated Positions],
+orbits with verbs [___ / ___],
+and powers this sentence: "[___]."
+```
+
+::: {.callout-note title="Next Tension（继续推进：单个陌生新词会安置了，但真实阅读和生活抛来的是一整团跨领域乱麻）"}
+Placing one neat term from an article is clean. Real life and dense arguments rarely arrive one word at a time—they arrive as a tangled multi-domain knot (*"I can't focus, my draft is stuck, my teammate is tense, and AI feels noisy"*). That tension forces the second Stage 4 operational loop: **Conceptual Diagnosis With the RU Tree**.
 :::

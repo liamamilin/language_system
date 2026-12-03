@@ -1,171 +1,90 @@
 ---
-title: "Stage 3 Synthesis: The Eight-Theme Map（第三阶收束：八大主题全景图）"
+title: "Stage 3 Synthesis: The Eight-Theme Map（第三阶收束：八大领域语言全景图）"
 ---
 
 ::: {.callout-important title="Why the Map Appears Here—Not on Page 1（为什么全景图直到这里才出现？）"}
-Notice what just happened across Stage 3: we did **not** hand you eight parallel buckets to memorize. Instead, each domain language was **forced into existence by the concrete limit of the one before it**:  
-`Body` (physical base) → `Mind` (inner processing) → `Language` (shareable expression) → `Work` (execution & feedback) → `Relationship` (interpersonal arrangements) → `Society` (roles, markets & rules) → `Technology` (mediated scale) → `Value` (judgment & compass).  
-Now that you have heard every domain speak, zoom out to see the whole tree at once.
+Notice what just happened across Stage 3: we did **not** hand you an 8×8 vocabulary wall on Page 1 and ask you to memorize it. Instead, each **domain language** grew out of the exact expressive limit of the one before it:  
+`Body` (physical substrate) → `Mind` (inner processing) → `Language` (external interface) → `Work` (execution & feedback) → `Relationship` (interpersonal arrangements) → `Society` (macro structures & rules) → `Technology` (technical mediation) → `Value` (judgment & standards).  
+Now that you have met the core RUs and associated verbs/adjectives of all eight worlds, zoom out to see the full language map at once.
 :::
 
-## Opening Problem
+## Rebuilding the Generative Arc（回看全景：八种领域语言如何咬合）
 
-What does the complete personal RU Tree look like once all eight domain languages have grown?
+Viewed from above, the eight Themes interlock into **four complementary language pairs**:
 
-The eight Themes naturally interlock into four complementary tensions:
-
-- **Inner Runtime**: Body → Mind
-- **Expression to Action**: Language → Work
-- **People to Structure**: Relationship → Society
-- **Scale to Compass**: Technology → Value
-
-Each neighbor influences the next, yet each Theme keeps its own independent language. Body is not Mind. Language is not Work. Relationship is not Society. Technology is not Value.
+- **Inner Runtime（内在运行）**: **Body ↔ Mind** — physical capacity and signals (`sleep debt, mental energy, sensory threshold`) vs. inner processing (`working memory, framing, cognitive bias, self-narrative`).
+- **Expression to Action（表达到行动）**: **Language ↔ Work** — symbolic precision (`working definition, claim, evidence, prompt`) vs. execution architecture (`single action task, project artifact, root problem, feedback loop`).
+- **People to Structure（人际到结构）**: **Relationship ↔ Society** — interpersonal agreements (`reliability, time boundary, trust repair, coordination`) vs. supra-individual structures (`labor market, platform rule, social norm, career path`).
+- **Scale to Compass（杠杆到标尺）**: **Technology ↔ Value** — technical mediation (`language model, data pipeline, validation gate, hybrid workflow`) vs. evaluative judgment (`priority, opportunity cost, sunk cost, acceptance criteria, integrity`).
 
 ![The Eight-Theme Map arranged in four complementary pairs](assets/diagrams/eight-theme-map.svg)
 
-## The Eight Themes
+::: {.callout-note title="Mechanism vs. Convention（语言机制 vs 设计约定）"}
+A Cognitive-First language learner always separates **what is structurally true** from **what is a practical memory convention**:
 
-### Body（身体）
+- **Derivable Linguistic Mechanism（可推导语言机制）**: RUs sit on the tree spine (`Theme → Group → Container → Leaf`); verbs, adjectives, and adverbs orbit them as **Associated Language** (`deplete, offload, verify, throttle, uphold`). When you own both the RU and its domain collocations, you read full causal chains without pausing to decode individual words.
+- **Practical Naming Convention（人为约定）**: Organizing personal life into **exactly 8 Themes × 8 Groups** is a clean chunking convention for human recall—not an immutable law of nature. In Stage 5, you will learn how to move, split, or merge containers as your own vocabulary evolves.
+:::
 
-Body is the domain of physical condition: energy, sleep, stress, pain, movement, nutrition, breathing, recovery, and health signals.
+## The Eight Domain Languages at a Glance（八种领域语言速览）
 
-Its core question:
-
-> What physical condition is supporting or limiting the system?
-
-### Mind（心智）
-
-Mind is the domain of attention, emotion, memory, belief, motivation, learning, decision, self-narrative, and regulation.
-
-Its core question:
-
-> What inner process is shaping perception, feeling, judgment, and action?
-
-### Language（语言）
-
-Language is the domain of terms, definitions, statements, questions, arguments, narratives, prompts, documents, and instructions.
-
-Its core question:
-
-> What needs to be said, named, clarified, argued, or instructed?
-
-### Work（工作）
-
-Work is the domain of goals, tasks, projects, plans, workflows, feedback, practice, output, and artifacts.
-
-Its core question:
-
-> How does intention become action and result?
-
-### Relationship（关系）
-
-Relationship is the domain of connection, trust, boundary, intimacy, conflict, cooperation, influence, and relational role.
-
-Its core question:
-
-> What is the arrangement between people?
-
-### Society（社会）
-
-Society is the domain of roles, groups, organizations, institutions, markets, rules, careers, and platform ecologies.
-
-Its core question:
-
-> What social structure is shaping this situation?
-
-### Technology（技术）
-
-Technology is the domain of tools, software, AI models, data, systems, platforms, automation, and workflows.
-
-Its core question:
-
-> What technical object mediates action, and where does it sit in the system?
-
-### Value（价值）
-
-Value is the domain of importance, benefit, cost, risk, purpose, standard, ethics, and meaning.
-
-Its core question:
-
-> What matters, according to which standard, at what cost and risk?
+| Theme | Core Domain RUs | Signature Associated Verbs | Reading / Speaking Question |
+|---|---|---|---|
+| **Body（身体）** | sleep debt, mental energy, sensory threshold, pain signal | deplete, restore, accumulate, regulate | What physical condition is being named? |
+| **Mind（心智）** | framing, attention residue, working memory, mental model | offload, reframe, update, check for | What inner process is being described? |
+| **Language（语言）** | working definition, claim, evidence, prompt | clarify, qualify, verify, tighten | What linguistic unit is being tested? |
+| **Work（工作）** | single action task, project artifact, root problem, feedback loop | carve out, ship, trace, tighten | What execution structure is active? |
+| **Relationship（关系）** | reliability, time boundary, trust repair, coordination | set, uphold, rebuild, clarify | What interpersonal arrangement is named? |
+| **Society（社会）** | labor market, platform rule, social norm, career path | price, throttle, govern, compound | What macro structure is shaping this? |
+| **Technology（技术）** | language model, data pipeline, validation gate, hybrid workflow | ingest, ground, automate, halt | What technical layer mediates this? |
+| **Value（价值）** | priority, opportunity cost, sunk cost, acceptance criteria | weigh, write off, uphold, cap | What trade-off or standard is applied? |
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch04-eight-theme-explorer"></div>
 :::
 
-## How the Themes Work Together
+## How Eight Domain Languages Interlock in One Paragraph（八域语言如何织成一段真实英文）
 
-A real situation often crosses several Themes.
+Read this single paragraph and notice how naturally all eight domains interlock when you recognize each RU and its orbiting verbs:
 
-Example:
+> *"Two short nights built up **sleep debt** (`Body`) and **overloaded** my **working memory** (`Mind`). Instead of writing a crisp **problem statement** (`Language`), I left an unsplit **project** on my list (`Work`), blurred a **time boundary** (`Relationship`), panicked over a **platform rule** drop (`Society`), blamed my **productivity tool** (`Technology`), and ignored the **opportunity cost** (`Value`)."*
 
-> "I cannot finish this project."
-
-Possible placements:
-
-- Body: low energy or poor sleep.
-- Mind: attention fragmentation or fear.
-- Language: unclear problem statement.
-- Work: no next action or feedback loop.
-- Relationship: unclear collaboration role.
-- Society: organizational rule or market pressure.
-- Technology: tool or workflow failure.
-- Value: unclear priority or standard.
-
-The tree does not force one answer. It helps the reader separate the problem into positions.
+The tree does not force one rigid label on a messy paragraph; it lets you see **every RU's exact address** and follow the entire causal chain at reading speed.
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch04-multi-theme-decomposer"></div>
 :::
 
-## Avoiding Encyclopedia Mode
+## Take the 60-Second Language Test: What's Your Domain Vocabulary Profile?（测测你的「英文表达词库偏科症」）
 
-The RU Tree is not trying to list all knowledge. A Theme is not a subject field. A Group is not a textbook chapter. A Container is not a dictionary entry.
+Everyone has a **vocabulary blind spot**—some learners rely on *"very good / very tired / very busy"* across all eight domains; others memorize 8,000 isolated nouns without their orbiting verbs. Take this 60-second contrast-humor test to see your **Domain Vocabulary Archetype** and download a **screenshot-ready diagnostic poster card**.
 
-The test is always:
+::: {.content-visible when-format="html"}
+<div data-ru-toy="stage3-vocab-profile-quiz"></div>
+:::
 
-> Does this placement help me understand, judge, act, regulate, express, create, or grow?
+## Replay the Full Growth Chain in 2 Minutes（2 分钟重演全书张力演化）
 
-If not, the structure is becoming decorative.
-
-## Domain Language First
-
-Each Theme teaches a language.
-
-Body teaches the language of condition. Mind teaches the language of processing. Language teaches the language of expression. Work teaches the language of action. Relationship teaches the language of access and repair. Society teaches the language of structure. Technology teaches the language of mediated action. Value teaches the language of judgment.
-
-When the domain language is familiar, reading becomes easier. The reader no longer fights every term. They can follow the causal chain.
-
-## Play for 2 Minutes: Watch Tension Force Every Stage to Grow
-
-Before moving into live practice, replay the entire **Seed → Tension → Growth** chain in 2 minutes. Start with zero structure and survive five escalating language traps—each trap snaps your current toolkit and unlocks the exact module that solves it.
+Before stepping into Stage 4 (live placement of brand-new words and multi-domain diagnosis), replay the full **Seed → Tension → Growth** chain in two minutes.
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="growth-tension-simulator"></div>
 :::
 
-## Chapter Output
+## Chapter Output（本章输出）
 
-After this chapter, the reader should be able to ask eight placement questions:
+After Stage 3, whenever you read a dense English passage or want to upgrade a vague sentence, run the eight-domain scan:
 
 ```text
-Is this Body?
-Is this Mind?
-Is this Language?
-Is this Work?
-Is this Relationship?
-Is this Society?
-Is this Technology?
-Is this Value?
+1. Spot the RU (noun/concept unit) vs. Associated Language (verb/adj).
+2. Route the RU to its Primary Theme (Body / Mind / Language / Work / Relationship / Society / Technology / Value).
+3. Pair it with one natural domain verb to produce a callable English sentence.
 ```
-
-The answer may be more than one. But one Theme usually speaks first.
 
 ::: {.callout-important title="Stage 3 Closed Loop & Next Tension（第三阶闭环与生长边界）"}
 **What is already complete right now:**  
-You now hear all eight domain languages and can see the complete Eight-Theme Map without collapsing one domain into another.
+You now own the core RUs, Leaf clusters, and Associated Verbs/Adjectives of all eight domain languages, and you can read multi-domain causal chains without pausing to decode terms word by word.
 
 **The concrete tension that forces Stage 4 to grow:**  
-A map on a desk is clean; **real life is not.** Tomorrow morning, an article will throw a brand-new buzzword at you that isn't in any table—and an hour later, a real crisis will hit you as one tangled emotional knot (*"I can't focus, my teammate annoyed me, and AI makes my skills feel shaky"*). Knowing the eight languages passively is not enough; you need **live operational loops** to place unknown concepts and untangle messy knots under fire.
+A clean map of known containers is only half the game. Tomorrow morning, an article or podcast will throw a **brand-new unfamiliar term** at you that isn't printed in any chapter—and an hour later, a real situation will arrive as a dense multi-domain knot. To stay fluent in the wild, you need **live operational loops** for placing unknown words on the fly and diagnosing tangled problems.
 :::
-

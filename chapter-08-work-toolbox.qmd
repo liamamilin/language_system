@@ -2,449 +2,317 @@
 title: "Work Toolbox（工作工具箱）"
 ---
 
-::: {.callout-important title="Growth Tension from Language（生长张力：话说得很清楚，为什么现实世界还是纹丝不动？）"}
-**Why this domain language had to appear next:** Language turned foggy thoughts into sharp claims and definitions—**yet a crisp sentence changes nothing in reality by itself.** People can write eloquent notes and still stall for weeks because an idea has not been broken into process goals, single action tasks, artifacts, and feedback loops. That tension forces **Work** to grow out of Language.
+::: {.callout-important title="Growth Tension from Language（生长张力：话说清楚了，如何谈论「把想法变成真实产出」的执行语言？）"}
+**Why this domain language comes next:** Language gave you crisp terms, claims, and prompts. Yet the moment an idea moves from page to reality, vague words like *"busy"*, *"stuck"*, or *"working on it"* hide what actually stalled execution. To read project reports, coordinate deliverables, and turn effort into skill gain, **Work** domain language must grow out of Language.
 :::
 
-## Opening Problem
+## Starting From a Real Language Bottleneck（从真实语言卡点出发）
 
-Why does effort fail to become progress?（为什么努力没有变成进展？）
+Compare two English updates on the exact same stalled week:
 
-Work is where inner state, thought, language, tools, and value judgment become action. A person can have energy, ideas, and clear language, yet still fail to produce stable results if the work structure is weak.
+- **Vague learner sentence**: *"I've been really busy working on my project all week, but I'm still stuck."*
+- **Domain-language passage**: *"My **outcome goal** sat on the list as a whole **project**, not a **single action task**. Once I **scoped** one **milestone**, shipped a rough **project artifact**, and **closed** a fast **feedback loop**, the **root problem** became obvious."*
 
-When Work language is weak, a person says:
+Once you own the **Work** vocabulary—its **RUs** (*outcome goal, single action task, milestone, project artifact, root problem, feedback loop*) and its **associated verbs/adjectives** (*scope, ship, iterate, isolate, recurring, actionable*)—you can read engineering memos, product specs, and work guides at full speed without pausing to decode terms.
 
-- "I am busy."
-- "I have too many tasks."
-- "This project is stuck."
-- "I worked hard, but I did not improve."
+- **Object of Study（语言研究对象）**: The English vocabulary of execution—goals, sequenced plans, executable tasks, repeatable methods, bounded projects, targeted practice, root problems, and calibration feedback.
+- **Original Problem（原始语言问题）**: How to distinguish *motion* (*"busy"*) from *structured progress* (*milestone, artifact, feedback loop*) in clear, callable English.
+- **Key Boundary（领域语言边界）**: Work names **execution architecture**, not interpersonal trust/boundaries (`Relationship`, next chapter) and not whether a goal is morally or strategically worth pursuing (`Value`).
 
-These sentences may be honest, but they are not yet diagnostic. Work turns them into more usable units:
+## Building the Semantic Model First（先建语义模型，再看 8 个分组）
 
-- My goal is an outcome goal, but I have no process goal.（我有结果目标，但没有过程目标。）
-- This is not a task; it is a project with missing milestones.（这不是任务，而是缺少里程碑的项目。）
-- The problem statement is vague, so the method keeps changing.（问题陈述模糊，所以方法一直变。）
-- I received feedback, but I did not close the feedback loop.（我收到了反馈，但没有闭合反馈循环。）
+Every Work term in English fits one of **three execution functions**:
 
-The goal of this chapter is not productivity tricks. It is work structure: how goals become plans, plans become tasks, tasks become artifacts, and artifacts become feedback.
-
-::: {.callout-note title="Scope & Boundary"}
-This chapter is not a time-management system or productivity app guide. It focuses on Work as an action-and-feedback system（行动与反馈系统）.
-:::
-
-## Domain Language
-
-Work talks about the world through goal, plan, task, method, project, practice, problem, and feedback. It asks:
-
-- What is the goal?
-- What is the next step?
-- Is this a task or a project?
-- What method should guide the work?
-- What artifact should this produce?
-- What problem is blocking progress?
-- What feedback should change the next action?
-
-Work language matters because action fails quietly when work units are vague. A goal can pretend to be a task. A project can hide inside a to-do item. Feedback can become evaluation instead of information.
-
-Work gives the reader a vocabulary for execution causality（执行因果）:
+1. **Direction & Breakdown Vocabulary（定向与拆解词汇）**: Turning destinations into atomic moves—**Goal**, **Plan**, and **Task**.
+2. **Delivery & Craft Vocabulary（交付与复用词汇）**: Packaging repeatable work and building skill—**Method**, **Project**, and **Practice**.
+3. **Diagnosis & Calibration Vocabulary（排障与校准词汇）**: Locating real blockers and steering via reality—**Problem** and **Feedback**.
 
 ```text
-vague goal → vague plan → unclear task → weak execution
-（目标模糊 → 计划模糊 → 任务不清 → 执行变弱）
-
-unclear problem → wrong method → wasted effort
-（问题不清 → 方法错误 → 努力浪费）
-
-missing feedback loop → repeated error → no skill gain
-（反馈循环缺失 → 重复错误 → 没有能力收益）
+[Direction & Breakdown]         [Delivery & Craft]             [Calibration]
+Goal ──► Plan ──► Task ──► Method + Project + Practice ──► Shipped Artifact
+                  ▲                                                │
+                  └─────────── Problem + Feedback Loop ────────────┘
 ```
 
-Once this language is familiar, the reader can inspect work without reducing everything to effort or discipline.
+**Mechanism vs. Convention（语义机制 vs 命名约定）**:
+Separating *breakdown* (project vs. single action task), *delivery* (artifact), and *calibration* (error feedback) is a core operational distinction. Grouping them into **8 Groups** is a practical **recall convention（人为约定）**.
 
-## Group Map
+| Function | Group | What Distinction It Names | Core Question in Work Language |
+|---|---|---|---|
+| Breakdown | Goal（目标） | Controllable process vs. external outcome | Is this a process goal or an outcome goal? |
+| Breakdown | Plan（计划） | Ordered dependency steps vs. flat wish list | What sequence and timeline govern this? |
+| Breakdown | Task（任务） | One-sitting action vs. oversized project | What is the exact next single action task? |
+| Craft | Method（方法） | Reusable framework/template vs. ad-hoc work | What repeatable method cuts friction here? |
+| Craft | Project（项目） | Inspectable artifact & milestone vs. busyness | What concrete artifact proves progress? |
+| Craft | Practice（练习） | Targeted bottleneck drill vs. routine repetition | Which weak sub-skill is being drilled? |
+| Calibration | Problem（问题） | Upstream root problem vs. surface symptom | What is the problem statement and root cause? |
+| Calibration | Feedback（反馈） | Closed calibration loop vs. working blind | How fast does reality return error feedback? |
 
-Work has eight Groups. They are eight ways action becomes structured.
-
-| Group | What It Names | Typical Question |
-|---|---|---|
-| Goal（目标） | direction and desired state（方向与期望状态） | What am I trying to make true? |
-| Plan（计划） | path and sequence（路径与顺序） | What has to happen next? |
-| Task（任务） | executable work units（可执行工作单元） | Is this small enough to do? |
-| Method（方法） | reusable way of working（可复用的做事方式） | What approach should guide the work? |
-| Project（项目） | multi-step work with artifacts（有产物的多步工作） | What is this project producing? |
-| Practice（练习） | work designed for skill gain（服务能力收益的工作） | Is this improving my ability? |
-| Problem（问题） | gap between current and desired state（现状与目标之间的差距） | What is actually blocking progress? |
-| Feedback（反馈） | information that changes future action（改变后续行动的信息） | What should I adjust next? |
-
-## Core Containers
-
-The following containers are not a complete project-management system. They are the handles most needed for turning effort into structured progress.
+## Core Containers & Associated Language（核心容器与关联语言）
 
 ### Goal
 
-Goal talks about direction, control, measurement, and alignment. It asks: what should become true, and what part of that is under my control?
+Separates **controllable execution commitments** from **target end-states**.
 
 #### Process Goal
 
-**Primary position:** Work → Goal → Process Goal
-
-Process Goal focuses on controllable action rather than final outcome. "Write 500 words per day" is a process goal; "finish the book" is an outcome goal.
-
-It solves the problem of making progress depend entirely on uncertain results. A process goal gives the reader a stable action path.
-
-It can hold RU such as daily practice, consistent action, habit target, and practice quota.
-
-**Common misplacement:** Process Goal is often misplaced under Task. A task can be completed once; a process goal organizes repeated action.
-
-**Associated positions:** Mind → Learning → Deliberate Practice; Value → Benefit → Skill Gain; Work → Practice → Runtime Training.
-
-**Associated language:** set, track, maintain, adjust; consistent, achievable, abandoned, overambitious.
-
-**Use sentences:**
-
-- I set a process goal of writing 500 words per day.
-- Process goals keep me moving when the outcome is uncertain.
-- This goal needs a repeatable action, not only a target result.
+- **Primary position**: `Work → Goal → Process Goal`
+- **Distinction**: A directly controllable action target (*"draft 300 words daily"*).
+- **Leaf RUs**: `daily cadence`, `input target`, `study quota`, `drafting habit`, `weekly rhythm`
+- **Associated language**: *verbs* `commit to`, `track`, `hit`, `adjust`; *adjectives* `controllable`, `consistent`, `realistic`, `repeatable`
+- **Associated positions**: `Work → Task → Recurring Task`; `Mind → Desire & Motivation → Intrinsic Motivation`
+- **Common misplacement**: Replacing a controllable **process goal** with an uncontrollable **outcome** on a daily checklist.
+- **Use sentences**:
+  - *"I can't control viral reach, so I **commit to** a **controllable** **process goal** of two drafts a week."*
+  - *"Keep the **daily cadence** **realistic** enough to sustain on busy days."*
 
 #### Outcome Goal
 
-**Primary position:** Work → Goal → Outcome Goal
-
-Outcome Goal names the desired result. It holds RU such as target result, performance goal, achievement metric, and desired outcome.
-
-**Common misreading:** Outcome goals are often treated as fully controllable. They give direction, but they must be paired with process goals.
-
-**Use sentence:** Outcome goals tell me where I am going; process goals tell me how I keep moving.
+- **Primary position**: `Work → Goal → Outcome Goal`
+- **Distinction**: The desired destination (*"ship v1 by Friday"*) used for steering, not as a substitute for atomic tasks.
+- **Leaf RUs**: `target state`, `deliverable goal`, `launch target`, `KPI`, `end result`
+- **Associated language**: *verbs* `define`, `align`, `measure`, `revise`; *adjectives* `measurable`, `clear`, `ambitious`, `external`
+- **Associated positions**: `Value → Purpose → Goal Alignment`; `Work → Project → Milestone`
+- **Common misplacement**: Writing an **outcome goal** directly into a daily to-do list and stalling.
+- **Use sentences**:
+  - *"Our **outcome goal** is a **measurable** launch target, backed by weekly **process goals**."*
+  - *"When results lag, check whether daily tasks actually **align** with the **target state**."*
 
 ### Plan
 
-Plan talks about sequence, dependency, resource, and time. It asks: what path turns the goal into action?
+Separates **sequenced dependencies** from **unordered wish lists**.
 
 #### Step
 
-**Primary position:** Work → Plan → Step
-
-Step is a sequenced action inside a plan. It is not the whole task system; it is one move in an ordered path.
-
-It solves the problem of having a goal but no next movement. A clear step tells the reader what to do next.
-
-It can hold RU such as action step, next step, dependency, and sequence.
-
-**Common misplacement:** Step is often misplaced under Task → Single Action Task. A step may become a task, but inside a plan its main role is sequence.
-
-**Associated positions:** Work → Task → Single Action Task; Language → Instruction → Action Sentence; Value → Cost → Time Cost.
-
-**Associated language:** define, sequence, execute, skip; clear, vague, critical, optional.
-
-**Use sentences:**
-
-- What is the next step?
-- If a step is not actionable, break it down further.
-- This plan has goals but no clear steps.
+- **Primary position**: `Work → Plan → Step`
+- **Distinction**: One ordered unit in a dependency chain where Step B requires Step A's output.
+- **Leaf RUs**: `prerequisite`, `dependency`, `phase`, `handoff step`, `next move`
+- **Associated language**: *verbs* `sequence`, `unlock`, `complete`, `reorder`; *adjectives* `sequential`, `blocking`, `dependent`, `optional`
+- **Associated positions**: `Work → Task → Single Action Task`; `Language → Instruction → Instruction Template`
+- **Common misplacement**: Listing ten parallel wishes without marking which **step** is **blocking**.
+- **Use sentences**:
+  - *"Identify the single **blocking** **prerequisite** that **unlocks** the rest of the build."*
+  - *"Let's **sequence** the research **step** before locking the final outline."*
 
 #### Timeline
 
-**Primary position:** Work → Plan → Timeline
-
-Timeline maps steps onto time. It holds RU such as schedule, deadline, due date, time estimate, and buffer.
-
-**Common misreading:** A timeline is often treated as prediction. Better: it is a coordination tool that makes time commitments visible.
-
-**Use sentence:** A timeline without buffer is a plan for failure.
+- **Primary position**: `Work → Plan → Timeline`
+- **Distinction**: A realistic calendar sequence with checkpoints and explicit error buffers.
+- **Leaf RUs**: `schedule`, `deadline`, `buffer`, `checkpoint`, `release window`
+- **Associated language**: *verbs* `map`, `slip`, `protect`, `pad`; *adjectives* `tight`, `realistic`, `buffered`, `overdue`
+- **Associated positions**: `Value → Cost → Time Cost`; `Relationship → Boundary → Time Boundary`
+- **Common misplacement**: Building a zero-buffer **timeline** that breaks on the first minor surprise.
+- **Use sentences**:
+  - *"Our **timeline** is too **tight**; let's **pad** a two-day **buffer** before the **release window**."*
+  - *"A slipping **checkpoint** is early warning data, not a reason to hide the schedule."*
 
 ### Task
 
-Task talks about executability, size, state, and recurrence. It asks: what exactly can be done, delegated, batched, or blocked?
+Separates **one-sitting executable actions** from **vague multi-step projects**.
 
 #### Single Action Task
 
-**Primary position:** Work → Task → Single Action Task
-
-Single Action Task is a task that can be completed in one continuous action. It requires no further decomposition.
-
-It solves the problem of over-managing tiny actions and under-defining large ones.
-
-It can hold RU such as send email, make call, submit form, and sign document.
-
-**Common misplacement:** Single Action Task is often confused with Subtask. A subtask can still contain multiple actions; a single action task should be directly executable.
-
-**Associated positions:** Work → Plan → Step; Language → Instruction → Action Sentence; Technology → Automation → Shortcut.
-
-**Associated language:** complete, delegate, batch, defer; quick, urgent, routine, blocked.
-
-**Use sentences:**
-
-- This is a single action task; I should just do it now.
-- This item is not a task yet; it still needs decomposition.
-- I batch small single action tasks together.
+- **Primary position**: `Work → Task → Single Action Task`
+- **Distinction**: One concrete physical or digital action executable in one sitting (*"email Sam three options"*).
+- **Leaf RUs**: `next action`, `micro-task`, `atomic task`, `concrete step`, `15-minute sprint`
+- **Associated language**: *verbs* `carve out`, `execute`, `check off`, `split`; *adjectives* `concrete`, `atomic`, `executable`, `friction-free`
+- **Associated positions**: `Mind → Attention → Focus`; `Language → Sentence → Action Sentence`
+- **Common misplacement**: Leaving a 10-hour **project** on a to-do list and misreading startup friction as laziness.
+- **Use sentences**:
+  - *"Split ‘redesign site’ into one **concrete** **single action task** you can **execute** in fifteen minutes."*
+  - *"An **atomic** **next action** cuts startup friction immediately."*
 
 #### Recurring Task
 
-**Primary position:** Work → Task → Recurring Task
-
-Recurring Task is a task that returns on a schedule. It holds RU such as weekly review, monthly report, regular backup, and daily standup.
-
-**Common misreading:** Recurring tasks are often handled as fresh work every time. They should usually become templates, routines, or automations.
-
-**Use sentence:** This recurring task needs a template or automation.
-
-### Method
-
-Method talks about approach, framework, template, and transfer. It asks: what reusable way of working fits this situation?
-
-#### Framework
-
-**Primary position:** Work → Method → Framework
-
-Framework is a structured method for handling a type of problem. It reduces the cost of starting from zero.
-
-It solves the problem of reinventing the work structure every time a similar situation appears.
-
-It can hold RU such as GTD, first principles, design thinking, agile, and decision framework.
-
-**Common misplacement:** Framework is often misplaced under Mind → Cognition → Mental Model. A mental model explains how something works; a framework guides what to do.
-
-**Associated positions:** Mind → Cognition → Mental Model; Language → Concept → Core Concept; Technology → Workflow → Process Automation.
-
-**Associated language:** apply, adapt, combine, discard; rigid, flexible, proven, experimental.
-
-**Use sentences:**
-
-- This problem needs a different framework.
-- A good framework reduces the cognitive load of decision-making.
-- The framework is useful, but it does not fit every case.
-
-#### Template
-
-**Primary position:** Work → Method → Template
-
-Template is a reusable structure for producing work faster and more consistently. It holds RU such as standard format, checklist, blueprint, and boilerplate.
-
-**Common misreading:** A template is often treated as mechanical copying. A good template preserves a useful work structure while leaving room for judgment.
-
-**Use sentence:** A good template reduces the time from start to first draft.
-
-### Project
-
-Project talks about scope, artifact, milestone, coordination, and completion. It asks: what larger unit of work is this, and what should it produce?
-
-#### Project Artifact
-
-**Primary position:** Work → Project → Project Artifact
-
-Project Artifact is a visible output of a project: document, prototype, specification, report, codebase, deck, or design.
-
-It solves the problem of confusing activity with output. A project is not a pile of meetings; it is a system that produces artifacts.
-
-It can hold RU such as deliverable, prototype, specification, report, and codebase.
-
-**Common misplacement:** Project Artifact is often misplaced under Language → Text → Document. Some artifacts are documents, but the Work position asks what the project produces.
-
-**Associated positions:** Language → Text → Document; Technology → System → Codebase; Value → Standard → Acceptance Criteria.
-
-**Associated language:** produce, review, deliver, archive; draft, final, incomplete, deprecated.
-
-**Use sentences:**
-
-- What artifact should this meeting produce?
-- A project without clear artifacts is just activity.
-- The artifact is incomplete, so the project is not actually done.
-
-#### Milestone
-
-**Primary position:** Work → Project → Milestone
-
-Milestone is a major checkpoint in a project. It holds RU such as phase completion, checkpoint, release point, and gate review.
-
-**Common misreading:** A milestone is often treated as a deadline. A deadline is a time constraint; a milestone marks stage completion.
-
-**Use sentence:** A milestone is not just a date; it is a checkpoint.
-
-### Practice
-
-Practice talks about repetition, skill edge, feedback, and runtime. It asks: is this activity expanding ability or merely using existing ability?
-
-#### Runtime Training
-
-**Primary position:** Work → Practice → Runtime Training
-
-Runtime Training turns known concepts into callable concepts. It trains the system to call a concept when the situation requires it.
-
-It solves the problem of "I know this, but I do not use it when needed."
-
-It can hold RU such as spaced repetition, retrieval practice, contextual trigger, and fluency drill.
-
-**Common misplacement:** Runtime Training is often misplaced under Mind → Learning. It supports learning, but in Work it is a practice design for automatic use during action.
-
-**Associated positions:** Mind → Learning → Deliberate Practice; Language → Concept → Core Concept; Technology → Automation → Reminder.
-
-**Associated language:** train, trigger, repeat, internalize; fluent, slow, automatic, fragile.
-
-**Use sentences:**
-
-- I need runtime training for this concept, not just reading.
-- This concept is not yet callable under pressure.
-- Runtime training turns knowledge into usable instinct.
-
-#### Skill Drill
-
-**Primary position:** Work → Practice → Skill Drill
-
-Skill Drill is repeated practice aimed at one specific skill. It holds RU such as writing drill, coding exercise, speaking practice, and typing drill.
-
-**Common misreading:** Skill drills are often dismissed as boring. They build the base that complex projects depend on.
-
-**Use sentence:** I need to practice this skill before applying it to the project.
-
-### Problem
-
-Problem talks about gap, obstacle, root cause, and solution space. It asks: what is blocking the desired state?
-
-#### Problem Statement
-
-**Primary position:** Work → Problem → Problem Statement
-
-Problem Statement is a structured description of the gap between current state and desired state.
-
-It solves the problem of starting solution work before the problem is clear.
-
-It can hold RU such as problem definition, issue description, current state vs desired state, and gap analysis.
-
-**Common misplacement:** Problem Statement is often misplaced under Language → Sentence → Statement. It is a statement, but its Work role is to structure problem-solving.
-
-**Associated positions:** Language → Sentence → Statement; Language → Question → Diagnostic Question; Work → Problem → Root Problem.
-
-**Associated language:** write, refine, validate, share; clear, vague, actionable, abstract.
-
-**Use sentences:**
-
-- Before solving, I need a clear problem statement.
-- A good problem statement includes current state, desired state, and the gap.
-- The solution keeps changing because the problem statement is vague.
-
-#### Root Problem
-
-**Primary position:** Work → Problem → Root Problem
-
-Root Problem is the underlying issue that produces multiple surface symptoms. It holds RU such as core issue, systemic problem, underlying cause, and fundamental challenge.
-
-**Common misreading:** A root problem is often confused with the loudest symptom. The loudest symptom is not always the cause.
-
-**Use sentence:** All these symptoms may point to one root problem.
-
-### Feedback
-
-Feedback talks about result, information, adjustment, and learning loop. It asks: what should change because of what happened?
-
-#### Error Feedback
-
-**Primary position:** Work → Feedback → Error Feedback
-
-Error Feedback is information extracted from mistakes or failures.
-
-It solves the problem of treating error as shame rather than data. Error feedback turns failure into usable adjustment.
-
-It can hold RU such as mistake type, failure mode, lesson learned, and correction signal.
-
-**Common misplacement:** Error Feedback is often misplaced under Mind → Emotion → Shame. Shame may appear, but the Work unit is the information that improves the next action.
-
-**Associated positions:** Mind → Learning → Feedback Utilization; Language → Argument → Evidence; Work → Problem → Root Problem.
-
-**Associated language:** capture, analyze, apply, share; actionable, vague, specific, repeated.
-
-**Use sentences:**
-
-- I need to capture error feedback from this project.
-- Error feedback is most valuable when it is specific and actionable.
-- This mistake should become a change in the next attempt.
-
-#### Feedback Loop
-
-**Primary position:** Work → Feedback → Feedback Loop
-
-Feedback Loop is the cycle of action, feedback, adjustment, and renewed action. It holds RU such as iteration cycle, review cycle, test-feedback-adjust, and continuous improvement.
-
-**Common misreading:** Feedback is often treated as a one-time comment. A loop matters because feedback must change the next action.
-
-**Use sentence:** I need a faster feedback loop to improve this skill.
+- **Primary position**: `Work → Task → Recurring Task`
+- **Distinction**: A repeatable maintenance action anchored to a fixed cadence (weekly review, backup, audit).
+- **Leaf RUs**: `weekly review`, `maintenance check`, `routine sync`, `backup cycle`, `audit cadence`
+- **Associated language**: *verbs* `schedule`, `automate`, `maintain`, `prune`; *adjectives* `weekly`, `lightweight`, `consistent`, `overdue`
+- **Associated positions**: `Technology → Automation → Rule-based Automation`; `Work → Goal → Process Goal`
+- **Common misplacement**: Letting maintenance pile up until it requires an exhausting crisis cleanup.
+- **Use sentences**:
+  - *"Keep the **weekly review** **lightweight** so it stays a **consistent** **recurring task**."*
+  - *"If a **recurring task** is purely deterministic, **automate** it with a script."*
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch08-single-action-splitter"></div>
 :::
 
-## Misplacement Patterns
+### Method
 
-Work concepts are often misplaced because activity feels like progress, and effort feels like evidence.
+Separates **repeatable craft structures** from **ad-hoc improvisation**.
 
-| Misplaced As | Better Placement | Why It Matters |
-|---|---|---|
-| "I worked hard" | Work → Project → Project Artifact | Effort is not the same as output. |
-| "This is a task" | Work → Project / Work → Task | Some "tasks" are actually projects. |
-| "I need motivation" | Work → Goal → Process Goal | Action may need a controllable process, not more emotion. |
-| "I need a better app" | Work → Method → Framework | Tool problems often hide method problems. |
-| "I failed" | Work → Feedback → Error Feedback | Failure can become adjustment data. |
-| "I practiced" | Work → Practice → Skill Drill / Feedback Loop | Repetition without feedback may not improve ability. |
+#### Framework
 
-The point is not to turn life into work. The point is to notice when action is failing because the work unit is unclear.
+- **Primary position**: `Work → Method → Framework`
+- **Distinction**: A reusable conceptual skeleton for organizing recurring analysis or decisions.
+- **Leaf RUs**: `decision matrix`, `rubric`, `diagnostic model`, `playbook`, `workflow architecture`
+- **Associated language**: *verbs* `apply`, `adapt`, `test`, `simplify`; *adjectives* `structured`, `flexible`, `rigid`, `overbuilt`
+- **Associated positions**: `Mind → Cognition → Mental Model`; `Language → Concept → Core Concept`
+- **Common misplacement**: Treating an **overbuilt framework** as dogma when the real case shifts.
+- **Use sentences**:
+  - *"Use this **playbook** as a **flexible** **framework**, and **adapt** it when constraints change."*
+  - *"**Simplify** the **rubric** until it fits on half a page."*
 
-## Causal Chain
+#### Template
 
-Here is a common Work chain:
+- **Primary position**: `Work → Method → Template`
+- **Distinction**: A ready-to-fill starter structure eliminating blank-page setup overhead.
+- **Leaf RUs**: `starter file`, `brief template`, `checklist`, `card layout`, `boilerplate`
+- **Associated language**: *verbs* `reuse`, `fill in`, `standardize`, `update`; *adjectives* `reusable`, `lean`, `clean`, `standardized`
+- **Associated positions**: `Language → Instruction → Instruction Template`; `Technology → Tool → Productivity Tool`
+- **Common misplacement**: Starting every recurring deliverable from a blank page and calling the friction *"block."*
+- **Use sentences**:
+  - *"A **lean** **template** removes setup drag so energy goes straight into substance."*
+  - *"**Standardize** the bug-report **checklist** to stop missing reproduction steps."*
 
-```text
-vague goal
-→ unclear plan
-→ oversized task
-→ weak execution
-→ vague feedback
-→ repeated failure
+### Project
 
-（目标模糊 → 计划不清 → 任务过大 → 执行变弱 → 反馈模糊 → 重复失败）
-```
+Separates **inspectable shipped outputs** from **invisible preparation**.
 
-The useful move is to place the first RU correctly. If the first RU is Goal, the system should not start with a new app or a longer to-do list. It should start with goal type, process design, and task decomposition.
+#### Project Artifact
+
+- **Primary position**: `Work → Project → Project Artifact`
+- **Distinction**: A tangible, inspectable output (draft, prototype, build, dataset) existing outside your head.
+- **Leaf RUs**: `draft`, `prototype`, `deployed page`, `working script`, `deliverable`
+- **Associated language**: *verbs* `ship`, `publish`, `inspect`, `iterate on`; *adjectives* `tangible`, `rough`, `inspectable`, `shipped`
+- **Associated positions**: `Language → Text → Document`; `Value → Standard → Acceptance Criteria`
+- **Common misplacement**: Equating folder cleanup or reading with shipping a **project artifact**.
+- **Use sentences**:
+  - *"Ship one **rough**, **inspectable** **prototype** today so reality can respond."*
+  - *"Every deep work block should end with a **tangible** **project artifact**."*
+
+#### Milestone
+
+- **Primary position**: `Work → Project → Milestone`
+- **Distinction**: A verifiable completion gate marking a meaningful phase of delivery.
+- **Leaf RUs**: `checkpoint`, `release gate`, `v1 cutoff`, `beta freeze`, `phase sign-off`
+- **Associated language**: *verbs* `reach`, `verify`, `miss`, `re-scope`; *adjectives* `verifiable`, `binary`, `missed`, `on-track`
+- **Associated positions**: `Work → Plan → Timeline`; `Work → Feedback → Error Feedback`
+- **Common misplacement**: Reporting vague percentages (*"80% done"*) instead of a **binary**, **verifiable** **milestone**.
+- **Use sentences**:
+  - *"A **missed** **milestone** is clear feedback to **re-scope** before launch week."*
+  - *"Make every **release gate** **verifiable** with one concrete test."*
+
+### Practice
+
+Separates **targeted skill expansion** from **logging passive hours**.
+
+#### Runtime Training
+
+- **Primary position**: `Work → Practice → Runtime Training`
+- **Distinction**: Practicing under realistic live constraints (time pressure, real audience, real text) so callability transfers.
+- **Leaf RUs**: `live simulation`, `timed drill`, `mock interview`, `real-text reading`, `on-the-fly recall`
+- **Associated language**: *verbs* `run`, `simulate`, `stress-test`, `transfer`; *adjectives* `live`, `timed`, `realistic`, `callable`
+- **Associated positions**: `Mind → Learning → Deliberate Practice`; `Value → Benefit → Skill Gain`
+- **Common misplacement**: Practicing only in zero-pressure conditions and wondering why skills freeze live.
+- **Use sentences**:
+  - *"Ten minutes of **timed** **runtime training** builds more **callable** fluency than an hour of highlighting."*
+  - *"**Stress-test** your vocabulary by speaking under a real 60-second clock."*
+
+#### Skill Drill
+
+- **Primary position**: `Work → Practice → Skill Drill`
+- **Distinction**: Short, isolated repetitions targeting one exact sub-skill bottleneck.
+- **Leaf RUs**: `micro-drill`, `collocation drill`, `debugging rep`, `edge-case rep`, `focused rep`
+- **Associated language**: *verbs* `isolate`, `repeat`, `sharpen`, `target`; *adjectives* `short`, `isolated`, `focused`, `high-rep`
+- **Associated positions**: `Mind → Learning → Deliberate Practice`; `Body → Movement → Exercise`
+- **Common misplacement**: Repeating the smooth parts you already know instead of **isolating** the weak link.
+- **Use sentences**:
+  - *"Run a **short**, **focused** **collocation drill** on the exact verbs you keep misusing."*
+  - *"**Isolate** one sub-skill per **skill drill** so feedback stays sharp."*
+
+### Problem
+
+Separates **explicit problem framing** from **upstream root causes**.
+
+#### Problem Statement
+
+- **Primary position**: `Work → Problem → Problem Statement`
+- **Distinction**: A crisp statement of the gap between current and desired state—before jumping to solutions.
+- **Leaf RUs**: `gap statement`, `bug report`, `issue brief`, `constraint summary`, `scope definition`
+- **Associated language**: *verbs* `write`, `narrow`, `agree on`, `frame`; *adjectives* `crisp`, `neutral`, `bounded`, `premature`
+- **Associated positions**: `Language → Sentence → Statement`; `Language → Question → Diagnostic Question`
+- **Common misplacement**: Baking a **premature** tool choice directly into the **problem statement**.
+- **Use sentences**:
+  - *"Write a two-sentence **problem statement** before debating which tool to buy."*
+  - *"A **bounded** **issue brief** keeps the whole team solving the same problem."*
+
+#### Root Problem
+
+- **Primary position**: `Work → Problem → Root Problem`
+- **Distinction**: The upstream mechanism generating repeated failures—distinct from one-off surface symptoms.
+- **Leaf RUs**: `root cause`, `upstream bottleneck`, `structural defect`, `recurring failure`, `primary blocker`
+- **Associated language**: *verbs* `trace`, `expose`, `eliminate`, `patch`; *adjectives* `upstream`, `recurring`, `structural`, `surface`
+- **Associated positions**: `Language → Question → Diagnostic Question`; `Work → Feedback → Error Feedback`
+- **Common misplacement**: Repeatedly **patching** a **surface** symptom while the **upstream bottleneck** stays intact.
+- **Use sentences**:
+  - *"This is the third delay from the same handoff—**trace** the **root problem** instead of **patching** it again."*
+  - *"**Eliminating** one **upstream bottleneck** removes five recurring symptoms at once."*
+
+### Feedback
+
+Separates **single error signals** from **closed iteration loops**.
+
+#### Error Feedback
+
+- **Primary position**: `Work → Feedback → Error Feedback`
+- **Distinction**: Concrete mismatch between predicted outcome and real-world response.
+- **Leaf RUs**: `bug trace`, `failed test`, `reader confusion`, `rejection note`, `mismatch signal`
+- **Associated language**: *verbs* `capture`, `diagnose`, `log`, `act on`; *adjectives* `specific`, `early`, `high-signal`, `actionable`
+- **Associated positions**: `Mind → Learning → Feedback Utilization`; `Technology → Automation → Script`
+- **Common misplacement**: Hiding a **failed test** instead of reading it as **high-signal** calibration data.
+- **Use sentences**:
+  - *"That **failed test** is **early**, **actionable** **error feedback**—it narrowed the search space immediately."*
+  - *"**Capture** where readers paused; that confusion is pure calibration data."*
+
+#### Feedback Loop
+
+- **Primary position**: `Work → Feedback → Feedback Loop`
+- **Distinction**: A closed cycle (`ship small → observe reality → adjust next iteration`) that compounds quality rapidly.
+- **Leaf RUs**: `iteration cycle`, `review loop`, `test-and-adjust cycle`, `build-measure loop`, `tight loop`
+- **Associated language**: *verbs* `close`, `tighten`, `shorten`, `run`; *adjectives* `tight`, `delayed`, `broken`, `iterative`
+- **Associated positions**: `Work → Project → Project Artifact`; `Technology → Workflow → Hybrid Workflow`
+- **Common misplacement**: Working in secret for months with a **broken** or **delayed** **feedback loop**.
+- **Use sentences**:
+  - *"**Shorten** the **feedback loop** by showing a rough v1 on Day 2 instead of Day 30."*
+  - *"A **tight** **iteration cycle** outperforms solo perfectionism every time."*
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch08-feedback-loop-sim"></div>
 :::
 
-## Placement Practice
+## Reading a Full Causal Chain in Work Language（用领域语言读通完整因果链）
 
-Place each RU. Give a primary position, one associated position, and one use sentence.
-
-1. daily writing quota
-2. oversized to-do item
-3. design doc draft
-4. missed release checkpoint
-5. repeated bug after review
-
-Example:
+> *"Leaving an **outcome goal** unsplit turned a simple **project** into a vague blocker. Once we **carved out** a **single action task**, **shipped** a rough **project artifact**, and **tightened** the **feedback loop**, **error feedback** exposed the **root problem** in one afternoon."*
 
 ```text
-RU: oversized to-do item
-Primary position: Work → Task → Subtask
-Associated position: Work → Project → Milestone
-Use sentence: This to-do item is too large; I need to break it into subtasks.（这个待办太大了，我需要把它拆成子任务。）
+unsplit outcome goal (Goal)
+→ single action task (Task)
+→ rough project artifact (Project)
+→ tight feedback loop (Feedback)
+→ exposed root problem (Problem)
 ```
 
-Possible placements:
+## Language Transfer & Counterexample Check（变式、反例与语言边界检验）
 
-| RU | Primary Position | Associated Position | Use Sentence |
-|---|---|---|---|
-| daily writing quota | Work → Goal → Process Goal | Mind → Learning → Deliberate Practice | My daily writing quota keeps action controllable. |
-| oversized to-do item | Work → Task → Subtask | Work → Plan → Step | This item is too large to execute as one task. |
-| design doc draft | Work → Project → Project Artifact | Language → Text → Document | This draft is the artifact the project currently needs. |
-| missed release checkpoint | Work → Project → Milestone | Work → Feedback → Error Feedback | The missed milestone gives feedback about scope or timeline. |
-| repeated bug after review | Work → Feedback → Error Feedback | Work → Problem → Root Problem | This repeated bug points to a deeper root problem. |
+1. **RU vs. Associated Language（词性边界检验）**: In *"Let's **tighten** the **feedback loop** and **ship** one **inspectable** **prototype**,"* which phrases sit on the RU Tree spine?
+   - *Answer*: `feedback loop` (`Work → Feedback → Feedback Loop`) and `prototype` (`Work → Project → Project Artifact`) are **RUs**; `tighten`, `ship`, and `inspectable` are **Associated Language**.
+2. **Primary vs. Associated Position（主位置 vs 关联位置变式）**: Where does `missed milestone` sit first, and where does it connect?
+   - *Answer*: Primary: `Work → Project → Milestone`; Associated: `Work → Feedback → Error Feedback` (it signals a scope or timeline mismatch).
+3. **Domain Boundary Counterexample（领域边界反例）**: *"Our timeline, single action tasks, and milestones are spotless—yet my teammate keeps ignoring my handoffs and gets tense whenever I check in."*
+   - *Answer*: Work vocabulary cannot name interpersonal trust, boundaries, or role expectations. That exact boundary forces **Relationship** language next.
 
-## Chapter Output
-
-After this chapter, the reader should have a Work map that can turn vague effort into placed work units:
+## Chapter Output & Next Tension（本章输出与下一张力）
 
 ```text
-"I am busy but not progressing"
-→ Goal / Step / Task / Project Artifact / Problem Statement / Error Feedback
-→ clearer action and better feedback
+Vague: "I'm busy but stuck."
+Placed Work Language:
+  RU (Single Action Task / Project Artifact / Root Problem / Feedback Loop)
+  + Associated Verb/Adj (carve out / ship / trace / tighten / verifiable)
+  → crisp, callable execution English
 ```
 
-Work is not busyness. It is the structure that turns action into output, feedback, and skill gain.
+::: {.callout-note title="Next Tension（继续推进：独自执行的语言齐了，但如何谈论人与人之间的边界、信任与协作？）"}
+The counterexample above marks Work's boundary: **task lists organize solo work, not human arrangements.** Work has no words for *reliability vs. apology, time boundaries, trust repair,* or *peer vs. mentor roles*. That language gap forces **Relationship** to grow next.
+:::

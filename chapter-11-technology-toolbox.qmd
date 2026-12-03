@@ -2,392 +2,401 @@
 title: "Technology Toolbox（技术工具箱）"
 ---
 
-::: {.callout-important title="Growth Tension from Society（生长张力：看懂了社会规则，为什么工具和 AI 却在后台悄悄改写行动？）"}
-**Why this domain language had to appear next:** Society language revealed markets, rules, and platform ecologies—**but modern action is no longer bare-handed.** Software interfaces, data pipelines, automation scripts, and fluent AI models now sit between intention and outcome, scaling both leverage and silent failure. That tension forces **Technology** to grow out of Society.
+::: {.callout-important title="Growth Tension from Society（生长张力：社会结构的语言齐了，如何谈论软件、数据、自动化与 AI 工作流？）"}
+**Why this domain language comes next:** Society language named organizations, markets, and platform ecologies. Yet when you read technical docs, debug a broken workflow, or work with AI, vague words like *"the app is broken"*, *"AI is smart"*, or *"the tech failed"* blur completely different layers together. To read and speak accurately about technical mediation, **Technology** domain language must grow out of Society.
 :::
 
-## Opening Problem
+## Starting From a Real Language Bottleneck（从真实语言卡点出发）
 
-Why does a tool that promises clarity often create more confusion?
+Compare two English descriptions of the exact same AI or software issue:
 
-Technology is not just devices, apps, code, or AI. It is a domain of mediated action（被媒介化的行动）: tools extend what people can see, store, generate, automate, measure, and coordinate. Because technology changes the action surface, people often misread technical problems as personal problems, or personal judgment problems as technical problems.
+- **Vague learner sentence**: *"The AI tool is buggy and our dashboard is broken again."*
+- **Domain-language passage**: *"The **language model** drafted fluent text, but our **hybrid workflow** lacked a verification gate—and the chart error came from an upstream **data pipeline** dropping rows, not a **frontend** bug."*
 
-This chapter teaches the reader to ask: what kind of technical object is this, and what does it actually do in the system?
+Once you own **Technology** RUs (*language model, embedding model, data pipeline, API, rule-based automation, hybrid workflow*) and their **associated verbs/adjectives** (*query, ingest, automate, verify, deterministic, probabilistic, brittle*), technical essays, changelogs, and AI architecture discussions become crisp and immediately readable.
 
-::: {.callout-note title="Scope & Boundary"}
-Technology in this book is not a programming textbook. It does not try to explain every architecture, framework, model, protocol, or product category. It gives a placement language for daily technical life: tool, software, AI model, data, system, platform, automation, and workflow.
-:::
+- **Object of Study（语言研究对象）**: The English vocabulary of technical mediation—tools, software interfaces, AI models, data structures/pipelines, systems, platforms, automation, and end-to-end workflows.
+- **Original Problem（原始语言问题）**: How to name *which technical layer* is acting or failing instead of lumping UI, data, APIs, and AI models into *"the tool."*
+- **Key Boundary（领域语言边界）**: Technology names **technical mediation and leverage**, not whether an outcome is worthwhile, acceptable, or ethical (`Value`, next chapter).
 
-## Domain Language
+## Building the Semantic Model First（先建语义模型，再看 8 个分组）
 
-Technology talks about the world through these questions:
+Every Technology term in English belongs to one of **three technical layers**:
 
-- **Function**: What does it do?
-- **Input**: What does it receive?
-- **Output**: What does it produce?
-- **Interface**: How does a person or another system interact with it?
-- **Constraint**: What can it not do?
-- **Automation**: Which steps happen without direct human action?
-- **Dependency**: What does it rely on?
-- **Failure mode**: How can it break, distort, or mislead?
-- **Workflow**: Where does it sit in a sequence of action?
+1. **Surface & Capabilities Vocabulary（触手与能力词汇）**: What you directly touch or call—**Tool**, **Software**, and probabilistic **AI Model**.
+2. **Substrate & Plumbing Vocabulary（数据与底座词汇）**: What runs underneath—**Data**, interconnected **System**, and hosted **Technology Platform**.
+3. **Orchestration Vocabulary（编排与杠杆词汇）**: How pieces chain together—**Automation** and end-to-end **Workflow**.
 
-The key shift: do not ask only “Is this technology good?” Ask, “What position does it occupy in the action system?”
+```text
+[Surface & Capabilities]        [Substrate & Plumbing]          [Orchestration]
+Tool + Software + AI Model ◄──► Data + System + Tech Platform ──► Automation + Workflow
+```
 
-## Group Map
+**Mechanism vs. Convention（语义机制 vs 命名约定）**:
+Distinguishing *frontend UI* from *data pipeline*, and *probabilistic AI generation* from *deterministic rule-based automation*, is a real technical distinction. Grouping those three layers into **8 Groups** is a practical **recall convention（人为约定）**.
 
-Technology has eight Groups:
+| Layer | Group | What Distinction It Names | Core Question in Technology Language |
+|---|---|---|---|
+| Surface | Tool（工具） | Purpose-built extension vs. missing habit | Which human action does this tool extend? |
+| Surface | Software（软件） | Whole application scope vs. single UI widget | Is the issue the app or one UI component? |
+| Surface | AI Model（AI 模型） | Probabilistic generation vs. verified truth | Which model capability fits this step? |
+| Substrate | Data（数据） | Dataset vs. schema structure vs. ingestion pipeline | Did the dataset, schema, or pipeline fail? |
+| Substrate | System（系统） | Backend logic vs. frontend UI vs. API contract | Which system layer owns this behavior? |
+| Substrate | Technology Platform（技术平台） | Hosted cloud/API/dev infrastructure vs. local app | What platform lock-in or limit applies? |
+| Orchestration | Automation（自动化） | Deterministic scripts/rules vs. unattended drift | Is this deterministic enough to automate? |
+| Orchestration | Workflow（工作流） | End-to-end human-machine loop vs. single prompt | Where do input, model, and verification sit? |
 
-1. **Tool（工具）**: an object or system used to extend action.
-2. **Software（软件）**: application, interface, component, and programmable behavior.
-3. **AI Model（AI 模型）**: model that generates, classifies, embeds, predicts, or transforms.
-4. **Data（数据）**: structured or unstructured information used by tools and systems.
-5. **System（系统）**: interacting parts that produce behavior.
-6. **Technology Platform（技术平台）**: environment that hosts, exposes, governs, or distributes technical capability.
-7. **Automation（自动化）**: repeatable execution without manual step-by-step control.
-8. **Workflow（工作流）**: ordered use of tools, people, data, and decisions.
-
-| Group | What It Names |
-|---|---|
-| **Tool（工具）** | an object or system used to extend action. |
-| **Software（软件）** | application, interface, component, and programmable behavior. |
-| **AI Model（AI 模型）** | model that generates, classifies, embeds, predicts, or transforms. |
-| **Data（数据）** | structured or unstructured information used by tools and systems. |
-| **System（系统）** | interacting parts that produce behavior. |
-| **Technology Platform（技术平台）** | environment that hosts, exposes, governs, or distributes technical capability. |
-| **Automation（自动化）** | repeatable execution without manual step-by-step control. |
-| **Workflow（工作流）** | ordered use of tools, people, data, and decisions. |
-
-## Core Containers
+## Core Containers & Associated Language（核心容器与关联语言）
 
 ### Tool
 
-Tool is the language of extended action. It asks what human capacity is being extended: memory, attention, speed, comparison, creation, coordination, or control.
-
-A tool should be judged by fit. A powerful tool in the wrong workflow becomes friction with a nicer interface.
+Separates **the specific job a tool extends** from **hype or procrastination**.
 
 #### Cognitive Tool（认知工具）
 
-**Primary position:** Technology → Tool → Cognitive Tool
-
-**Cognitive Tool（认知工具）** helps a person think, compare, remember, reason, or structure attention.
-
-**Common misplacement:** treating a cognitive tool as an authority. A tool can shape thinking without replacing judgment.
-
-**Use sentence:** “This tool helps me think, but it does not decide what is true.”
+- **Primary position**: `Technology → Tool → Cognitive Tool`
+- **Distinction**: Tools extending thinking, mapping, and memory retrieval (outliners, diagrams, spaced repetition).
+- **Leaf RUs**: `outliner`, `mind map`, `spaced-repetition deck`, `calculator`, `notebook`
+- **Associated language**: *verbs* `offload`, `map`, `retrieve`, `externalize`; *adjectives* `lightweight`, `distraction-free`, `bloated`, `frictionless`
+- **Associated positions**: `Mind → Memory → Working Memory`; `Language → Text → Document`
+- **Common misplacement**: Treating **bloated** tool customization as actual thinking.
+- **Use sentences**:
+  - *"A **lightweight** **cognitive tool** should **externalize** **working memory**, not create new upkeep."*
+  - *"Use an **outliner** to **map** the argument before drafting prose."*
 
 #### Productivity Tool（效率工具）
 
-**Primary position:** Technology → Tool → Productivity Tool
-
-**Productivity Tool（效率工具）** helps manage tasks, time, documents, communication, or repeated operations.
-
-**Common misreading:** assuming productivity tools create productivity. They often expose a workflow problem.
-
-**Use sentence:** “The tool is not failing; the workflow may be undefined.”
+- **Primary position**: `Technology → Tool → Productivity Tool`
+- **Distinction**: Tools coordinating calendars, tasks, and reminders.
+- **Leaf RUs**: `task manager`, `calendar`, `time tracker`, `kanban board`, `reminder app`
+- **Associated language**: *verbs* `track`, `schedule`, `sync`, `over-configure`; *adjectives* `simple`, `overbuilt`, `shared`, `reliable`
+- **Associated positions**: `Work → Task → Recurring Task`; `Relationship → Cooperation → Coordination`
+- **Common misplacement**: Blaming a **task manager** when the missing element is a `Work → Recurring Task`.
+- **Use sentences**:
+  - *"Don't **over-configure** the **productivity tool** before stabilizing your weekly review habit."*
+  - *"A **shared** **kanban board** makes **coordination** visible without extra meetings."*
 
 #### Creative Tool（创作工具）
 
-**Primary position:** Technology → Tool → Creative Tool
-
-**Creative Tool（创作工具）** helps generate, edit, arrange, or transform expressive material.
-
-**Common misplacement:** treating creative output as only tool output. Human taste, selection, and purpose still matter.
-
-**Use sentence:** “The tool generated options; the creative judgment is in selection and direction.”
+- **Primary position**: `Technology → Tool → Creative Tool`
+- **Distinction**: Tools for drafting, illustrating, editing, and publishing media artifacts.
+- **Leaf RUs**: `editor`, `design canvas`, `audio suite`, `diagram tool`, `publishing engine`
+- **Associated language**: *verbs* `draft`, `render`, `export`, `iterate`; *adjectives* `responsive`, `versatile`, `clunky`, `expressive`
+- **Associated positions**: `Work → Project → Project Artifact`; `Language → Text → Document`
+- **Common misplacement**: Delaying v1 until you master every niche feature of a **creative tool**.
+- **Use sentences**:
+  - *"Pick a **responsive** **editor** and **export** a rough v1 fast."*
+  - *"A **creative tool** multiplies iteration speed; it doesn't replace clear structure."*
 
 ### Software
 
-Software is the language of programmable behavior through interface and logic. It asks what task is supported, what state is stored, what action is allowed, and what path the user is guided through.
-
-Software should not be read only as a product category. It is a designed environment for action.
+Separates **overall application boundaries** from **local interface components**.
 
 #### Application（应用）
 
-**Primary position:** Technology → Software → Application
-
-**Application（应用）** is software designed around user tasks and interface flows.
-
-**Common misreading:** treating app choice as workflow design.
-
-**Use sentence:** “Choosing the app does not yet define the workflow.”
+- **Primary position**: `Technology → Software → Application`
+- **Distinction**: A packaged software product designed around a bounded set of user jobs.
+- **Leaf RUs**: `web app`, `desktop client`, `CLI tool`, `mobile app`, `editor`
+- **Associated language**: *verbs* `install`, `configure`, `integrate`, `migrate`; *adjectives* `native`, `cross-platform`, `lightweight`, `bloated`
+- **Associated positions**: `Technology → System → Frontend`; `Value → Cost → Time Cost`
+- **Common misplacement**: Forcing one **application** to handle jobs outside its core design.
+- **Use sentences**:
+  - *"We're fighting this **web app** because we stretched it past its core scope."*
+  - *"A fast **CLI tool** beats a **bloated** GUI for batch checks."*
 
 #### UI Component / Widget（界面组件）
 
-**Primary position:** Technology → Software → UI Component / Widget
-
-**UI Component / Widget（界面组件）** is a reusable interface element for interaction, display, input, or navigation.
-
-**Common misplacement:** treating a component as decoration. Components shape user action.
-
-**Use sentence:** “This widget changes what action becomes easy or visible.”
+- **Primary position**: `Technology → Software → UI Component / Widget`
+- **Distinction**: A specific interactive element on screen (button, modal, filter, table, slider).
+- **Leaf RUs**: `button`, `input field`, `modal`, `dropdown`, `interactive card`
+- **Associated language**: *verbs* `click`, `toggle`, `render`, `disable`; *adjectives* `interactive`, `accessible`, `responsive`, `cluttered`
+- **Associated positions**: `Technology → System → Frontend`; `Language → Instruction → Instruction Template`
+- **Common misplacement**: Condemning an entire **application** when one **cluttered** **UI component** causes user error.
+- **Use sentences**:
+  - *"The data is accurate; that single **dropdown** **widget** is confusing users."*
+  - *"Keep every **interactive card** **responsive** and **accessible** on mobile."*
 
 ### AI Model
 
-AI Model is the language of statistical transformation（统计转换）. It asks what the model receives, what it generates or predicts, what training or retrieval context shapes it, and what it cannot know.
-
-AI model language is necessary because fluent output can hide weak grounding. The model may be useful even when it is not authoritative.
+Separates **probabilistic generation capabilities** from **deterministic truth**.
 
 #### Language Model（语言模型）
 
-**Primary position:** Technology → AI Model → Language Model
-
-**Language Model（语言模型）** predicts and generates language-like output from context.
-
-**Common misreading:** treating fluent output as grounded knowledge. Fluency（流畅性） is not the same as verification.
-
-**Use sentence:** “The language model can draft the reasoning, but the claims still need grounding.”
+- **Primary position**: `Technology → AI Model → Language Model`
+- **Distinction**: A probabilistic next-token model strong at drafting, synthesis, and translation—yet capable of confident hallucination when ungrounded.
+- **Leaf RUs**: `LLM`, `context window`, `token`, `hallucination`, `completion`
+- **Associated language**: *verbs* `prompt`, `ground`, `generate`, `hallucinate`; *adjectives* `fluent`, `probabilistic`, `grounded`, `unverified`
+- **Associated positions**: `Language → Instruction → Prompt`; `Language → Argument → Evidence`
+- **Common misplacement**: Treating **fluent** **completion** text as verified `Evidence`.
+- **Use sentences**:
+  - *"A **language model** excels at **fluent** drafting, but **unverified** claims still risk **hallucination**."*
+  - *"Keep the **context window** focused so output stays **grounded**."*
 
 #### Image Model（图像模型）
 
-**Primary position:** Technology → AI Model → Image Model
-
-**Image Model（图像模型）** generates or edits images from prompts, references, or latent patterns.
-
-**Common misplacement:** using image generation where exact visual evidence is required.
-
-**Use sentence:** “This image is a generated representation, not documentary evidence.”
+- **Primary position**: `Technology → AI Model → Image Model`
+- **Distinction**: Generative visual model suited for concept art, mockups, and illustrations—not empirical charts or documentary proof.
+- **Leaf RUs**: `visual prompt`, `style reference`, `mockup`, `illustration`, `aspect ratio`
+- **Associated language**: *verbs* `generate`, `composite`, `refine`, `iterate`; *adjectives* `stylized`, `synthetic`, `photorealistic`, `illustrative`
+- **Associated positions**: `Technology → Tool → Creative Tool`; `Value → Ethics → Integrity`
+- **Common misplacement**: Using **synthetic** imagery where factual data plots belong.
+- **Use sentences**:
+  - *"Use an **image model** for **illustrative** covers, and use real plotting code for data."*
+  - *"Pass a clean **style reference** to keep visual tone consistent."*
 
 #### Embedding Model（嵌入模型）
 
-**Primary position:** Technology → AI Model → Embedding Model
-
-**Embedding Model（嵌入模型）** converts text, images, or other data into vectors for similarity and retrieval.
-
-**Common misreading:** thinking similarity equals meaning.
-
-**Use sentence:** “The embedding found related material, but similarity still needs interpretation.”
+- **Primary position**: `Technology → AI Model → Embedding Model`
+- **Distinction**: Encodes text or media into semantic vectors for similarity search—distinct from logical verification.
+- **Leaf RUs**: `vector`, `semantic search`, `similarity score`, `retrieval index`, `chunk embedding`
+- **Associated language**: *verbs* `embed`, `index`, `retrieve`, `rank`; *adjectives* `semantic`, `nearest`, `relevant`, `approximate`
+- **Associated positions**: `Technology → Data → Data Structure`; `Technology → Workflow → AI Workflow`
+- **Common misplacement**: Equating high **similarity score** with factual entailment.
+- **Use sentences**:
+  - *"An **embedding model** **retrieves** **semantically** related passages fast, but it doesn't verify truth."*
+  - *"Poor chunking degrades **semantic search** before the LLM even runs."*
 
 ### Data
 
-Data is the language of representation（表征）. It asks what has been collected, selected, measured, structured, excluded, transformed, and interpreted.
-
-Data should not be treated as raw reality. Every dataset carries choices about what counts and what disappears.
+Separates **source records**, **schema organization**, and **transport pipelines**.
 
 #### Dataset（数据集）
 
-**Primary position:** Technology → Data → Dataset
-
-**Dataset（数据集）** is a collection of data points organized for analysis, training, retrieval, or reference.
-
-**Common misplacement:** treating a dataset as reality itself.
-
-**Use sentence:** “The dataset represents reality through selection and measurement.”
+- **Primary position**: `Technology → Data → Dataset`
+- **Distinction**: A bounded collection of records carrying explicit scope, sampling rules, and freshness dates.
+- **Leaf RUs**: `corpus`, `record table`, `sample`, `benchmark set`, `ground truth`
+- **Associated language**: *verbs* `curate`, `clean`, `sample`, `audit`; *adjectives* `fresh`, `stale`, `clean`, `biased`
+- **Associated positions**: `Language → Argument → Evidence`; `Value → Risk → Assessment Risk`
+- **Common misplacement**: Citing a tidy chart from a **stale** or **biased** **dataset**.
+- **Use sentences**:
+  - *"Always **audit** a **dataset**'s scope and freshness before citing it as **ground truth**."*
+  - *"Small, **clean** **benchmark sets** beat huge noisy dumps."*
 
 #### Data Structure（数据结构）
 
-**Primary position:** Technology → Data → Data Structure
-
-**Data Structure（数据结构）** is an arrangement that makes data usable for certain operations.
-
-**Common misreading:** treating structure as neutral. A structure makes some actions easy and others hard.
-
-**Use sentence:** “The data structure shapes what the system can efficiently do.”
+- **Primary position**: `Technology → Data → Data Structure`
+- **Distinction**: How fields, keys, and relations are organized—governing what queries are fast or impossible.
+- **Leaf RUs**: `schema`, `JSON object`, `tree`, `index`, `relational table`
+- **Associated language**: *verbs* `model`, `normalize`, `query`, `validate`; *adjectives* `structured`, `flat`, `nested`, `rigid`
+- **Associated positions**: `Language → Concept → Definition`; `Technology → System → Backend System`
+- **Common misplacement**: Blaming search tools when the underlying **schema** is unstructured chaos.
+- **Use sentences**:
+  - *"A clean **tree** **data structure** makes retrieval effortless without fancy search tricks."*
+  - *"**Validate** the **JSON object** against a strict **schema** at ingest."*
 
 #### Data Pipeline（数据管道）
 
-**Primary position:** Technology → Data → Data Pipeline
-
-**Data Pipeline（数据管道）** moves and transforms data through stages.
-
-**Common misplacement:** diagnosing output errors without checking pipeline stages.
-
-**Use sentence:** “We need to locate where in the pipeline the distortion enters.”
+- **Primary position**: `Technology → Data → Data Pipeline`
+- **Distinction**: The extract-transform-load chain moving records from source to destination.
+- **Leaf RUs**: `ETL job`, `ingestion script`, `sync job`, `transform step`, `schema drift`
+- **Associated language**: *verbs* `ingest`, `transform`, `sync`, `break`; *adjectives* `upstream`, `brittle`, `idempotent`, `automated`
+- **Associated positions**: `Technology → Automation → Pipeline`; `Work → Problem → Root Problem`
+- **Common misplacement**: Blaming a dashboard chart when an **upstream** **data pipeline** silently broke.
+- **Use sentences**:
+  - *"Inspect the **upstream** **data pipeline** for **schema drift** before touching the chart."*
+  - *"Make every **ingestion script** **idempotent** so retries never duplicate rows."*
 
 ### System
 
-System is the language of interacting parts. It asks how components, state, rules, dependencies, interfaces, and feedback produce behavior that no single part fully explains.
-
-System language prevents surface blame. What appears in the interface may be caused by storage, permission, network, backend logic, user input, or platform rules.
+Separates **server logic**, **client rendering**, and **service contracts**.
 
 #### Backend System（后端系统）
 
-**Primary position:** Technology → System → Backend System
-
-**Backend System（后端系统）** handles storage, business logic, authentication, processing, and integration behind the visible interface.
-
-**Common misreading:** blaming the interface for a backend constraint.
-
-**Use sentence:** “The visible problem may come from backend state or permission logic.”
+- **Primary position**: `Technology → System → Backend System`
+- **Distinction**: Server-side computation, storage, auth, and state guarantees.
+- **Leaf RUs**: `server`, `database`, `auth service`, `worker queue`, `latency`
+- **Associated language**: *verbs* `serve`, `persist`, `scale`, `time out`; *adjectives* `resilient`, `stateless`, `congested`, `reliable`
+- **Associated positions**: `Technology → Data → Data Structure`; `Technology → Technology Platform → Cloud Platform`
+- **Common misplacement**: Calling a **backend** timeout a visual UI glitch.
+- **Use sentences**:
+  - *"That frozen button isn't CSS—the **backend system** is **timing out** on the **worker queue**."*
+  - *"Keep core state **persisted** cleanly on the server."*
 
 #### Frontend（前端）
 
-**Primary position:** Technology → System → Frontend
-
-**Frontend（前端）** is the user-facing layer where interface, state, layout, and interaction meet.
-
-**Common misplacement:** treating frontend as surface only. Frontend is where system behavior becomes usable or confusing.
-
-**Use sentence:** “The frontend is not decoration; it is the action surface.”
+- **Primary position**: `Technology → System → Frontend`
+- **Distinction**: The client-side rendering, layout, and interaction layer directly experienced by users.
+- **Leaf RUs**: `client view`, `DOM state`, `stylesheet`, `responsive layout`, `browser runtime`
+- **Associated language**: *verbs* `render`, `mount`, `style`, `hydrate`; *adjectives* `snappy`, `responsive`, `broken`, `accessible`
+- **Associated positions**: `Technology → Software → UI Component / Widget`
+- **Common misplacement**: Rewriting backend endpoints for a pure **frontend** rendering bug.
+- **Use sentences**:
+  - *"The **API** returned clean JSON; the bug is purely in **frontend** **DOM state**."*
+  - *"Test the **responsive layout** in both light and dark themes."*
 
 #### API（接口）
 
-**Primary position:** Technology → System → API
-
-**API（接口）** is a formal way for systems to communicate.
-
-**Common misreading:** treating an API as a product experience.
-
-**Use sentence:** “The API enables access, but the workflow still needs design.”
+- **Primary position**: `Technology → System → API`
+- **Distinction**: The formal contract (endpoints, payloads, rate limits, error codes) connecting two systems.
+- **Leaf RUs**: `endpoint`, `payload`, `rate limit`, `webhook`, `status code`
+- **Associated language**: *verbs* `call`, `expose`, `version`, `throttle`; *adjectives* `stable`, `deprecated`, `rate-limited`, `documented`
+- **Associated positions**: `Technology → Technology Platform → API Platform`; `Language → Text → Document`
+- **Common misplacement**: Treating an external **API** as permanent without handling **rate limits** or deprecation.
+- **Use sentences**:
+  - *"Check the **API** **rate limit** and error **status codes** before wiring up automation."*
+  - *"A **stable**, **documented** **endpoint** decouples two teams cleanly."*
 
 ### Technology Platform
 
-Technology Platform is the language of hosted capability and dependency. It asks who provides the environment, what rules govern access, what limits exist, and what lock-in or leverage is created.
-
-A platform is never only technical. It combines infrastructure, policy, pricing, documentation, ecosystem, and power.
+Separates **building a feature** from **inheriting infrastructure lock-in**.
 
 #### Cloud Platform（云平台）
 
-**Primary position:** Technology → Technology Platform → Cloud Platform
-
-**Cloud Platform（云平台）** provides hosted computation, storage, deployment, networking, and managed services.
-
-**Common misplacement:** treating cloud as unlimited infrastructure.
-
-**Use sentence:** “Cloud removes some local constraints but introduces cost, permission, and dependency constraints.”
+- **Primary position**: `Technology → Technology Platform → Cloud Platform`
+- **Distinction**: Hosted compute, storage, and networking trading hardware upkeep for recurring billing and coupling.
+- **Leaf RUs**: `compute instance`, `object storage`, `serverless function`, `cloud bill`, `vendor lock-in`
+- **Associated language**: *verbs* `deploy`, `provision`, `host`, `migrate`; *adjectives* `managed`, `portable`, `scalable`, `locked-in`
+- **Associated positions**: `Value → Cost → Time Cost`; `Value → Risk → Failure Risk`
+- **Common misplacement**: Ignoring **vendor lock-in** and recurring cost until migration hurts.
+- **Use sentences**:
+  - *"Use a **managed** **cloud platform** to ship fast, while keeping your core data **portable**."*
+  - *"Set budget alerts so a runaway **serverless function** never spikes the **cloud bill**."*
 
 #### API Platform（接口平台）
 
-**Primary position:** Technology → Technology Platform → API Platform
-
-**API Platform（接口平台）** exposes capabilities through APIs, documentation, pricing, limits, and policies.
-
-**Common misreading:** assuming the platform is only technical. It is technical + economic + social rule.
-
-**Use sentence:** “The API platform defines both capability and dependency.”
+- **Primary position**: `Technology → Technology Platform → API Platform`
+- **Distinction**: Hosted model or service endpoints governed by quotas, pricing tiers, and deprecation windows.
+- **Leaf RUs**: `model endpoint`, `API key`, `token quota`, `pricing tier`, `provider SDK`
+- **Associated language**: *verbs* `authenticate`, `route`, `meter`, `swap`; *adjectives* `metered`, `hosted`, `interchangeable`, `throttled`
+- **Associated positions**: `Technology → AI Model → Language Model`; `Society → Rule → Platform Rule`
+- **Common misplacement**: Hard-coding one **API platform** with zero adapter when models or pricing shift.
+- **Use sentences**:
+  - *"Wrap the **API platform** behind a thin adapter so providers stay **interchangeable**."*
+  - *"Track **token quota** usage inside automated batch runs."*
 
 #### Dev Platform（开发平台）
 
-**Primary position:** Technology → Technology Platform → Dev Platform
-
-**Dev Platform（开发平台）** supports building, testing, deploying, distributing, or maintaining software.
-
-**Common misplacement:** blaming developer skill when the platform experience is poorly designed.
-
-**Use sentence:** “The friction may be platform ergonomics, not only developer ability.”
+- **Primary position**: `Technology → Technology Platform → Dev Platform`
+- **Distinction**: Version control, CI/CD, and static/app hosting turning source files into verified live builds.
+- **Leaf RUs**: `Git repository`, `CI workflow`, `build pipeline`, `GitHub Pages`, `pull request`
+- **Associated language**: *verbs* `commit`, `push`, `build`, `deploy`; *adjectives* `versioned`, `automated`, `reproducible`, `green`
+- **Associated positions**: `Work → Feedback → Error Feedback`; `Technology → Automation → Script`
+- **Common misplacement**: Deploying manually by hand instead of letting the **CI workflow** verify every push.
+- **Use sentences**:
+  - *"Wire the validation script into the **CI workflow** so broken pages never **deploy**."*
+  - *"A **versioned** **Git repository** makes every experiment safely reversible."*
 
 ### Automation
 
-Automation is the language of repeated execution. It asks which steps happen without manual control, what triggers them, what assumptions they encode, and how failure is detected.
-
-Automation makes a process faster and more consistent. It does not make the process wiser.
+Separates **deterministic leverage** from **unverified error amplification**.
 
 #### Pipeline（流水线）
 
-**Primary position:** Technology → Automation → Pipeline
-
-**Pipeline（流水线）** is an automated or semi-automated sequence of build, test, transform, deploy, or data steps.
-
-**Common misreading:** treating a pipeline as reliable because it is automated.
-
-**Use sentence:** “Automation repeats a process; it does not guarantee the process is correct.”
+- **Primary position**: `Technology → Automation → Pipeline`
+- **Distinction**: Chained automated stages where each output feeds the next—requiring explicit validation gates.
+- **Leaf RUs**: `build stage`, `validation gate`, `batch job`, `publish pipeline`, `cron trigger`
+- **Associated language**: *verbs* `chain`, `gate`, `trigger`, `halt`; *adjectives* `end-to-end`, `unattended`, `gated`, `fragile`
+- **Associated positions**: `Technology → Data → Data Pipeline`; `Work → Method → Framework`
+- **Common misplacement**: Running an **unattended** **pipeline** with zero **validation gates**.
+- **Use sentences**:
+  - *"Insert a **validation gate** after Step 2 so the **pipeline** **halts** on bad input."*
+  - *"A **gated** **publish pipeline** turns deployment into a single calm push."*
 
 #### Script（脚本）
 
-**Primary position:** Technology → Automation → Script
-
-**Script（脚本）** is a small program that performs a defined task or sequence.
-
-**Common misplacement:** turning every script into an invisible dependency.
-
-**Use sentence:** “If the script becomes essential, it needs documentation and failure handling.”
+- **Primary position**: `Technology → Automation → Script`
+- **Distinction**: A compact, repeatable program handling a well-defined deterministic check or batch transform.
+- **Leaf RUs**: `validator script`, `CLI helper`, `batch converter`, `lint check`, `build script`
+- **Associated language**: *verbs* `run`, `automate`, `verify`, `refactor`; *adjectives* `deterministic`, `concise`, `repeatable`, `zero-dep`
+- **Associated positions**: `Work → Task → Recurring Task`; `Technology → Technology Platform → Dev Platform`
+- **Common misplacement**: Doing 200 identical checks manually—or building a massive app where a **concise** **script** suffices.
+- **Use sentences**:
+  - *"Our **deterministic** **validator script** checks all 39 interactive labs in under a second."*
+  - *"Write a **zero-dep** **batch converter** instead of editing fifty files by hand."*
 
 #### Rule-based Automation（规则自动化）
 
-**Primary position:** Technology → Automation → Rule-based Automation
-
-**Rule-based Automation（规则自动化）** executes actions when defined conditions are met.
-
-**Common misreading:** confusing rule-based behavior with intelligence.
-
-**Use sentence:** “This automation follows rules; it does not understand exceptions unless we encode them.”
-
-### Workflow
-
-Workflow is the language of ordered action. It asks where people, tools, models, data, review, storage, and judgment sit in a sequence.
-
-Workflow is often the missing layer in technical thinking. A model can be impressive while the surrounding workflow remains fragile.
-
-#### AI Workflow（AI 工作流）
-
-**Primary position:** Technology → Workflow → AI Workflow
-
-**AI Workflow（AI 工作流）** places AI models inside a sequence of human and machine actions.
-
-**Common misplacement:** treating the model as the whole workflow.
-
-**Use sentence:** “The model is one step; the workflow includes input, review, storage, and use.”
-
-#### Manual Workflow（手动工作流）
-
-**Primary position:** Technology → Workflow → Manual Workflow
-
-**Manual Workflow（手动工作流）** relies mainly on human actions, judgment, and handoffs.
-
-**Common misreading:** assuming manual means primitive. Manual can be appropriate when stakes, ambiguity, or judgment are high.
-
-**Use sentence:** “Manual review stays because the risk is judgment-heavy.”
-
-#### Hybrid Workflow（混合工作流）
-
-**Primary position:** Technology → Workflow → Hybrid Workflow
-
-**Hybrid Workflow（混合工作流）** combines automation and human judgment.
-
-**Common misplacement:** unclear responsibility between human and system.
-
-**Use sentence:** “The hybrid workflow must state which decisions are automated and which remain human.”
-
-![Technology execution mediated and governed by Value standards](assets/diagrams/tech-value-governance.svg)
-
-## Misplacement Patterns
-
-| Often Confused / Misplaced As | Distinct Reality / Better Placement | Why It Matters |
-|---|---|---|
-| Tool | Authority | treating a tool output as truth. |
-| Model | Workflow | thinking an AI model alone solves the process. |
-| Automation | Correctness | assuming repeated execution means valid execution. |
-| Dataset | Reality | forgetting selection, measurement, and bias. |
-| Interface | System | blaming what is visible without tracing hidden dependencies. |
-| Platform | Neutral environment | ignoring rules, pricing, lock-in, and incentives. |
-
-::: {.content-visible when-format="html"}
-<div data-ru-toy="ch11-ai-workflow-stepper"></div>
-:::
-
-## Causal Chain
-
-A technology problem often follows this chain:
-
-1. A tool is introduced.
-2. Its real position in the workflow is not named.
-3. Users expect it to solve a different problem.
-4. Outputs are trusted or rejected for the wrong reason.
-5. The system creates new errors, hidden work, or dependency.
-
-Better chain:
-
-1. Name the technical object.
-2. Locate its inputs, outputs, interface, dependencies, and failure modes.
-3. Place it inside a workflow.
-4. Define what remains human judgment.
+- **Primary position**: `Technology → Automation → Rule-based Automation`
+- **Distinction**: Explicit `if X → then Y` triggers (filters, alerts, routing) with zero probabilistic drift.
+- **Leaf RUs**: `email filter`, `routing rule`, `alert trigger`, `regex check`, `auto-label`
+- **Associated language**: *verbs* `match`, `route`, `filter`, `enforce`; *adjectives* `explicit`, `predictable`, `fast`, `zero-drift`
+- **Associated positions**: `Language → Instruction → Instruction Template`; `Value → Risk → Failure Risk`
+- **Common misplacement**: Calling an expensive probabilistic LLM where a **predictable** **routing rule** works better.
+- **Use sentences**:
+  - *"Use **rule-based automation** for deterministic triage—it is **fast**, cheap, and **zero-drift**."*
+  - *"An **explicit** **email filter** clears inbox noise without touching AI."*
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch11-automation-leverage-sim"></div>
 :::
 
-## Placement Practice
+### Workflow
 
-| Case / Statement | Suggested Placement |
-|---|---|
-| “AI wrote a fluent answer, so it must know.” | AI Model → Language Model + Value → Evidence. |
-| “The app is bad because my team still misses tasks.” | Productivity Tool + Workflow + Work → Recurring Task. |
-| “The dashboard number is wrong.” | Data Pipeline before visual interface blame. |
-| “This automation saved time but caused mistakes.” | Automation → Pipeline + Value → Risk. |
-| “The platform changed the rules and our product broke.” | Technology Platform + Society → Platform Rule. |
+Separates **owning a tool** from **designing the full human-machine loop**.
 
-## Chapter Output
+#### AI Workflow（AI 工作流）
 
-Technology becomes usable when it is placed. The useful question is:
+- **Primary position**: `Technology → Workflow → AI Workflow`
+- **Distinction**: A structured multi-stage loop: retrieve context → prompt → generate → verify → store.
+- **Leaf RUs**: `retrieval step`, `prompt chain`, `verification gate`, `eval suite`, `output check`
+- **Associated language**: *verbs* `orchestrate`, `ground`, `verify`, `iterate`; *adjectives* `grounded`, `multi-step`, `auditable`, `ad-hoc`
+- **Associated positions**: `Language → Instruction → Prompt`; `Value → Standard → Acceptance Criteria`
+- **Common misplacement**: Treating one **ad-hoc** chat message as a complete **AI workflow**.
+- **Use sentences**:
+  - *"The model is one step; an **auditable** **AI workflow** includes retrieval and a **verification gate**."*
+  - *"Add a quick **eval suite** before scaling a **prompt chain**."*
 
-> What technical object is this, where does it sit in the workflow, and what judgment must remain outside it?
+#### Manual Workflow（手动工作流）
+
+- **Primary position**: `Technology → Workflow → Manual Workflow`
+- **Distinction**: Steps kept deliberately human-run because taste, high stakes, or low frequency makes automation premature.
+- **Leaf RUs**: `hand-curated edit`, `human sign-off`, `manual review`, `exploratory run`
+- **Associated language**: *verbs* `inspect`, `curate`, `sign off`, `keep manual`; *adjectives* `deliberate`, `high-judgment`, `low-frequency`, `exploratory`
+- **Associated positions**: `Value → Ethics → Responsibility`; `Work → Practice → Runtime Training`
+- **Common misplacement**: Automating a **high-judgment** step before you even understand its edge cases.
+- **Use sentences**:
+  - *"Keep this **exploratory** step as a **manual workflow** until the pattern stabilizes."*
+  - *"Final **human sign-off** protects taste and accuracy."*
+
+#### Hybrid Workflow（混合工作流）
+
+- **Primary position**: `Technology → Workflow → Hybrid Workflow`
+- **Distinction**: Clean division of labor—machines handle speed, retrieval, and syntax checks; humans own framing and judgment.
+- **Leaf RUs**: `human-in-the-loop`, `co-editing loop`, `AI-assisted draft`, `automated lint + human review`
+- **Associated language**: *verbs* `combine`, `pair`, `delegate`, `oversee`; *adjectives* `balanced`, `human-in-the-loop`, `high-leverage`, `accountable`
+- **Associated positions**: `Work → Feedback → Feedback Loop`; `Value → Ethics → Responsibility`
+- **Common misplacement**: Either handing accountability to the machine or refusing machine help on mechanical drudgery.
+- **Use sentences**:
+  - *"In our **hybrid workflow**, a script checks syntax while I **oversee** meaning and counterexamples."*
+  - *"**Human-in-the-loop** editing delivers **high-leverage** speed without losing voice."*
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch11-ai-workflow-stepper"></div>
+:::
+
+## Reading a Full Causal Chain in Technology Language（用领域语言读通完整因果链）
+
+> *"A **brittle** **data pipeline** suffered **schema drift** and fed **stale** records into our **API**. Because the **AI workflow** lacked a **deterministic** **validation gate**, the **language model** generated a **fluent** but **unverified** summary that reached the **frontend**."*
+
+```text
+schema drift in data pipeline (Data)
+→ stale API payload (System)
+→ missing validation gate (Automation)
+→ fluent unverified LLM summary (AI Model / Workflow)
+→ wrong output on frontend (System)
+```
+
+![Technology ↔ Value governance showing why technical leverage still requires human standards](assets/diagrams/tech-value-governance.svg)
+
+## Language Transfer & Counterexample Check（变式、反例与语言边界检验）
+
+1. **RU vs. Associated Language（词性边界检验）**: In *"Our **deterministic** **validator script** **halts** the **publish pipeline** on **stale** data,"* which phrases are RUs?
+   - *Answer*: `validator script` (`Script`), `publish pipeline` (`Pipeline`), and `data` (`Dataset`) are **RUs**; `deterministic`, `halts`, and `stale` are **Associated Language**.
+2. **Primary vs. Associated Position（主位置 vs 关联位置变式）**: Where does `prompt` sit first vs. where does `AI workflow` sit first?
+   - *Answer*: `Prompt` sits primarily in `Language → Instruction → Prompt` (linguistic specification); `AI Workflow` sits primarily in `Technology → Workflow → AI Workflow` (technical orchestration), and the two link as Associated Positions.
+3. **Domain Boundary Counterexample（领域边界反例）**: *"Our hybrid workflow, CI pipeline, and AI models run with 99.9% reliability at 10× speed—yet we are optimizing for vanity clicks that erode our long-term reputation."*
+   - *Answer*: Technology vocabulary can describe *how fast and reliably* a system runs, never *whether it is worth running*. That final boundary forces **Value** language next.
+
+## Chapter Output & Next Tension（本章输出与下一张力）
+
+```text
+Vague: "The tech / AI is broken — or magic."
+Placed Technology Language:
+  RU (Language Model / Data Pipeline / Validation Gate / Rule-based Automation / Hybrid Workflow)
+  + Associated Verb/Adj (ingest / ground / verify / halt / deterministic / probabilistic)
+  → crisp systems & AI English
+```
+
+::: {.callout-note title="Next Tension（继续推进：技术和工具的语言齐了，但如何谈论「什么值得做、代价多大、底线在哪」的价值判断语言？）"}
+The counterexample above marks Technology's boundary: **speed and automation cannot choose direction.** The first seven domains still lack precise vocabulary for *opportunity cost, sunk cost, acceptance criteria, reversible vs. irreversible risk, ethics,* and *meaning*. That final language gap forces **Value** to grow next.
+:::
