@@ -54,16 +54,12 @@ Separating *supply/pacing* from *signal/limit* is a real semantic distinction—
 ### Energy
 
 **Why one word *"tired"* breaks down（概念生成现场）**:
-Consider three completely different afternoons that learners all call *"I'm tired"*:
-1. You just ran 10 km—your legs feel like lead, yet you can still read a dense essay with total clarity (**Physical tank empty, Mental tank full**).
-2. You sat in a chair all day through five back-to-back architecture reviews—your legs are fine, yet you can't even choose what to eat for dinner (**Physical tank full, Mental tank empty → Decision Fatigue**).
-3. You slept 8 hours and feel fresh at 9 AM, yet 15 open Slack/browser tabs keep snapping your focus (**Both Body tanks full → this is `Mind → Attention`, NOT `Body → Energy`!**).
+Consider two completely different bottlenecks that learners both call *"I'm tired"*:
+1. You sat in a chair all day through five high-stakes design reviews—your muscles aren't depleted, yet you cannot make one more simple choice (**Mental Energy / Decision Fatigue**, *Body*).
+2. You slept 8 restorative hours and feel fresh at 9 AM, yet 15 open tabs and 12 unlogged open loops make your head feel heavy—close the tabs and write a 3-line outline, and clarity snaps back in 60 seconds (**that was `Mind → Attention / Working Memory`, NOT `Body → Energy`!**).
+3. Even when both tanks are healthy, treating 9 AM and 3 PM as identical calendar hours burns your best cognitive fuel on routine emails (**Energy Pacing**, *Body*).
 
-That three-way contrast forces **Energy** to split into three crisp Containers: **Physical Energy**, **Mental Energy**, and **Energy Pacing**.
-
-::: {.content-visible when-format="html"}
-<div data-ru-toy="ch05-energy-three-tank"></div>
-:::
+That structural contrast forces **Energy** to split into three crisp Containers: **Physical Energy**, **Mental Energy**, and **Energy Pacing**.
 
 #### Physical Energy
 
@@ -107,10 +103,6 @@ That three-way contrast forces **Energy** to split into three crisp Containers: 
 | `energy drain` | `spot / cut / minimize` · `silent, recurring` | *"Unstructured status meetings are my biggest **recurring energy drain**."* |
 | `energy reset` | `take / build in / schedule` · `brief, 15-min` | *"A 15-minute walk without my phone works as a clean **energy reset**."* |
 
-::: {.content-visible when-format="html"}
-<div data-ru-toy="ch05-energy-collocation-lock"></div>
-:::
-
 **Register & Precision Ladder（语域阶梯：从模糊词到地道口语再到精准 RU）**:
 
 | 240p Blunt | Natural Everyday Idiom | Domain-Precise RU Sentence |
@@ -119,9 +111,6 @@ That three-way contrast forces **Energy** to split into three crisp Containers: 
 | *"My brain is bad."* | *"My brain is fried."* | *"**Decision fatigue** has **set in**; let's move the spec review to tomorrow morning."* |
 | *"I can't focus now."* | *"I hit a wall around 3 PM."* | *"I **hit** my **afternoon slump**—time for a brief **energy reset**."* |
 
-::: {.content-visible when-format="html"}
-<div data-ru-toy="ch05-energy-register-dial"></div>
-:::
 
 ### Sleep
 
@@ -346,17 +335,31 @@ Heavy, even soreness across both legs 24 hours after squats is normal **Physical
 | `neck strain` | `relieve / trigger / trace` · `recurring, desk-related` | *"That **recurring neck strain** **traces** straight back to my low monitor height."* |
 | `joint ache` | `monitor / flare up / rest` · `localized, persistent` | *"When a **localized joint ache** **flares up**, pause heavy load and **inspect** form."* |
 
+## Stress-Testing Concept Boundaries（概念边界相变实验）
+
+Static definitions tell you *what* a term means; manipulating the underlying criteria shows you *where one concept flips into another*. Use both tabs below to test the exact phase boundaries across `Body Signal → Fatigue → Pain → Symptom` and across `Body (Mental Energy) ↔ Mind (Attention / Working Memory)`:
+
 ::: {.content-visible when-format="html"}
-<div data-ru-toy="ch05-body-signal-triage"></div>
+<div data-ru-toy="ch05-boundary-phase-lab"></div>
 :::
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch05-body-energy-sim"></div>
 :::
 
-## Reading a Full Causal Chain in Body Language（用领域语言读通完整因果链）
+## Reading & Simulating the Coupled Body Network（把八个分组串成一张活的因果网）
 
-Read this authentic English paragraph at full speed—notice how every RU and its locked verb glides cleanly without pausing to translate:
+The eight Groups above are not eight isolated drawers—they form **one coupled system**. Run the 3-day simulator below to watch how a single counterintuitive move (like masking sleep debt with late-afternoon espresso) cascades across all six linked RUs, then wire the causal verb edges yourself to verify your mental model:
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch05-coupled-network-sim"></div>
+:::
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch05-causal-edge-builder"></div>
+:::
+
+Read the full English causal chain at speed—every RU and relational verb you just simulated now clicks into place without pausing:
 
 > *"Three nights of **sleep fragmentation** **built up** **mounting sleep debt**, which **drained** my **cognitive stamina** and **lowered** my **sensory threshold**. By 3 PM, **decision fatigue** **set in**, a sharp **caffeine crash** hit, and one tense message **triggered** an **acute stress response** that pushed me past my **window of tolerance**."*
 

@@ -2,30 +2,30 @@
 title: "Relationship Toolbox（关系工具箱）"
 ---
 
-::: {.callout-important title="Growth Tension from Work（生长张力：独自执行的语言齐了，如何谈论人与人之间的边界、信任与协作安排？）"}
-**Why this domain language comes next:** Work language named tasks, artifacts, and feedback loops. Yet the moment a second person enters the room, vague words like *"awkward"*, *"cold"*, *"close"*, or *"difficult"* collapse concrete interpersonal arrangements into blurred feelings. To read and speak precisely about human agreements, **Relationship** domain language must grow out of Work.
+::: {.callout-important title="Growth Tension from Work（生长张力：独自执行的语言齐了，一进入双人协作，为什么清晰的流程还是撞墙？）"}
+**Why this domain language comes next:** Work language named tasks, milestones, and feedback loops. Yet the moment a second person enters the room, vague words like *"cold"*, *"close"*, *"awkward"*, or *"difficult"* collapse concrete interpersonal arrangements into blurred feelings. To discuss boundaries, reliability, coordination, and repair cleanly in English, **Relationship** domain language must grow out of Work.
 :::
 
 ## Starting From a Real Language Bottleneck（从真实语言卡点出发）
 
-Compare two English descriptions of the exact same workplace friction:
+Compare three ways of describing the exact same workplace friction in English:
 
-- **Vague learner sentence**: *"My coworker is being weird and I feel bad saying no because I don't want to seem cold."*
-- **Domain-language passage**: *"We have strong **coordination** on tasks, yet an unstated **time boundary** created silent friction. Setting a clear limit isn't rejection—and after two missed handoffs, **trust repair** requires new **reliability**, not just an apology."*
+- **240p Blunt English**: *"My coworker is being weird and I feel bad saying no because I don't want to seem cold."*
+- **Everyday Idiomatic English**: *"We got our wires crossed, and I'm trying to set a line without burning bridges."*
+- **Domain-Precise RU English**: *"An **unstated time boundary** turned routine **coordination** into quiet resentment. Setting an explicit limit isn't rejection—and after two missed handoffs, **trust repair** requires proven **reliability**, not just a warm apology."*
 
-Once you own **Relationship** RUs (*coordination, time boundary, trust repair, reliability, social proof, relational role*) and their **associated verbs/adjectives** (*set, uphold, erode, rebuild, reciprocal, explicit*), you can discuss boundaries, collaboration, and conflict cleanly in English without defaulting to vague emotional labels.
+Notice the bridge from everyday idioms (*got our wires crossed, burning bridges*) straight into placed **Relationship RUs** with **locked native collocations** (`time boundary` + `set / uphold / cross`; `reliability` + `earn / erode`; `trust repair` + `initiate / rush`; `misunderstanding` + `clear up`).
 
-- **Object of Study（语言研究对象）**: The English vocabulary of interpersonal arrangements—connection, trust, boundaries, intimacy channels, cooperation, conflict repair, social influence, and relational roles.
-- **Original Problem（原始语言问题）**: How to name *what arrangement exists between two people* instead of collapsing every interpersonal event into *"nice/cold"* or *"close/distant."*
-- **Key Boundary（领域语言边界）**: Relationship names **1-on-1 or small-group interpersonal arrangements**, not macro organizations, markets, or platform rules (`Society`, next chapter).
+- **Object of Study（语言研究对象）**: The English vocabulary of interpersonal arrangements—connection, trust & repair, boundaries, intimacy channels, cooperation, conflict & misunderstanding, social influence, and relational roles.
+- **Validity Boundary（成立条件与边界）**: Relationship names **1-on-1 or small-group interpersonal agreements**, never macro organizations, pay bands, or platform algorithms (`Society`, next chapter).
 
 ## Building the Semantic Model First（先建语义模型，再看 8 个分组）
 
-Every Relationship term in English sits along **three interpersonal axes**:
+Every Relationship term in English sits along **three coupled interpersonal axes**:
 
-1. **Access & Closeness Vocabulary（接触、边界与亲密）**: How much time, attention, and vulnerability is shared—**Connection**, **Boundary**, and **Intimacy**.
-2. **Expectation & Joint Action Vocabulary（信任、角色与协作）**: What you count on from each other and how you work together—**Trust**, **Cooperation**, and **Relational Role**.
-3. **Friction & Sway Vocabulary（冲突与社会影响）**: How mismatches get repaired and how social pressure moves judgment—**Conflict** and **Influence**.
+1. **Access & Closeness（接触、边界与亲密）**: How much time, attention, and vulnerability is open—**Connection**, **Boundary**, and **Intimacy**. (High contact never automatically equals intimacy!)
+2. **Expectation & Joint Action（信任、协作与角色）**: What you can count on from each other—**Trust**, **Cooperation**, and **Relational Role**.
+3. **Friction & Sway（冲突与社会影响）**: How mismatches get cleared up and how group sway pulls judgment—**Conflict** and **Influence**.
 
 ```text
 [Access & Closeness]             [Expectation & Action]            [Friction & Sway]
@@ -33,76 +33,73 @@ Connection + Boundary + Intimacy ◄──► Trust + Cooperation + Role ◄─�
 ```
 
 **Mechanism vs. Convention（语义机制 vs 命名约定）**:
-Distinguishing *contact* from *bond*, *boundary* from *rejection*, and *apology* from *trust repair* is a core semantic necessity. Splitting those three axes into **8 Groups** is a practical **recall convention（人为约定）**.
+Separating *contact* from *bond*, *boundary* from *rejection*, and *verbal apology* from *completed trust repair* is a core semantic distinction. Organizing those three axes into **8 Groups** is a practical **recall convention（人为约定）**.
 
-| Axis | Group | What Distinction It Names | Core Question in Relationship Language |
+| Axis | Group | What Confusion It Resolves | Core Question in Relationship Language |
 |---|---|---|---|
-| Access | Connection（联结） | Frequent contact vs. durable bond | Is this casual contact or a real bond? |
-| Access | Boundary（边界） | Protective limit vs. personal rejection | What explicit boundary protects both sides? |
-| Access | Intimacy（亲密） | Distinct channels (emotional/physical/intellectual) | Which intimacy channel is actually active? |
-| Action | Trust（信任） | Track-record reliability vs. verbal warmth | Is reliability proven, or in repair? |
-| Action | Cooperation（协作） | Coordination/teamwork vs. close friendship | Are we coordinating tasks or co-creating? |
-| Action | Relational Role（关系角色） | Asymmetric mentor vs. symmetric peer | What relational role is each person holding? |
-| Friction | Conflict（冲突） | Clarifiable misunderstanding vs. real clash | Is this a misunderstanding or a real conflict? |
-| Friction | Influence（影响） | Persuasion & social proof vs. independent evidence | Is social proof steering agreement here? |
+| Access | Connection（联结） | Equating daily texting with durable loyalty | Is this casual contact or a reciprocal bond? |
+| Access | Boundary（边界） | Treating a clear limit as coldness or rejection | What explicit boundary protects both energy and respect? |
+| Access | Intimacy（亲密） | Demanding one person fill every closeness channel | Which channel (emotional/physical/intellectual) is active? |
+| Action | Trust（信任） | Treating a warm apology as instant reliability | Is reliability proven, or still in repair? |
+| Action | Cooperation（协作） | Expecting teamwork to look like close friendship | Are we coordinating tasks or co-creating? |
+| Action | Relational Role（关系角色） | Lecturing an equal peer as if you were their mentor | What relational role is each person holding? |
+| Friction | Conflict（冲突） | Treating a terse text as confirmed hostility | Is this a crossed-wire misunderstanding or a real clash? |
+| Friction | Influence（影响） | Mistaking room consensus for independent evidence | Is social proof steering agreement here? |
 
-## Core Containers & Associated Language（核心容器与关联语言）
+## Core Containers, Exact Collocations & Register Ladders（核心容器、地道搭配与语域阶梯）
 
 ### Connection
-
-Separates **touchpoint frequency** from **durable mutual commitment**.
 
 #### Contact（接触）
 
 - **Primary position**: `Relationship → Connection → Contact`
-- **Distinction**: Frequency of messages, meetings, or check-ins—not automatic proof of deep obligation.
-- **Leaf RUs**: `touchpoint`, `check-in`, `daily chat`, `acquaintance`, `casual interaction`
-- **Associated language**: *verbs* `initiate`, `maintain`, `drift from`, `resume`; *adjectives* `frequent`, `casual`, `surface`, `intermittent`
+- **Distinction**: Frequency of messages or meetings—never automatic proof of deep obligation.
 - **Associated positions**: `Relationship → Boundary → Personal Boundary`; `Society → Group → Community`
-- **Common misplacement**: Treating **frequent contact** as automatic `Intimacy`.
-- **Use sentences**:
-  - *"We have **frequent** **contact** at work, but we haven't built a deep personal **bond**."*
-  - *"A quick quarterly **check-in** is enough to **maintain** a warm **acquaintance**."*
+- **Common misplacement**: Treating frequent daily chat as automatic `Intimacy`.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `casual contact` | `maintain / keep up / drift from` · `frequent, light` | *"We have **frequent casual contact** at work without expecting deep emotional support."* |
+| `check-in` | `drop / schedule / keep brief` · `quarterly, warm` | *"A brief quarterly **check-in** keeps an old acquaintance warm."* |
 
 #### Bond（联结）
 
 - **Primary position**: `Relationship → Connection → Bond`
-- **Distinction**: Durable mutual care and loyalty built across shared history, surviving quiet intervals.
-- **Leaf RUs**: `close tie`, `mutual loyalty`, `long-term friendship`, `shared history`, `support tie`
-- **Associated language**: *verbs* `build`, `deepen`, `invest in`, `protect`; *adjectives* `durable`, `reciprocal`, `fragile`, `long-standing`
+- **Distinction**: Durable mutual loyalty built across shared history that survives quiet stretches.
 - **Associated positions**: `Relationship → Trust → Reliability`; `Value → Meaning → Personal Meaning`
-- **Common misplacement**: Neglecting a **long-standing bond** while over-spending energy on shallow contact.
-- **Use sentences**:
-  - *"A **durable** **bond** survives busy months as long as care stays **reciprocal**."*
-  - *"Let's **invest in** the few **close ties** that genuinely matter."*
+- **Common misplacement**: Letting a durable bond starve while spending energy on shallow touchpoints.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `reciprocal bond` | `build / deepen / invest in / protect` · `durable, long-standing` | *"A **durable, reciprocal bond** survives busy quarters without constant texting."* |
 
 ### Trust
 
-Separates **demonstrated follow-through** from **verbal warmth or apology**.
+**Why an apology alone doesn't reset trust（概念生成现场）**:
+A colleague apologizes sincerely after missing two deadlines, then misses a third—and wonders why you stay cautious. Warmth opens **Trust Repair**, yet only repeated follow-through rebuilds **Reliability**.
 
 #### Reliability（可靠性）
 
 - **Primary position**: `Relationship → Trust → Reliability`
-- **Distinction**: Consistent alignment between commitments made and commitments kept.
-- **Leaf RUs**: `track record`, `follow-through`, `dependability`, `consistency`, `promise-keeping`
-- **Associated language**: *verbs* `demonstrate`, `earn`, `verify`, `erode`; *adjectives* `consistent`, `proven`, `patchy`, `dependable`
+- **Distinction**: Consistent match between commitments made and commitments delivered.
 - **Associated positions**: `Work → Project → Milestone`; `Value → Ethics → Integrity`
-- **Common misplacement**: Judging trustworthiness purely by charm instead of **track record**.
-- **Use sentences**:
-  - *"Warmth starts rapport, but **consistent** **follow-through** **earns** **reliability**."*
-  - *"With a **patchy** **track record**, I'll keep critical handoffs smaller until dependability is **proven**."*
+- **Common misplacement**: Judging trustworthiness by charm instead of track record.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `track record` | `build / verify / check` · `proven, patchy` | *"With a **patchy track record**, I'll keep critical handoffs scoped small until **reliability** is **proven**."* |
+| `follow-through` | `demonstrate / lack / count on` · `consistent` | *"Warmth opens rapport; **consistent follow-through** **earns** **reliability**."* |
 
 #### Trust Repair（信任修复）
 
 - **Primary position**: `Relationship → Trust → Trust Repair`
-- **Distinction**: The multi-step rebuild after a breach: clear acknowledgment, changed behavior, and repeated new evidence.
-- **Leaf RUs**: `repair step`, `amends`, `accountability`, `rebuilding period`, `changed behavior`
-- **Associated language**: *verbs* `initiate`, `rebuild`, `verify`, `rush`; *adjectives* `gradual`, `sincere`, `earned`, `incomplete`
-- **Associated positions**: `Relationship → Conflict → Conflict Resolution`; `Language → Statement → Action Sentence`
-- **Common misplacement**: Expecting an apology alone to reset trust instantly.
-- **Use sentences**:
-  - *"An apology opens **trust repair**, while repeated **changed behavior** completes it."*
-  - *"Don't **rush** the **rebuilding period**—trust is **gradual** and **earned**."*
+- **Distinction**: A multi-step rebuild—acknowledgment, concrete behavioral change, and repeated new evidence over time.
+- **Associated positions**: `Relationship → Conflict → Conflict Resolution`; `Language → Sentence → Action Sentence`
+- **Common misplacement**: Expecting one apology to erase repeated breaches overnight.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `trust repair` | `initiate / earn through / rush` · `gradual, incomplete` | *"An apology **initiates trust repair**; don't **rush** the rebuilding period before new evidence lands."* |
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch09-trust-repair-stepper"></div>
@@ -110,43 +107,39 @@ Separates **demonstrated follow-through** from **verbal warmth or apology**.
 
 ### Boundary
 
-Separates **clear protective limits** from **hostility or rejection**.
-
 #### Personal Boundary（个人边界）
 
 - **Primary position**: `Relationship → Boundary → Personal Boundary`
-- **Distinction**: Explicit lines around autonomy, privacy, and respectful treatment.
-- **Leaf RUs**: `personal limit`, `privacy line`, `autonomy`, `consent`, `non-negotiable`
-- **Associated language**: *verbs* `set`, `state`, `uphold`, `cross`; *adjectives* `clear`, `firm`, `unstated`, `healthy`
+- **Distinction**: Explicit lines protecting autonomy, privacy, and mutual respect.
 - **Associated positions**: `Language → Sentence → Action Sentence`; `Value → Ethics → Fairness`
-- **Common misplacement**: Treating a **firm** **personal boundary** as selfishness or coldness.
-- **Use sentences**:
-  - *"**State** a **clear** **personal boundary** early so small oversteps don't build resentment."*
-  - *"If a limit stays **unstated**, people will repeatedly **cross** it without realizing."*
+- **Common misplacement**: Calling a clear personal limit *"selfish"* or *"cold."*
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `personal boundary` | `set / state / uphold / cross` · `firm, clear, unstated` | *"An **unstated personal boundary** invites repeated oversteps and silent resentment."* |
 
 #### Emotional Boundary（情感边界）
 
 - **Primary position**: `Relationship → Boundary → Emotional Boundary`
-- **Distinction**: Caring about someone else's state without absorbing their mood as your personal fault.
-- **Leaf RUs**: `emotional separation`, `empathy without absorption`, `responsibility line`, `emotional space`
-- **Associated language**: *verbs* `maintain`, `blur`, `absorb`, `respect`; *adjectives* `clear`, `blurred`, `calm`, `over-involved`
+- **Distinction**: Caring about someone's distress without absorbing their mood as your personal fault.
 - **Associated positions**: `Mind → Emotion → Emotional Regulation`; `Value → Ethics → Responsibility`
-- **Common misplacement**: Confusing empathy with **absorbing** another person's stress as your duty to fix.
-- **Use sentences**:
-  - *"Keeping a **clear** **emotional boundary** lets me listen with empathy without **absorbing** panic."*
-  - *"Notice when the **responsibility line** gets **blurred**."*
+- **Common misplacement**: Confusing empathy with taking responsibility for another person's panic.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `emotional boundary` | `maintain / blur / respect` · `clear, healthy` | *"A **clear emotional boundary** lets me listen warmly without **absorbing** their stress as my fault."* |
 
 #### Time Boundary（时间边界）
 
 - **Primary position**: `Relationship → Boundary → Time Boundary`
-- **Distinction**: Explicit availability windows protecting recovery and focused work.
-- **Leaf RUs**: `off-hours`, `response window`, `focus block`, `availability limit`, `cutoff time`
-- **Associated language**: *verbs* `protect`, `communicate`, `respect`, `negotiate`; *adjectives* `explicit`, `flexible`, `off-hours`, `predictable`
+- **Distinction**: Explicit availability limits protecting sleep, recovery, and deep work.
 - **Associated positions**: `Body → Sleep → Sleep Quality`; `Work → Plan → Timeline`
-- **Common misplacement**: Calling an **explicit** **off-hours** limit *"unhelpful."*
-- **Use sentences**:
-  - *"This isn't rejection—it's my **explicit** **time boundary**; I'll review it Monday at 10 AM."*
-  - *"**Communicating** a **predictable** **response window** protects both trust and recovery."*
+- **Common misplacement**: Replying at 9 PM out of guilt and teaching everyone you have no off-hours.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `time boundary` | `set / uphold / communicate / respect` · `explicit, predictable` | *"This isn't rejection—it's my **explicit time boundary**; I'll review it Monday at 10 AM."* |
+| `response window` | `set / honor / clarify` · `predictable, off-hours` | *"A **predictable response window** protects recovery without damaging **reliability**."* |
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch09-boundary-access-matrix"></div>
@@ -154,201 +147,190 @@ Separates **clear protective limits** from **hostility or rejection**.
 
 ### Intimacy
 
-Separates **distinct channels of closeness** instead of demanding one person fill every role.
-
 #### Emotional Intimacy（情感亲密）
 
 - **Primary position**: `Relationship → Intimacy → Emotional Intimacy`
-- **Distinction**: Safe mutual honesty around vulnerability, doubts, and inner states.
-- **Leaf RUs**: `vulnerability`, `emotional safety`, `confidant`, `honest disclosure`
-- **Associated language**: *verbs* `share`, `hold`, `cultivate`, `protect`; *adjectives* `safe`, `mutual`, `deep`, `guarded`
+- **Distinction**: Safe mutual honesty around vulnerability and inner doubts.
 - **Associated positions**: `Relationship → Trust → Reliability`; `Mind → Emotion → Negative Emotion`
-- **Common misplacement**: Expecting a great project partner to automatically offer **emotional intimacy**.
-- **Use sentences**:
-  - *"**Emotional safety** makes **honest disclosure** possible without fear of mockery."*
-  - *"Strong **emotional intimacy** grows **mutually**, not through one-sided oversharing."*
+- **Common misplacement**: Expecting a great brainstorming peer to automatically provide emotional intimacy.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `emotional safety` | `build / protect / erode` · `mutual` | *"**Mutual emotional safety** makes candid disclosure possible without fear of ridicule."* |
 
 #### Physical Intimacy（身体亲密）
 
 - **Primary position**: `Relationship → Intimacy → Physical Intimacy`
-- **Distinction**: Consensual physical closeness, warmth, and comfort.
-- **Leaf RUs**: `affection`, `physical comfort`, `closeness`, `consent`
-- **Associated language**: *verbs* `express`, `respect`, `consent to`, `withhold`; *adjectives* `warm`, `consensual`, `comfortable`, `distant`
+- **Distinction**: Consensual physical warmth and comfort—distinct from emotional alignment.
 - **Associated positions**: `Body → Sensation → Body Signal`; `Relationship → Boundary → Personal Boundary`
-- **Common misplacement**: Assuming physical closeness guarantees aligned values or **reliability**.
-- **Use sentences**:
-  - *"**Physical intimacy** and **emotional intimacy** are distinct channels—both require **clear** **consent**."*
-  - *"Notice **physical comfort** cues rather than assuming everyone shares the same baseline."*
+- **Common misplacement**: Assuming physical closeness automatically guarantees shared trust or values.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `physical comfort` | `respect / check / honor` · `consensual` | *"Respect **physical comfort** and explicit consent as a separate channel from verbal rapport."* |
 
 #### Intellectual Intimacy（智力亲密）
 
 - **Primary position**: `Relationship → Intimacy → Intellectual Intimacy`
-- **Distinction**: Shared enjoyment of rigorous thinking, candid critique, and exploring ideas without ego defense.
-- **Leaf RUs**: `thought partner`, `candid debate`, `shared curiosity`, `idea exchange`
-- **Associated language**: *verbs* `challenge`, `explore`, `spar`, `sharpen`; *adjectives* `candid`, `stimulating`, `rigorous`, `open-minded`
+- **Distinction**: Shared joy in rigorous debate and idea sparring without ego defense.
 - **Associated positions**: `Language → Argument → Counterargument`; `Mind → Cognition → Mental Model`
-- **Common misplacement**: Feeling disappointed when a great **thought partner** isn't a close personal confidant.
-- **Use sentences**:
-  - *"I treasure our **intellectual intimacy**—we can **challenge** ideas **candidly** without ego."*
-  - *"A good **thought partner** **sharpens** your argument in ten minutes."*
+- **Common misplacement**: Feeling let down when a sharp thought partner isn't a close personal confidant.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `thought partner` | `spar with / bounce ideas off / value` · `candid, rigorous` | *"A **candid thought partner** sharpens your thesis in ten minutes."* |
 
 ### Cooperation
-
-Separates **task alignment** from **personal closeness**.
 
 #### Teamwork（团队协作）
 
 - **Primary position**: `Relationship → Cooperation → Teamwork`
-- **Distinction**: Joint delivery toward a shared goal with explicit ownership and handoffs.
-- **Leaf RUs**: `shared goal`, `ownership split`, `handoff`, `mutual support`, `team rhythm`
-- **Associated language**: *verbs* `align`, `delegate`, `back up`, `deliver`; *adjectives* `aligned`, `clear`, `silently assumed`, `reliable`
+- **Distinction**: Joint delivery toward a shared goal with clear single-owner handoffs.
 - **Associated positions**: `Work → Project → Milestone`; `Society → Organization → Company`
-- **Common misplacement**: Assuming friendliness replaces explicit **ownership split**.
-- **Use sentences**:
-  - *"Good **teamwork** needs an **explicit** **ownership split**, not just polite vibes."*
-  - *"We **aligned** on the **handoff** criteria before splitting the tasks."*
+- **Common misplacement**: Assuming likability replaces explicit ownership.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `ownership split` | `clarify / agree on / blur` · `explicit, clean` | *"Warm **teamwork** still requires an **explicit ownership split** per milestone."* |
 
 #### Coordination（协调）
 
 - **Primary position**: `Relationship → Cooperation → Coordination`
-- **Distinction**: Synchronizing timing, interfaces, and dependencies so parallel work fits smoothly.
-- **Leaf RUs**: `sync point`, `dependency check`, `interface`, `schedule alignment`, `status update`
-- **Associated language**: *verbs* `sync`, `sequence`, `unblock`, `coordinate`; *adjectives* `smooth`, `tight`, `async`, `broken`
+- **Distinction**: Aligning timing, handoffs, and interfaces so parallel work doesn't collide.
 - **Associated positions**: `Work → Plan → Timeline`; `Language → Text → Document`
-- **Common misplacement**: Blaming *"bad attitude"* for a simple **coordination** gap.
-- **Use sentences**:
-  - *"This delay wasn't apathy—it was a **broken** **sync point** in our **coordination**."*
-  - *"A two-line **async** **status update** **unblocks** three people at once."*
+- **Common misplacement**: Blaming *"bad attitude"* for a broken async sync point.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `sync point` | `set / miss / tighten` · `lightweight, async` | *"That delay wasn't apathy—we simply missed an **async sync point**."* |
 
 #### Collaboration（协创）
 
 - **Primary position**: `Relationship → Cooperation → Collaboration`
-- **Distinction**: Co-creating something new together where both parties shape the direction.
-- **Leaf RUs**: `co-creation`, `joint design`, `creative pairing`, `shared authorship`
-- **Associated language**: *verbs* `co-create`, `build on`, `iterate`, `merge`; *adjectives* `generative`, `equal`, `exploratory`, `reciprocal`
+- **Distinction**: Co-creating something new together where both parties shape direction.
 - **Associated positions**: `Work → Project → Project Artifact`; `Relationship → Intimacy → Intellectual Intimacy`
-- **Common misplacement**: Calling top-down delegation *"collaboration"* and wondering why co-ownership stays weak.
-- **Use sentences**:
-  - *"Be honest: is this **equal** **collaboration** or clear delegation with one decision owner?"*
-  - *"True **co-creation** feels **generative** because both voices reshape the draft."*
+- **Common misplacement**: Calling top-down delegation *"collaboration."*
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `co-creation` | `enter / foster / distinguish from delegation` · `generative, equal` | *"Be explicit: is this **equal co-creation** or clean delegation with one owner?"* |
 
 ### Conflict
-
-Separates **surface signal gaps** from **real competing needs**.
 
 #### Conflict Resolution（冲突解决）
 
 - **Primary position**: `Relationship → Conflict → Conflict Resolution`
-- **Distinction**: Naming competing needs directly and negotiating an adjustment both sides can keep.
-- **Leaf RUs**: `negotiation`, `repair talk`, `shared agreement`, `trade-off`, `de-escalation`
-- **Associated language**: *verbs* `surface`, `negotiate`, `resolve`, `de-escalate`; *adjectives* `direct`, `constructive`, `avoided`, `workable`
+- **Distinction**: Naming competing constraints directly and negotiating an adjustment both sides can keep.
 - **Associated positions**: `Language → Sentence → Action Sentence`; `Value → Ethics → Fairness`
-- **Common misplacement**: Equating harmony with silence until **avoided** tensions explode.
-- **Use sentences**:
-  - *"**Direct**, **constructive** **conflict resolution** clears friction faster than polite avoidance."*
-  - *"Let's **surface** both constraints and **negotiate** a **workable** adjustment."*
+- **Common misplacement**: Equating polite silence with harmony until resentment erupts.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `conflict resolution` | `initiate / run / avoid` · `direct, constructive` | *"**Direct, constructive conflict resolution** clears friction faster than polite avoidance."* |
 
 #### Misunderstanding（误解）
 
 - **Primary position**: `Relationship → Conflict → Misunderstanding`
-- **Distinction**: A gap in meaning, tone, or unspoken expectation—not confirmed bad faith.
-- **Leaf RUs**: `misread tone`, `unspoken expectation`, `ambiguity`, `crossed wire`
-- **Associated language**: *verbs* `clarify`, `check`, `clear up`, `escalate`; *adjectives* `accidental`, `resolvable`, `text-based`, `unintended`
+- **Distinction**: A signal gap in tone, wording, or unspoken expectation—not confirmed malice.
 - **Associated positions**: `Language → Question → Clarifying Question`; `Mind → Perception → Framing`
-- **Common misplacement**: Treating a terse text (**misread tone**) as confirmed hostility.
-- **Use sentences**:
-  - *"Before reacting, check whether that terse reply is just a **text-based** **misunderstanding**."*
-  - *"One **clarifying** call **clears up** most **crossed wires** in two minutes."*
+- **Common misplacement**: Treating a terse two-word text as confirmed hostility.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `crossed wires` | `clear up / catch / untangle` · `text-based` | *"A two-minute call **clears up** most **text-based crossed wires** immediately."* |
 
 ### Influence
-
-Separates **social sway** from **independent evidence**.
 
 #### Persuasion（说服）
 
 - **Primary position**: `Relationship → Influence → Persuasion`
-- **Distinction**: Intentionally shifting someone's view through framing, credibility, or incentives.
-- **Leaf RUs**: `pitch`, `rhetoric`, `framing appeal`, `credibility`, `incentive alignment`
-- **Associated language**: *verbs* `persuade`, `pitch`, `sway`, `evaluate`; *adjectives* `compelling`, `subtle`, `transparent`, `manipulative`
+- **Distinction**: Intentionally shaping another person's view through framing, credibility, or incentives.
 - **Associated positions**: `Language → Argument → Evidence`; `Mind → Perception → Framing`
-- **Common misplacement**: Equating a **compelling pitch** with verified **evidence**.
-- **Use sentences**:
-  - *"That was a **compelling** **pitch**; now let's **evaluate** the underlying **evidence** separately."*
-  - *"**Transparent** **persuasion** states its trade-offs openly."*
+- **Common misplacement**: Mistaking a charismatic pitch for verified evidence.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `pitch` | `deliver / evaluate / separate from evidence` · `compelling, polished` | *"That was a **compelling pitch**; now let's **evaluate** the **primary evidence** separately."* |
 
 #### Social Proof（社会认同）
 
 - **Primary position**: `Relationship → Influence → Social Proof`
-- **Distinction**: The pull to treat group consensus, applause, or popularity as proof of correctness.
-- **Leaf RUs**: `herd effect`, `consensus pressure`, `bandwagon`, `peer approval`, `crowd signal`
-- **Associated language**: *verbs* `follow`, `resist`, `verify`, `amplify`; *adjectives* `implicit`, `strong`, `misleading`, `unexamined`
+- **Distinction**: The automatic pull to treat crowd consensus or applause as proof of truth.
 - **Associated positions**: `Mind → Cognition → Cognitive Bias`; `Society → Rule → Social Norm`
-- **Common misplacement**: Staying silent on a real flaw because **consensus pressure** feels strong.
-- **Use sentences**:
-  - *"Notice the **social proof** in the room—everyone nodding doesn't replace independent verification."*
-  - *"High ratings are a **crowd signal**, not proof the tool fits your exact workflow."*
+- **Common misplacement**: Staying silent on a real flaw because nine people nodded quickly.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `consensus pressure` | `notice / resist / test` · `implicit, room-wide` | *"Notice the **consensus pressure** in the room—everyone nodding isn't independent proof."* |
 
 ### Relational Role
-
-Separates **who a person is** from **the role they occupy in this relationship**.
 
 #### Mentor（导师）
 
 - **Primary position**: `Relationship → Relational Role → Mentor`
-- **Distinction**: An asymmetric guidance role offering perspective, critique, and stretch—while leaving ownership with you.
-- **Leaf RUs**: `advisor`, `coach`, `sponsor`, `guide`, `senior peer`
-- **Associated language**: *verbs* `advise`, `stretch`, `consult`, `shadow`; *adjectives* `experienced`, `candid`, `asymmetric`, `supportive`
+- **Distinction**: An asymmetric guidance role offering perspective and stretch while leaving decision ownership with you.
 - **Associated positions**: `Society → Career → Career Path`; `Mind → Learning → Feedback Utilization`
-- **Common misplacement**: Expecting a **mentor** to make decisions for you, or resenting a peer for not mentoring you.
-- **Use sentences**:
-  - *"I'm **consulting** you as a **mentor** for candid perspective while keeping ownership of the call."*
-  - *"A **candid** **advisor** spots blind spots you cannot see from inside."*
+- **Common misplacement**: Expecting a mentor to make your life choices for you.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `mentor` | `consult / learn from / stretch under` · `candid, experienced` | *"I'm **consulting** you as a **mentor** for candid perspective while owning the final call."* |
 
 #### Peer（同侪）
 
 - **Primary position**: `Relationship → Relational Role → Peer`
-- **Distinction**: A symmetric relationship of equal footing, reciprocal exchange, and mutual respect.
-- **Leaf RUs**: `colleague`, `equal`, `sparring partner`, `co-learner`, `fellow builder`
-- **Associated language**: *verbs* `exchange`, `collaborate`, `reciprocate`, `level with`; *adjectives* `equal`, `reciprocal`, `candid`, `symmetric`
+- **Distinction**: A symmetric relationship of equal footing and reciprocal feedback.
 - **Associated positions**: `Relationship → Cooperation → Collaboration`; `Society → Group → Community`
-- **Common misplacement**: Slipping into unsolicited lecturing with an **equal** **peer**.
-- **Use sentences**:
-  - *"As **peers**, let's **exchange** **candid** feedback on **equal** footing."*
-  - *"Two **co-learners** testing each other's drafts accelerate faster than working alone."*
+- **Common misplacement**: Slipping into unsolicited lecturing with an equal peer.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `peer` | `level with / spar with / reciprocate with` · `equal, candid` | *"As **equal peers**, let's trade **candid** critique without lecturing."* |
+
+**Register & Precision Ladder（语域阶梯）**:
+
+| 240p Blunt | Natural Everyday Idiom | Domain-Precise RU Sentence |
+|---|---|---|
+| *"They're mad at me."* | *"We got our wires crossed."* | *"Before assuming hostility, let's check whether that terse reply is a **text-based misunderstanding**."* |
+| *"Saying no feels mean."* | *"I don't want to burn bridges."* | *"Setting an **explicit time boundary** isn't rejection—it protects both **recovery** and **reliability**."* |
+| *"They said sorry, I'm still mad."* | *"Words are cheap right now."* | *"An apology **initiates trust repair**, yet rebuilding **reliability** requires consistent **follow-through**."* |
+
+## Stress-Testing Relationship Boundaries & Dynamics（关系边界相变与动态沙盘）
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch09-boundary-trust-phase-lab"></div>
+:::
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch09-relationship-loop-sim"></div>
+:::
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch09-rel-edge-builder"></div>
+:::
 
 ## Reading a Full Causal Chain in Relationship Language（用领域语言读通完整因果链）
 
-> *"An **unstated time boundary** turned routine **coordination** into quiet resentment. When a terse message triggered a **misunderstanding**, naming the **relational role** and initiating **constructive conflict resolution** protected **reliability** before **trust repair** was even needed."*
-
-```text
-unstated time boundary (Boundary)
-→ friction in coordination (Cooperation)
-→ text-based misunderstanding (Conflict)
-→ explicit relational role & conflict resolution (Role / Conflict)
-→ preserved reliability (Trust)
-```
+> *"An **unstated time boundary** turned routine **coordination** into quiet resentment. When a terse text created **crossed wires**, running **constructive conflict resolution** and clarifying our **ownership split** protected **reliability** before **trust repair** was even needed."*
 
 ![Relationship ↔ Society matrix separating interpersonal arrangements from structural forces](assets/diagrams/relationship-society-matrix.svg)
 
 ## Language Transfer & Counterexample Check（变式、反例与语言边界检验）
 
-1. **RU vs. Associated Language（词性边界检验）**: In *"We must **rebuild** **reliability** through **consistent** **follow-through**,"* which words are RUs?
-   - *Answer*: `reliability` and `follow-through` (`Relationship → Trust → Reliability`) are **RUs**; `rebuild` and `consistent` are **Associated Language**.
-2. **Primary vs. Associated Position（主位置 vs 关联位置变式）**: Where does `time boundary` sit first, and where does it link?
-   - *Answer*: Primary: `Relationship → Boundary → Time Boundary`; Associated: `Body → Sleep → Sleep Quality` and `Work → Plan → Timeline`.
-3. **Domain Boundary Counterexample（领域边界反例）**: *"My manager and I share high trust, candid feedback, and clear boundaries—yet my promotion is frozen because the company capped senior headcount."*
-   - *Answer*: Relationship language has reached its limit; naming *organizations, labor markets, institutional rules,* and *platform ecologies* requires **Society** next.
+1. **Collocation Trap Check**: Why does *"His apology finished trust repair"* break the conceptual model?
+   - *Fix*: An apology only **initiates** **trust repair**; repeated **follow-through** rebuilds **reliability**.
+2. **Domain Boundary Counterexample**: You and your manager share high trust, clear boundaries, and candid feedback—yet your promotion is frozen because the division capped senior headcount. Is this a `Relationship` failure?
+   - *Fix*: **No.** Interpersonal rapport is healthy; the blocker sits in `Society` (*organizations, headcount budgets, labor markets,* and *rules*).
 
 ## Chapter Output & Next Tension（本章输出与下一张力）
 
 ```text
-Vague: "People are confusing / I feel bad saying no."
-Placed Relationship Language:
-  RU (Time Boundary / Reliability / Trust Repair / Coordination / Social Proof)
-  + Associated Verb/Adj (set / uphold / rebuild / clarify / reciprocal)
-  → clear, calm interpersonal English
+Blunt 240p: "People are confusing / Saying no feels cold."
+Idiomatic:  "Got our wires crossed / Words are cheap."
+Placed RU:  [Time Boundary / Reliability / Trust Repair / Ownership Split / Social Proof]
+            + [locked native verb: set / uphold / earn / initiate / resist]
 ```
 
-::: {.callout-note title="Next Tension（继续推进：一对一关系的语言齐了，但如何谈论组织、市场、规则与平台生态？）"}
-The counterexample above marks Relationship's boundary: **interpersonal vocabulary cannot name forces that operate above individual people.** Relationship has no words for *hiring freezes, labor-market pricing, unwritten social norms,* or *algorithmic distribution*. That language gap forces **Society** to grow next.
+::: {.callout-note title="Next Tension（继续推进：一对一关系的语言齐了，但组织配额、薪资带宽与平台算法怎么谈论？）"}
+The counterexample above marks Relationship's ceiling: **interpersonal language cannot name forces that operate above individual humans.** Relationship has no words for *hiring freezes, labor-market pricing, unwritten social norms,* or *algorithmic distribution*. That language gap forces **Society** to grow next.
 :::

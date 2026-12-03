@@ -2,109 +2,117 @@
 title: "Mind Toolbox（心智工具箱）"
 ---
 
-::: {.callout-important title="Growth Tension from Body（生长张力：身体语言说清了硬件，为什么仍说不清「脑子乱」和「记不住」？）"}
-**Why this domain language comes next:** Body language gave you precise words for energy, sleep, and somatic signals. Yet even when physical capacity is intact, vague words like *"messy head"*, *"stupid"*, or *"distracted"* still fail to name what happens inside attention, working memory, framing, emotion, and learning. That language gap forces **Mind** to grow out of Body.
+::: {.callout-important title="Growth Tension from Body（生长张力：身体底盘修好之后，为什么仍然会分心、陷入偏见、越读越觉得懂却用不出来？）"}
+**Why this domain language comes next:** Body language gave you precise words for sleep debt, cognitive stamina, and sensory thresholds. Yet on a well-rested morning with full physical fuel, vague words like *"messy head"*, *"distracted"*, or *"I learned it"* still collapse completely different inner processes together. To read and speak accurately about attention, working memory, framing, cognitive bias, and transfer, **Mind** domain language must grow out of Body.
 :::
 
 ## Starting From a Real Language Bottleneck（从真实语言卡点出发）
 
-Compare two English descriptions of the exact same study or work session:
+Compare three ways of describing the exact same stalled study or writing session in English:
 
-- **Vague learner sentence**: *"My mind is super messy and I'm just bad at focusing and remembering things."*
-- **Domain-language passage**: *"Switching tabs left heavy **attention residue**, **overloading** my **working memory**. Instead of **updating** my **mental model**, I fell into **confirmation bias** and let an old **self-narrative** frame the setback as permanent."*
+- **240p Blunt English**: *"My mind is super messy today and I keep forgetting what I read."*
+- **Everyday Idiomatic English**: *"My head is spinning—I've got too many tabs open mentally, and I'm just skimming without anything sticking."*
+- **Domain-Precise RU English**: *"Frequent switching left heavy **attention residue**, **overloading** my **working memory**. Passive rereading created a **familiarity illusion**—until I tested **active recall** and **updated** my **mental model**."*
 
-Notice what changed: the second passage is readable at full speed once you know how **Mind** divides inner processing into clean **RUs** (*attention residue, working memory, mental model, confirmation bias, self-narrative*) paired with their **associated verbs and adjectives** (*overload, update, fall into, frame, fragmented*).
+Notice the exact linguistic jump: we bridge natural idioms (*my head is spinning, nothing is sticking*) directly into placed **Mind RUs** with **locked native collocations** (`working memory` + `overload / offload`; `attention residue` + `leave / linger`; `mental model` + `build / update`; `confirmation bias` + `check for / fall prey to`).
 
-- **Object of Study（语言研究对象）**: The English domain vocabulary for internal information processing—perception, attention, memory, emotion, motivation, cognition, learning, and self-observation.
-- **Original Problem（原始语言问题）**: How to name distinct mental processes cleanly instead of collapsing everything into *"messy"*, *"anxious"*, or *"unmotivated."*
-- **Key Boundary（领域语言边界）**: Mind names **internal processing**, not physical fuel (`Body`) and not externalized public statements, definitions, or prompts (`Language`, next chapter).
+- **Object of Study（语言研究对象）**: The English vocabulary of internal information processing—perception & framing, attention & switching residue, working memory, emotional signals & regulation, motivation, mental models & biases, active learning, and self-observation.
+- **Validity Boundary（成立条件与边界）**: Mind language names **internal processing mechanisms** for clear reading and speech—not physical fuel deficits (`Body`) and not public definitions, arguments, or prompts (`Language`, next chapter).
 
 ## Building the Semantic Model First（先建语义模型，再看 8 个分组）
 
-Every Mind word in English articles or everyday speech belongs to one of **three processing stages**:
+Every Mind word you encounter in English operates in one of **three coupled processing layers**:
 
-1. **Input & Bandwidth Vocabulary（输入与带宽词汇）**: How signals enter and stay active—**Perception** (framing & patterns), **Attention** (spotlight & interruption), and **Memory** (active scratchpad & retrieval).
-2. **Appraisal & Reasoning Vocabulary（评估与推演词汇）**: How the mind reacts and predicts—**Emotion** (affective signal & regulation), **Desire & Motivation** (drive & direction), and **Cognition** (mental models & systematic biases).
-3. **Update & Identity Vocabulary（更新与自我词汇）**: How the mind rewrites itself—**Learning** (practice & feedback) and **Self** (real-time observation & identity story).
+1. **Input & Bandwidth Layer（输入与带宽层）**: How signals enter and stay active—**Perception** (framing & patterns), **Attention** (spotlight & switching residue), and **Memory** (tiny active scratchpad).
+2. **Appraisal & Reasoning Layer（评估与推演层）**: How the mind evaluates stakes and predicts outcomes—**Emotion**, **Desire & Motivation**, and **Cognition** (models & biases).
+3. **Update & Identity Layer（更新与自我层）**: How the mind rewrites itself—**Learning** (recall & feedback) and **Self** (real-time observation & running identity script).
 
 ```text
-[Input & Bandwidth]           [Appraisal & Reasoning]           [Update & Identity]
+[Input & Bandwidth]            [Appraisal & Reasoning]           [Update & Identity]
 Perception → Attention/Memory ──► Emotion + Motivation + Cognition ──► Learning & Self
        ▲                                                                   │
        └───────────── Self-narrative & Mental Models reshape Framing ──────┘
 ```
 
 **Mechanism vs. Convention（语义机制 vs 命名约定）**:
-Separating *bandwidth* (working memory/attention) from *reasoning* (mental models/bias) and *identity* (self-narrative) is a genuine semantic necessity—confusing *overloaded working memory* with *low intelligence* distorts both reading and speech. Grouping those three stages into **8 Groups** is a practical **recall convention（人为约定）**.
+Separating *bandwidth* (working memory/attention) from *reasoning* (mental models/bias) and *identity* (self-narrative) is a genuine cognitive distinction. Dividing those three layers into **8 Groups** is a practical **recall convention（人为约定）**.
 
-| Stage | Group | What Distinction It Names | Core Question in Mind Language |
+| Layer | Group | What Confusion It Resolves | Core Question in Mind Language |
 |---|---|---|---|
-| Bandwidth | Perception（感知） | Raw event vs. interpretive frame | What frame or pattern is active? |
-| Bandwidth | Attention（注意） | Sustained spotlight vs. switching residue | What is holding or hijacking focus? |
-| Bandwidth | Memory（记忆） | Active scratchpad vs. long-term storage | Is working memory overloaded? |
-| Appraisal | Emotion（情绪） | Emotional signal vs. regulation move | What feeling arose, and how is it regulated? |
-| Appraisal | Desire & Motivation（欲望与动机） | Intrinsic interest vs. target-driven effort | What kind of drive is operating? |
-| Appraisal | Cognition（认知） | Explicit mental model vs. hidden bias | Which model or bias is steering judgment? |
-| Update | Learning（学习） | Active recall/drill vs. passive familiarity | Is capability updating through feedback? |
-| Update | Self（自我） | Observing awareness vs. fixed identity story | Is this a temporary state or a self-narrative? |
+| Bandwidth | Perception（感知） | Mistaking your interpretive frame for neutral fact | What frame or pattern is filtering input? |
+| Bandwidth | Attention（注意） | Calling tab-switching residue *"low intelligence"* | Is focus sustained or fragmented by residue? |
+| Bandwidth | Memory（记忆） | Blaming memory capacity when active scratchpad overflows | Is working memory overloaded with open loops? |
+| Appraisal | Emotion（情绪） | Treating an intense feeling as a factual verdict | What is the emotion signaling vs. demanding? |
+| Appraisal | Desire & Motivation（欲望与动机） | Expecting every necessary task to feel thrilling | Is drive intrinsic or goal-directed? |
+| Appraisal | Cognition（认知） | Treating fluent intuition as a calibrated model | Which mental model or cognitive bias is active? |
+| Update | Learning（学习） | Mistaking rereading familiarity for real transfer | Is recall and error calibration happening? |
+| Update | Self（自我） | Fusing one temporary setback into permanent identity | Is this live awareness or a fixed self-narrative? |
 
-## Core Containers & Associated Language（核心容器与关联语言）
+## Core Containers, Exact Collocations & Register Ladders（核心容器、地道搭配与语域阶梯）
+
+> **Collocation Rule（搭配铁律）**: Never pair Mind nouns and verbs arbitrarily. Native speakers say *offload working memory*, *fall prey to confirmation bias*, and *challenge a limiting self-narrative*—never *expand working memory* or *do deliberate practice* carelessly.
 
 ### Perception
 
-Separates **what happened** from **the frame or pattern applied to it**.
+**Why *"the facts speak for themselves"* breaks down（概念生成现场）**:
+Two engineers read the exact same blunt code-review comment: one reads it as a personal attack and gets defensive; the other reads it as free debugging help and fixes the bug in ten minutes. The text didn't change—**Framing** changed before reasoning even started.
 
 #### Framing
 
 - **Primary position**: `Mind → Perception → Framing`
-- **Distinction**: The interpretive angle (*threat vs. test*, *cost vs. investment*) that shapes meaning before reasoning begins.
-- **Leaf RUs**: `perspective`, `context`, `reframing`, `narrative frame`, `loss frame`
-- **Associated language**: *verbs* `frame`, `reframe`, `narrow`, `broaden`; *adjectives* `rigid`, `flexible`, `narrow`, `charitable`
-- **Associated positions**: `Language → Narrative → Personal Narrative`; `Mind → Cognition → Mental Model`; `Value → Standard → Benchmark`
-- **Common misplacement**: Treating a chosen **frame** as neutral fact (`Language → Statement`).
-- **Use sentences**:
-  - *"Let me separate the raw facts from the **narrow framing** I put on them."*
-  - *"**Reframing** the setback as **error feedback** immediately **broadened** my options."*
+- **Distinction**: The interpretive angle (*threat vs. experiment*, *loss vs. tuition*) filtering perception before conscious analysis.
+- **Associated positions**: `Language → Narrative → Personal Narrative`; `Mind → Cognition → Mental Model`
+- **Common misplacement**: Treating a narrow **frame** as objective reality (`Language → Statement`).
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `framing` | `shift / widen / challenge / adopt` · `narrow, threat, charitable` | *"Let's **challenge** that **threat framing** before reacting to the email."* |
+| `reframing` | `use / try / apply` · `cognitive, constructive` | *"**Reframing** the failed launch as market data immediately lowered defensiveness."* |
+| `perspective` | `step back from / broaden / lose` · `fresh, narrow` | *"Stepping outside for ten minutes helped me **broaden** my **perspective**."* |
 
 #### Pattern Recognition
 
 - **Primary position**: `Mind → Perception → Pattern Recognition`
-- **Distinction**: Rapidly detecting recurring structure or anomalies across cues—fast, yet fallible when contexts shift.
-- **Leaf RUs**: `recurring pattern`, `signal cluster`, `anomaly`, `familiar cue`, `false pattern`
-- **Associated language**: *verbs* `spot`, `match`, `verify`, `overfit`; *adjectives* `recurring`, `familiar`, `misleading`, `subtle`
+- **Distinction**: Rapidly matching cues against past experience—fast for experts, misleading when surface cues hide a new structure.
 - **Associated positions**: `Mind → Cognition → Mental Model`; `Technology → AI Model → Language Model`
-- **Common misplacement**: Mistaking a fast **pattern match** for verified `Language → Argument → Evidence`.
-- **Use sentences**:
-  - *"My **pattern recognition** **spotted** an **anomaly** in the data right away."*
-  - *"Be careful not to **overfit** a **familiar cue** to a brand-new situation."*
+- **Common misplacement**: Calling a fast **pattern match** verified `Evidence`.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `recurring pattern` | `spot / trace / break` · `subtle, familiar` | *"Once you **spot** the **recurring pattern**, you stop treating each incident as a surprise."* |
+| `anomaly` | `flag / notice / investigate` · `glaring, subtle` | *"Her **pattern recognition** **flagged** a **subtle anomaly** in the quarterly numbers."* |
+| `false pattern` | `fall for / overfit / rule out` · `misleading` | *"Don't **overfit** a **false pattern** from just two noisy data points."* |
 
 ### Attention
 
-Separates **sustained attentional allocation** from **switching overhead and interruption**.
+**Why *"just concentrate harder"* fails（概念生成现场）**:
+Every time you glance at Slack for 15 seconds mid-paragraph, your eyes return to the doc—yet part of your processing bandwidth stays stuck on that chat thread (**Attention Residue**). Calling that drag *"laziness"* misses the switching mechanics entirely.
 
 #### Focus
 
 - **Primary position**: `Mind → Attention → Focus`
-- **Distinction**: Holding mental resources steadily on one object long enough to follow a complex chain.
-- **Leaf RUs**: `deep work`, `flow`, `concentration`, `attention span`, `attentional stability`
-- **Associated language**: *verbs* `enter`, `maintain`, `lose`, `regain`; *adjectives* `deep`, `shallow`, `sustained`, `fragmented`
-- **Associated positions**: `Body → Energy → Mental Energy`; `Work → Task → Single Action Task`; `Technology → Tool → Cognitive Tool`
-- **Common misplacement**: Placing a focus breakdown under `Work → Task` (*"I need a better list"*).
-- **Use sentences**:
-  - *"My problem isn't task count; my **focus** stays **fragmented** by frequent pings."*
-  - *"It takes fifteen quiet minutes to **regain** **sustained** **concentration**."*
+- **Distinction**: Sustained allocation of processing bandwidth to one target long enough for complex relations to hold together.
+- **Associated positions**: `Body → Energy → Mental Energy`; `Work → Task → Single Action Task`
+- **Common misplacement**: Blaming task-list software (`Work`) for **fragmented focus**.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `deep focus` | `enter / sustain / protect / break` · `uninterrupted` | *"One quick ping **breaks** **deep focus** that takes fifteen minutes to **regain**."* |
+| `attention span` | `stretch / erode / shorten` · `fragmented, steady` | *"Rapid feed scrolling quietly **erodes** your **attention span** for long arguments."* |
+| `flow` | `slip into / disrupt / sustain` · `effortless` | *"Clear goals and zero notifications let you **slip into flow**."* |
 
 #### Distraction
 
 - **Primary position**: `Mind → Attention → Distraction`
-- **Distinction**: External interruptions or internal pulls that break continuity and leave *attention residue*.
-- **Leaf RUs**: `notification`, `interruption`, `mind wandering`, `multitasking`, `attention residue`
-- **Associated language**: *verbs* `trigger`, `block`, `minimize`, `accumulate`; *adjectives* `frequent`, `subtle`, `costly`, `avoidable`
+- **Distinction**: External pings or internal urges that sever continuity and leave lingering **attention residue**.
 - **Associated positions**: `Technology → Software → UI Component / Widget`; `Work → Method → Template`
-- **Common misplacement**: Blaming weak character instead of naming **interruption** and **attention residue**.
-- **Use sentences**:
-  - *"Quick tab-checks leave **costly** **attention residue** long after you close the tab."*
-  - *"I need to **minimize** **avoidable** **interruptions** during drafting blocks."*
+- **Common misplacement**: Treating switching drag as a moral weakness instead of an environmental trigger.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `attention residue` | `leave / linger / clear` · `heavy, costly` | *"Checking email between drafts **leaves heavy attention residue** that slows every sentence."* |
+| `context switching` | `minimize / batch / pay for` · `constant, rapid` | *"**Constant context switching** taxes your brain far more than the tasks themselves."* |
+| `interruption` | `block / silence / absorb` · `avoidable, frequent` | *"Silencing **avoidable interruptions** doubled my drafting speed."* |
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch06-attention-residue-sim"></div>
@@ -112,103 +120,111 @@ Separates **sustained attentional allocation** from **switching overhead and int
 
 ### Memory
 
-Separates **tiny active scratchpad capacity** from **general intelligence**.
+**Why smart people suddenly feel *"stupid"* mid-problem（概念生成现场）**:
+Human **Working Memory** holds roughly four active chunks at once. Try juggling 12 constraints, 4 edge cases, and 3 deadlines simultaneously in your head, and reasoning collapses—not because intelligence dropped, but because the scratchpad overflowed.
 
 #### Working Memory
 
 - **Primary position**: `Mind → Memory → Working Memory`
-- **Distinction**: The small active workspace holding a few chunks at once; overloading it causes immediate mental fog.
-- **Leaf RUs**: `chunk`, `cognitive load`, `mental scratchpad`, `open loop`, `temporary representation`
-- **Associated language**: *verbs* `load`, `offload`, `overload`, `clear`; *adjectives* `overloaded`, `fragile`, `available`, `externalized`
+- **Distinction**: Your tiny active scratchpad; externalizing constraints onto paper frees bandwidth for actual reasoning.
 - **Associated positions**: `Language → Text → Document`; `Technology → Tool → Cognitive Tool`
-- **Common misplacement**: Calling an **overloaded working memory** *"low intelligence."*
-- **Use sentences**:
-  - *"Too many **open loops** **overloaded** my **working memory**—I need to **offload** them onto paper."*
-  - *"Writing a quick outline **clears** **cognitive load** so you can actually reason."*
+- **Common misplacement**: Confusing an **overloaded working memory** with low ability.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `working memory` | `overload / free up / offload / tax` · `limited, fragile` | *"Holding twelve open loops **overloaded** my **working memory**—writing them down **freed it up** instantly."* |
+| `cognitive load` | `reduce / lighten / spike` · `extraneous, heavy` | *"Clean tables **reduce extraneous cognitive load** so readers focus on the logic."* |
+| `open loop` | `capture / close / park` · `unlogged, nagging` | *"**Park** every **nagging open loop** in a scratchpad before starting deep work."* |
 
 ### Emotion
 
-Separates **the emotional signal itself** from **the skill of regulating it**.
+**Why *"don't be emotional"* backfires（概念生成现场）**:
+Ignoring **Negative Emotion** leaves it steering your tone from the shadows; obeying it blindly turns a temporary spike into a permanent regret. **Emotional Regulation** separates *noticing the signal* from *acting on the impulse*.
 
 #### Negative Emotion
 
 - **Primary position**: `Mind → Emotion → Negative Emotion`
-- **Distinction**: High-arousal or aversive signals flagging perceived threat, loss, or boundary friction.
-- **Leaf RUs**: `anxiety`, `fear`, `anger`, `sadness`, `shame`, `frustration`
-- **Associated language**: *verbs* `feel`, `identify`, `name`, `escalate`; *adjectives* `mild`, `intense`, `overwhelming`, `mixed`
-- **Associated positions**: `Body → Stress → Stress Response`; `Relationship → Conflict → Conflict Resolution`; `Value → Risk → Failure Risk`
-- **Common misplacement**: Treating an **intense** emotion as either a factual proof or a flaw to suppress.
-- **Use sentences**:
-  - *"**Naming** the **frustration** precisely keeps it from **escalating** into a vague rant."*
-  - *"This **anxiety** is a signal about **perceived risk**, not proof that the plan will fail."*
+- **Distinction**: High-arousal or aversive signals flagging perceived threat, loss, or friction—valuable data, never an automatic command.
+- **Associated positions**: `Body → Stress → Stress Response`; `Relationship → Conflict → Conflict Resolution`
+- **Common misplacement**: Treating anxiety or anger as proof of an objective verdict.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `frustration` | `name / vent / defuse / build up` · `mounting, mild` | *"**Naming** the **mounting frustration** precisely stops it from spilling into a sharp reply."* |
+| `anxiety` | `spike / ease / trigger / sit with` · `acute, lingering` | *"This **anxiety spike** flags **uncertainty**, not proof that the launch will fail."* |
+| `defensiveness` | `trigger / drop / notice` · `instant, reflexive` | *"Blunt critique **triggered instant defensiveness**—pausing let me **drop** it and hear the point."* |
 
 #### Emotional Regulation
 
 - **Primary position**: `Mind → Emotion → Emotional Regulation`
-- **Distinction**: Adjusting emotional intensity back into a clear reasoning zone without denying the feeling.
-- **Leaf RUs**: `cognitive reappraisal`, `grounding`, `pause`, `de-escalation`, `acceptance`
-- **Associated language**: *verbs* `practice`, `apply`, `restore`, `steady`; *adjectives* `calm`, `deliberate`, `steady`, `reactive`
+- **Distinction**: Bringing emotional intensity back into a workable reasoning band without pretending you don't feel it.
 - **Associated positions**: `Body → Stress → Window of Tolerance`; `Mind → Perception → Framing`
-- **Common misplacement**: Confusing **regulation** with coldness or emotional suppression.
-- **Use sentences**:
-  - *"A short **pause** and **cognitive reappraisal** help **steady** a **reactive** response."*
-  - *"**Emotional regulation** creates enough space to choose an accurate sentence."*
+- **Common misplacement**: Equating regulation with cold suppression.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `cognitive reappraisal` | `use / practice / apply` · `calm, deliberate` | *"**Cognitive reappraisal** shifted my reaction from threat to curiosity."* |
+| `emotional buffer` | `rebuild / erode / maintain` · `thin, steady` | *"Two short nights left a **thin emotional buffer**, so small setbacks stung harder."* |
+| `de-escalation` | `initiate / practice / prioritize` · `calm` | *"A two-minute pause is the fastest **de-escalation** move before replying."* |
 
 ### Desire & Motivation
 
-Separates **activity-driven curiosity** from **target-driven readiness**.
+**Why *"waiting for motivation"* stalls real work（概念生成现场）**:
+**Intrinsic Motivation** sparks curiosity on Day 1, yet every worthwhile project includes dry stretches. Separating curiosity from **Goal-directed Desire** stops you from abandoning good work the moment excitement dips.
 
 #### Intrinsic Motivation
 
 - **Primary position**: `Mind → Desire & Motivation → Intrinsic Motivation`
-- **Distinction**: Drive powered by curiosity, autonomy, and enjoyment of the craft itself.
-- **Leaf RUs**: `curiosity`, `interest`, `autonomy`, `mastery`, `creative pull`
-- **Associated language**: *verbs* `cultivate`, `sustain`, `spark`, `erode`; *adjectives* `strong`, `authentic`, `fragile`, `self-sustaining`
+- **Distinction**: Drive powered by genuine curiosity, autonomy, and craft enjoyment.
 - **Associated positions**: `Work → Goal → Process Goal`; `Value → Meaning → Personal Meaning`
-- **Common misplacement**: Assuming every useful task must run solely on **intrinsic motivation**.
-- **Use sentences**:
-  - *"**Curiosity** **sparks** **intrinsic motivation**, while small wins help **sustain** it."*
-  - *"Rigid micromanagement quickly **erodes** **autonomy** and **interest**."*
+- **Common misplacement**: Expecting every routine maintenance step to feel intrinsically exciting.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `curiosity` | `spark / sustain / kill` · `genuine, active` | *"Real puzzles **spark curiosity** far better than rote definitions."* |
+| `autonomy` | `protect / erode / grant` · `meaningful` | *"Micromanaging every step quickly **erodes** **autonomy** and **intrinsic motivation**."* |
 
 #### Goal-directed Desire
 
 - **Primary position**: `Mind → Desire & Motivation → Goal-directed Desire`
-- **Distinction**: Willingness organized around a specific outcome and the concrete work required to reach it.
-- **Leaf RUs**: `ambition`, `aspiration`, `drive`, `target commitment`, `resolve`
-- **Associated language**: *verbs* `clarify`, `align`, `test`, `channel`; *adjectives* `focused`, `vague`, `durable`, `borrowed`
+- **Distinction**: Willingness anchored to a concrete destination and the ordinary friction required to reach it.
 - **Associated positions**: `Work → Goal → Outcome Goal`; `Value → Purpose → Personal Purpose`
-- **Common misplacement**: Confusing a **borrowed** aspiration with genuine **resolve** to pay the process cost.
-- **Use sentences**:
-  - *"Let me **test** whether this **aspiration** is **durable** or just **borrowed** from social media."*
-  - *"**Channel** that **drive** into one weekly milestone."*
+- **Common misplacement**: Confusing a pleasant daydream about the finish line with readiness to pay process cost.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `resolve` | `test / strengthen / weaken` · `steady, quiet` | *"Dry weeks **test** whether your **resolve** is real or just temporary hype."* |
+| `borrowed aspiration` | `spot / shed / chase` · `social-media` | *"Ask whether this goal is your own or a **borrowed aspiration**."* |
 
 ### Cognition
 
-Separates **explicit explanatory models** from **automatic reasoning distortions**.
+**Why feeling 100% certain is often a warning sign（概念生成现场）**:
+Your brain runs fast compressed maps (**Mental Models**) and shortcuts (**Cognitive Biases**). Feeling fluent and certain feels identical whether your model is accurate or dead wrong—only counterexamples expose the difference.
 
 #### Mental Model
 
 - **Primary position**: `Mind → Cognition → Mental Model`
-- **Distinction**: A compressed internal map of how variables interact, used to explain, predict, and transfer.
-- **Leaf RUs**: `causal model`, `systems map`, `heuristic`, `analogy`, `working theory`
-- **Associated language**: *verbs* `build`, `test`, `update`, `discard`; *adjectives* `accurate`, `outdated`, `explicit`, `flawed`
-- **Associated positions**: `Language → Concept → Definition`; `Work → Method → Framework`; `Technology → System → Backend System`
-- **Common misplacement**: Treating an **outdated mental model** as permanent reality.
-- **Use sentences**:
-  - *"When a counterexample breaks my prediction, I **update** the **mental model** instead of ignoring the data."*
-  - *"An **explicit** **causal model** beats memorizing twenty disconnected tips."*
+- **Distinction**: An explicit explanatory map of how variables interact, used to predict outcomes and transfer to new cases.
+- **Associated positions**: `Language → Concept → Definition`; `Work → Method → Framework`
+- **Common misplacement**: Defending an **outdated mental model** when reality contradicts it.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `mental model` | `build / stress-test / update / discard` · `explicit, outdated` | *"When a counterexample breaks your prediction, **update** the **mental model** immediately."* |
+| `causal map` | `sketch / refine / verify` · `rough, working` | *"**Sketch** a **working causal map** before memorizing any terminology."* |
 
 #### Cognitive Bias
 
 - **Primary position**: `Mind → Cognition → Cognitive Bias`
-- **Distinction**: Systematic reasoning distortion produced by fast shortcuts under uncertainty.
-- **Leaf RUs**: `confirmation bias`, `sunk-cost bias`, `availability heuristic`, `anchoring`, `survivorship bias`
-- **Associated language**: *verbs* `recognize`, `check for`, `mitigate`, `fall for`; *adjectives* `subtle`, `predictable`, `common`, `unchecked`
+- **Distinction**: Predictable reasoning distortion produced by fast heuristics under uncertainty.
 - **Associated positions**: `Language → Argument → Counterargument`; `Value → Risk → Assessment Risk`
-- **Common misplacement**: Spotting biases in others while assuming your own fluent conclusion is immune.
-- **Use sentences**:
-  - *"Before approving the plan, **check for** **confirmation bias** and **anchoring**."*
-  - *"**Survivorship bias** makes rare viral wins look like **predictable** formulas."*
+- **Common misplacement**: Spotting biases in everyone else while assuming your own fluent conclusion is neutral.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `confirmation bias` | `check for / fall prey to / counter` · `unchecked, subtle` | *"Whenever evidence feels suspiciously neat, **check for confirmation bias**."* |
+| `sunk-cost fallacy` | `spot / resist / fall into` · `classic` | *"Staying in a broken project just to justify six past months is the **classic sunk-cost fallacy**."* |
+| `survivorship bias` | `account for / overlook / expose` · `hidden` | *"Viral founder stories almost always hide **survivorship bias**."* |
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch06-mind-appraisal-lab"></div>
@@ -216,63 +232,86 @@ Separates **explicit explanatory models** from **automatic reasoning distortions
 
 ### Learning
 
-Separates **passive familiarity** from **active generation and transfer**.
+**Why highlighting feels productive yet fails on live transfer（概念生成现场）**:
+Rereading a page three times makes every sentence feel smooth and familiar (**Familiarity Illusion**)—yet when you close the book and face a new variant, your mind goes blank. Real learning happens only when **Active Recall** and **Feedback Utilization** expose and repair the missing link.
 
 #### Deliberate Practice
 
 - **Primary position**: `Mind → Learning → Deliberate Practice`
-- **Distinction**: Targeted training at the exact edge of a bottleneck with active recall and error correction.
-- **Leaf RUs**: `active recall`, `edge training`, `variant testing`, `error correction`, `retrieval practice`
-- **Associated language**: *verbs* `design`, `drill`, `test`, `transfer`; *adjectives* `targeted`, `effortful`, `passive`, `effective`
+- **Distinction**: Effortful training at the exact edge of a bottleneck using recall, variants, and counterexamples.
 - **Associated positions**: `Work → Practice → Skill Drill`; `Value → Benefit → Skill Gain`
-- **Common misplacement**: Equating **passive** rereading with real **learning**.
-- **Use sentences**:
-  - *"Rereading builds familiarity; **active recall** and **variant testing** build **transfer**."*
-  - *"**Targeted** **retrieval practice** feels **effortful**, which is why it works."*
+- **Common misplacement**: Equating passive rereading or highlighting with mastery.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `familiarity illusion` | `fall for / shatter / expose` · `comforting` | *"Closing the book and explaining it cold **shatters** the **familiarity illusion** immediately."* |
+| `active recall` | `practice / test / force` · `effortful, live` | *"**Effortful active recall** builds far stronger transfer than three passive rereads."* |
+| `transfer` | `test / achieve / fail` · `cross-domain, novel` | *"The real exam isn't repeating definitions—it's **transfer** to an unfamiliar variant."* |
 
 #### Feedback Utilization
 
 - **Primary position**: `Mind → Learning → Feedback Utilization`
-- **Distinction**: Converting observed errors into upstream model repair rather than defensive excuses.
-- **Leaf RUs**: `course correction`, `iteration`, `error analysis`, `model calibration`
-- **Associated language**: *verbs* `incorporate`, `trace`, `calibrate`, `ignore`; *adjectives* `prompt`, `defensive`, `actionable`, `iterative`
+- **Distinction**: Tracing an error back to the exact missing premise or relation instead of memorizing another rule or defending your ego.
 - **Associated positions**: `Work → Feedback → Error Feedback`; `Mind → Self → Self-awareness`
-- **Common misplacement**: Treating error signals as insults to `Self-narrative`.
-- **Use sentences**:
-  - *"**Feedback utilization** means **tracing** an error to the missing link, not memorizing another rule."*
-  - *"Fast **course correction** compounds skill faster than solo perfectionism."*
+- **Common misplacement**: Turning error feedback into a personal verdict (`Self-narrative`).
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `course correction` | `make / trigger / delay` · `prompt, upstream` | *"Treat every wrong guess as data for an **upstream course correction**."* |
+| `model calibration` | `run / improve / skip` · `iterative` | *"Short feedback loops accelerate **model calibration**."* |
 
 ### Self
 
-Separates **real-time observation** from **hardened identity stories**.
+**Why one rough week quietly turns into *"who I am"***:
+**Self-awareness** notices *"I am rushing and defensive right now"* (temporary state). Left unchecked, **Self-narrative** freezes that single event into *"I'm bad at this"* (permanent identity), which then filters every future perception.
 
 #### Self-awareness
 
 - **Primary position**: `Mind → Self → Self-awareness`
-- **Distinction**: Noticing which mental process is currently running—without immediately turning observation into judgment.
-- **Leaf RUs**: `meta-cognition`, `blind spot`, `state awareness`, `pattern notice`
-- **Associated language**: *verbs* `observe`, `notice`, `surface`, `reflect`; *adjectives* `clear`, `reactive`, `non-judgmental`, `sharp`
+- **Distinction**: Real-time meta-cognitive observation of which inner process is active—without immediate prosecution.
 - **Associated positions**: `Mind → Emotion → Emotional Regulation`; `Relationship → Boundary → Personal Boundary`
 - **Common misplacement**: Confusing **meta-cognition** with harsh self-criticism.
-- **Use sentences**:
-  - *"**Meta-cognition** lets me **notice** a **blind spot** before it hijacks the conversation."*
-  - *"Stay **non-judgmental**: **observe** the state first, then place it."*
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `meta-cognition` | `practice / sharpen / lose` · `real-time` | *"**Real-time meta-cognition** lets you catch a bias mid-sentence."* |
+| `blind spot` | `surface / uncover / miss` · `recurring, hidden` | *"Candid peer reviews **uncover hidden blind spots** faster than solo reflection."* |
 
 #### Self-narrative
 
 - **Primary position**: `Mind → Self → Self-narrative`
-- **Distinction**: The running story you tell about who you are, which quietly filters future perception and choices.
-- **Leaf RUs**: `identity story`, `self-talk`, `limiting belief`, `personal script`
-- **Associated language**: *verbs* `rehearse`, `question`, `revise`, `challenge`; *adjectives* `fixed`, `limiting`, `outdated`, `flexible`
+- **Distinction**: The overarching identity script you rehearse, which silently dictates what risks and learning feel possible.
 - **Associated positions**: `Language → Narrative → Personal Narrative`; `Mind → Perception → Framing`
-- **Common misplacement**: Treating an **outdated personal script** as objective destiny.
-- **Use sentences**:
-  - *"Saying ‘I'm bad at languages’ is a **limiting** **self-narrative**, not a permanent fact."*
-  - *"Once you **surface** an **outdated** **identity story**, you can **revise** it."*
+- **Common misplacement**: Treating an outdated **limiting belief** as an unchangeable law.
 
-## Play for 2 Minutes: RU + Associated Language Forge（可指称单位与搭配句工坊）
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `limiting self-narrative` | `rehearse / question / rewrite` · `outdated, fixed` | *"Saying ‘I'm just bad at languages’ is an **outdated limiting self-narrative**, not a fact."* |
+| `identity script` | `outgrow / challenge / revise` · `inherited` | *"Notice when an **inherited identity script** is steering a present-day choice."* |
 
-Remember the core rule of this language book: **RUs sit on the tree spine; verbs and adjectives orbit them as Associated Language.** Play 6 quick rounds to upgrade vague learner sentences into crisp, natural English domain sentences by pairing the right **Container RU** with its **Associated Verb/Adjective**.
+**Register & Precision Ladder（语域阶梯）**:
+
+| 240p Blunt | Natural Everyday Idiom | Domain-Precise RU Sentence |
+|---|---|---|
+| *"My head is messy."* | *"My head is spinning / too many tabs open."* | *"Twelve open loops **overloaded** my **working memory**—let me **offload** them onto paper."* |
+| *"I already read it, I know it."* | *"It rings a bell."* | *"Rereading created a **familiarity illusion**; let's test **active recall** on a variant."* |
+| *"I'm just bad at this."* | *"I'm getting in my own head."* | *"One rough review hardened into a **limiting self-narrative**—let's separate feedback from identity."* |
+
+## Stress-Testing Mind Boundaries & Coupled Loops（心智边界相变与耦合回路沙盘）
+
+Manipulate real cognitive load variables below to watch `Flow`, `Attention Residue`, `Working Memory Overflow`, and `Familiarity Illusion` cross boundaries—then run the 6-node coupled Mind loop and wire its causal verbs yourself:
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch06-wm-attention-phase-lab"></div>
+:::
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch06-mind-loop-sim"></div>
+:::
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch06-mind-edge-builder"></div>
+:::
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="stage3-ru-collocation-forge"></div>
@@ -280,35 +319,32 @@ Remember the core rule of this language book: **RUs sit on the tree spine; verbs
 
 ## Reading a Full Causal Chain in Mind Language（用领域语言读通完整因果链）
 
-> *"Constant **interruptions** left heavy **attention residue** and **overloaded** my **working memory**. Under that **cognitive load**, I relied on an **outdated mental model**, **fell for** **confirmation bias**, and let a **limiting self-narrative** block **feedback utilization**."*
+> *"Constant **context switching** left **heavy attention residue** and **overloaded** my **working memory**. Under that **cognitive load**, a **threat framing** **triggered** **instant defensiveness**, made me **fall prey to** **confirmation bias**, and hardened one critique into a **limiting self-narrative** that blocked **feedback utilization**."*
 
 ```text
-frequent interruptions (Distraction)
+context switching (Distraction)
 → overloaded working memory (Working Memory)
-→ unchecked confirmation bias (Cognitive Bias)
-→ limiting self-narrative (Self-narrative)
-→ blocked feedback utilization (Feedback Utilization)
+→ threat framing & defensiveness (Perception / Emotion)
+→ confirmation bias (Cognition)
+→ limiting self-narrative blocking feedback utilization (Self / Learning)
 ```
 
 ## Language Transfer & Counterexample Check（变式、反例与语言边界检验）
 
-1. **RU vs. Associated Language（词性边界检验）**: In *"I need to **offload** these **open loops** to protect my **working memory**,"* which words are RUs and which is Associated Language?
-   - *Answer*: `open loops` and `working memory` are **RUs** (`Mind → Memory → Working Memory`); `offload` and `protect` are **Associated Verbs** orbiting them.
-2. **Primary vs. Associated Position（主位置 vs 关联位置变式）**: Where does `confirmation bias` sit first, and where does it connect when reading an article?
-   - *Answer*: Primary: `Mind → Cognition → Cognitive Bias`; Associated: `Language → Argument → Counterargument` (the linguistic antidote that exposes the bias).
-3. **Domain Boundary Counterexample（领域边界反例）**: *"My mental model is crystal clear and my focus is steady, yet my colleague still misunderstood my proposal and the AI gave me generic fluff."*
-   - *Answer*: Mind language has reached its boundary—inner processing is clear, but externalization failed. Naming *definitions, claims, clarifying questions,* and *prompts* requires **Language** next.
+1. **Collocation Trap Check（搭配纠错检验）**: Why is *"I fell into a familiarity illusion because I didn't do active recall"* slightly clumsy, and how does native English sharpen it?
+   - *Fix*: *"Passive rereading created a **familiarity illusion**—**practicing active recall** on a hard variant **shattered** it immediately."*
+2. **Domain Boundary Counterexample（领域边界反例）**: Your framing is calm, working memory is clear, and your mental model is accurate—yet in a 10-minute pitch, three teammates walk away with three totally different interpretations. Is this a `Mind` failure?
+   - *Fix*: **No.** Inner processing succeeded; externalization broke. Naming *working definitions, clarifying questions, claims, evidence,* and *prompts* requires **Language** next.
 
 ## Chapter Output & Next Tension（本章输出与下一张力）
 
 ```text
-Vague: "My head is messy / I'm just bad at this."
-Placed Mind Language:
-  RU (Working Memory / Attention Residue / Mental Model / Cognitive Bias / Self-narrative)
-  + Associated Verb/Adj (offload / update / check for / revise / fragmented)
-  → crisp, callable English sentence
+Blunt 240p: "My head is messy / I learned it / I'm bad at this."
+Idiomatic:  "My head is spinning / It rings a bell / I'm in my own head."
+Placed RU:  [Attention Residue / Working Memory / Mental Model / Familiarity Illusion / Self-narrative]
+            + [locked native verb: leave / offload / update / shatter / rewrite]
 ```
 
-::: {.callout-note title="Next Tension（继续推进：心智语言说清了脑内过程，但如何把想法变成别人和 AI 都能读懂的外部语言？）"}
-The counterexample above marks Mind's language boundary: **inner clarity stays invisible until it crosses an external linguistic interface.** Mind has no words for *working definitions, diagnostic questions, evidence-backed claims,* or *structured prompts*. That exact language gap forces **Language** to grow next.
+::: {.callout-note title="Next Tension（继续推进：心智语言说清了脑内过程，但如何把私密清晰度变成别人和 AI 都能检验的外部语言？）"}
+The boundary counterexample above exposes Mind's ceiling: **private clarity stays invisible until it crosses an external linguistic interface.** Mind has no words for *operational definitions, diagnostic questions, evidence-backed claims,* or *structured prompts*. That concrete language gap forces **Language** to grow next.
 :::

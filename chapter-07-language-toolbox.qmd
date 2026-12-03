@@ -2,30 +2,30 @@
 title: "Language Toolbox（语言工具箱）"
 ---
 
-::: {.callout-important title="Growth Tension from Mind（生长张力：脑内过程说清了，如何谈论「表达、定义、论证与指令」本身？）"}
-**Why this domain language comes next:** Mind language named what happens inside your head, yet the moment thought moves outward—into a memo, a debate, a question, or an AI prompt—vague words like *"unclear"*, *"good point"*, or *"bad prompt"* cannot pinpoint what broke in the text. To read, write, argue, and instruct precisely, **Language** must grow out of Mind.
+::: {.callout-important title="Growth Tension from Mind（生长张力：脑内模型清晰了，为什么一张嘴写文档或给 AI 写提示词仍糊成一团？）"}
+**Why this domain language comes next:** Mind language named what happens inside your head. Yet the moment an idea crosses outward—into a meeting, a design doc, an argument, or an AI prompt—vague words like *"unclear"*, *"good point"*, or *"bad prompt"* cannot pinpoint where meaning broke. To read, argue, and instruct with precision, **Language** domain language must grow out of Mind.
 :::
 
 ## Starting From a Real Language Bottleneck（从真实语言卡点出发）
 
-Compare two English critiques of the exact same paragraph or meeting:
+Compare three ways of critiquing the exact same stalled meeting or AI draft in English:
 
-- **Vague learner sentence**: *"What they said was kind of confusing, and the AI didn't write a good answer either."*
-- **Domain-language passage**: *"The debate stalled because we never agreed on a **working definition** for the key **term**. Once I asked a **clarifying question**, separated the **claim** from its **evidence**, and tightened the **prompt** constraints, the output became **verifiable**."*
+- **240p Blunt English**: *"What they said was confusing, and the AI wrote something bad."*
+- **Everyday Idiomatic English**: *"We were talking past each other, and the AI just gave me smooth-sounding fluff."*
+- **Domain-Precise RU English**: *"We debated an **ambiguous term** without a shared **working definition**. Once I asked one **clarifying question**, separated the **claim** from **verifiable evidence**, and **tightened** the **prompt** constraints, the draft held up."*
 
-This chapter teaches the **meta-language of language itself**: the exact RUs (*term, working definition, clarifying question, claim, evidence, counterargument, prompt*) and **associated verbs/adjectives** (*define, qualify, verify, narrow, challenge, verifiable, ambiguous*) that let you inspect and repair communication directly.
+This chapter teaches the **meta-language of language itself**: bridging everyday idioms (*talk past each other, smooth-sounding fluff*) directly to placed **Language RUs** with **locked native collocations** (`working definition` + `agree on / narrow`; `claim` + `qualify / substantiate`; `counterargument` + `steelman / address`; `prompt` + `tighten / ground`).
 
-- **Object of Study（语言研究对象）**: The external symbolic units—words, sentences, documents, concepts, questions, arguments, narratives, and instructions—that make thought shareable, testable, and executable.
-- **Original Problem（原始语言问题）**: How to pinpoint *where* a text, conversation, or prompt failed—at the term, definition, question, claim, or instruction—instead of saying *"it's confusing."*
-- **Key Boundary（领域语言边界）**: Language names **expression, reasoning structure, and instructions**, not real-world execution, task splitting, or artifact shipping (`Work`, next chapter).
+- **Object of Study（语言研究对象）**: The external symbolic units—terms & labels, statements & action sentences, documents, definitions, diagnostic & clarifying questions, claims/evidence/counterarguments, narratives, and prompts/templates.
+- **Validity Boundary（成立条件与边界）**: Language names **expression, reasoning structure, and executable instructions**, never real-world shipping, task granularity, or feedback execution (`Work`, next chapter).
 
 ## Building the Semantic Model First（先建语义模型，再看 8 个分组）
 
-All practical language units perform one of **three linguistic functions**:
+Every practical Language term serves one of **three linguistic functions**:
 
 1. **Packaging Meaning（封装意义）**: Locking ideas into stable containers—**Word & Phrase**, **Concept**, **Sentence**, and **Text**.
-2. **Testing Validity（检验真伪与清晰度）**: Stress-testing whether a statement holds up—**Question** and **Argument**.
-3. **Directing Attention & Action（引导叙事与执行）**: Framing a storyline (**Narrative**) or specifying executable constraints for humans or AI (**Instruction**).
+2. **Testing Validity（检验真伪与边界）**: Stress-testing whether prose actually holds up—**Question** and **Argument**.
+3. **Directing Attention & Execution（引导叙事与执行）**: Framing a storyline (**Narrative**) or constraining human/AI action (**Instruction**).
 
 ```text
 [Packaging Meaning]               [Testing Validity]         [Directing Action]
@@ -33,188 +33,194 @@ Word/Phrase → Concept → Sentence/Text ──► Question + Argument ──�
 ```
 
 **Mechanism vs. Convention（语义机制 vs 命名约定）**:
-Separating *meaning-packaging* (definition), *validity-testing* (claim + evidence), and *direction* (prompt/instruction) is a core linguistic mechanism. Splitting those three functions into **8 Groups** is a clean **recall convention（人为约定）**.
+Separating *meaning-packaging* (definition), *validity-testing* (claim vs. evidence vs. counterexample), and *execution-steering* (prompt) is a core linguistic mechanism. Splitting those three functions into **8 Groups** is a practical **recall convention（人为约定）**.
 
-| Function | Group | What Distinction It Names | Core Question in Language |
+| Function | Group | What Confusion It Resolves | Core Question in Language |
 |---|---|---|---|
-| Packaging | Word & Phrase（词与短语） | Precise domain term vs. loaded judgment label | Is this a sharp term or a lazy label? |
-| Packaging | Sentence（句子） | Checkable statement vs. callable action sentence | Does this sentence state a fact or drive action? |
-| Packaging | Text（文本） | Bounded structured document vs. scattered notes | Is this a coherent, reusable document? |
-| Packaging | Concept（概念） | Operational working definition vs. vague buzzword | What falls inside—and outside—this concept? |
-| Testing | Question（问题） | Root-narrowing diagnostic vs. ambiguity-clearing question | Does this question narrow the cause or clarify scope? |
-| Testing | Argument（论证） | Thesis claim vs. grounded evidence vs. countercase | Where are the claim, evidence, and counterargument? |
-| Directing | Narrative（叙事） | Selective storyline vs. complete factual record | What story arc is linking these events? |
-| Directing | Instruction（指令） | Constrained prompt/template vs. vague wish | Are goal, constraints, and format explicit? |
+| Packaging | Word & Phrase（词与短语） | Using a loaded judgment label as a neutral term | Is this a bounded term or a loaded label? |
+| Packaging | Sentence（句子） | Recognizing words without a live callable sentence | Is this a checkable statement or an action sentence? |
+| Packaging | Text（文本） | Letting scattered chat threads masquerade as a spec | Is this a bounded, current document? |
+| Packaging | Concept（概念） | Talking past each other over undefined buzzwords | What falls inside—and outside—this definition? |
+| Testing | Question（问题） | Venting frustration instead of narrowing causes | Does this question isolate a cause or clarify scope? |
+| Testing | Argument（论证） | Mistaking fluent prose for grounded evidence | Where are the claim, primary evidence, and countercase? |
+| Directing | Narrative（叙事） | Mistaking one neat storyline for complete facts | What facts did this narrative arc leave out? |
+| Directing | Instruction（指令） | Blaming people or AI for an underspecified prompt | Are goal, constraints, and format explicit? |
 
-## Core Containers & Associated Language（核心容器与关联语言）
+## Core Containers, Exact Collocations & Register Ladders（核心容器、地道搭配与语域阶梯）
 
 ### Word & Phrase
 
-Separates **precision naming** from **blunt labeling**.
+**Why *"minimal"* causes 40-minute debates（概念生成现场）**:
+Two designers agree the page should be *"more minimal"*—one deletes copy, the other deletes navigation buttons. Without separating a bounded **Term** from a loose **Label**, speakers talk past each other using identical words.
 
 #### Term
 
 - **Primary position**: `Language → Word & Phrase → Term`
-- **Distinction**: A stable, bounded word pointing to a specific mechanism or object inside a domain.
-- **Leaf RUs**: `domain term`, `technical term`, `key phrase`, `referable unit`, `jargon`
-- **Associated language**: *verbs* `define`, `adopt`, `clarify`, `coin`; *adjectives* `precise`, `vague`, `standard`, `disputed`
+- **Distinction**: A stable word anchored to an explicit operational boundary inside a domain.
 - **Associated positions**: `Language → Concept → Definition`; `Mind → Memory → Working Memory`
-- **Common misplacement**: Dropping impressive **jargon** without anchoring its working boundary.
-- **Use sentences**:
-  - *"Before we debate, let's **clarify** what this **domain term** actually covers."*
-  - *"A **precise** **term** compresses a whole paragraph into two callable words."*
+- **Common misplacement**: Dropping impressive jargon without anchoring its boundary.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `domain term` | `define / adopt / anchor / clarify` · `precise, standard` | *"Anchor every **domain term** to one concrete distinction before using it."* |
+| `jargon` | `strip out / unpack / hide behind` · `opaque, dense` | *"**Strip out** the **opaque jargon** and name the actual mechanism."* |
 
 #### Label
 
 - **Primary position**: `Language → Word & Phrase → Label`
-- **Distinction**: A lightweight classification or status tag—useful for sorting, dangerous when a moral label replaces explanation.
-- **Leaf RUs**: `tag`, `category`, `status label`, `moral label`, `shorthand`
-- **Associated language**: *verbs* `attach`, `strip`, `replace`, `misapply`; *adjectives* `broad`, `loaded`, `provisional`, `blunt`
+- **Distinction**: A quick classification tag—useful for triage, dangerous when a **loaded label** (*"lazy"*, *"toxic"*) replaces causal explanation.
 - **Associated positions**: `Mind → Perception → Framing`; `Value → Standard → Quality Standard`
-- **Common misplacement**: Treating a **loaded label** (*"lazy"*, *"toxic"*) as a causal explanation.
-- **Use sentences**:
-  - *"Let's **strip** the **loaded label** and describe the concrete behavior instead."*
-  - *"Treat this **category** as a **provisional** **tag**, not a permanent verdict."*
+- **Common misplacement**: Treating a blunt judgment tag as an explanation.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `loaded label` | `strip away / slap on / replace` · `blunt, moral` | *"**Strip away** the **loaded label** ‘unmotivated’ and look at the task size."* |
+| `provisional tag` | `assign / revise / drop` · `lightweight` | *"Treat this category as a **provisional tag**, not a permanent box."* |
 
 ### Sentence
 
-Separates **checkable propositions** from **action-triggering sentences**.
+**Why vocabulary lists don't translate into live speech（概念生成现场）**:
+Knowing the noun *boundary* in a flashcard app doesn't help at 9 PM Friday unless you own a short **Action Sentence** you can actually type or speak in three seconds.
 
 #### Statement
 
 - **Primary position**: `Language → Sentence → Statement`
-- **Distinction**: A clear proposition that can be verified, qualified, or falsified.
-- **Leaf RUs**: `assertion`, `observation`, `hypothesis`, `conclusion`, `premise`
-- **Associated language**: *verbs* `make`, `verify`, `qualify`, `challenge`; *adjectives* `checkable`, `unverified`, `partial`, `explicit`
+- **Distinction**: An explicit, checkable proposition that can be verified, qualified, or falsified.
 - **Associated positions**: `Language → Argument → Claim`; `Value → Standard → Acceptance Criteria`
-- **Common misplacement**: Speaking in vague hints that cannot be tested or confirmed.
-- **Use sentences**:
-  - *"Turn that hunch into one **explicit**, **checkable** **statement**."*
-  - *"We should **qualify** this **conclusion** until the primary numbers are **verified**."*
+- **Common misplacement**: Speaking in slippery hints (*"things feel kind of off"*) nobody can verify.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `checkable statement` | `make / verify / qualify / challenge` · `explicit, falsifiable` | *"Turn that vague impression into one **explicit, checkable statement**."* |
+| `premise` | `state / surface / question` · `hidden, unstated` | *"Let's **surface** the **unstated premise** behind this estimate."* |
 
 #### Action Sentence
 
 - **Primary position**: `Language → Sentence → Action Sentence`
-- **Distinction**: A short, live sentence that directly triggers a concrete next step or boundary.
-- **Leaf RUs**: `call to action`, `request`, `next-step line`, `boundary line`, `callable sentence`
-- **Associated language**: *verbs* `say`, `issue`, `trigger`, `commit to`; *adjectives* `crisp`, `callable`, `direct`, `executable`
+- **Distinction**: A short, callable sentence that directly triggers a concrete next move or boundary.
 - **Associated positions**: `Work → Task → Single Action Task`; `Relationship → Boundary → Time Boundary`
-- **Common misplacement**: Knowing abstract definitions while lacking one **callable sentence** to actually speak.
-- **Use sentences**:
-  - *"Every core container should end with one **crisp** **action sentence** you can say under pressure."*
-  - *"Replace vague complaints with a **direct** **request**."*
+- **Common misplacement**: Writing paragraphs of theory without a single 12-word callable line.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `callable sentence` | `craft / rehearse / reach for` · `crisp, 12-word` | *"Pair every core container with one **crisp callable sentence**."* |
+| `direct request` | `make / frame / honor` · `clear, specific` | *"Replace indirect hints with a **clear, direct request**."* |
 
 ### Text
 
-Separates **bounded, reusable documents** from **ephemeral chat fragments**.
+**Why chat history is not a specification（概念生成现场）**:
+Important decisions buried across 80 Slack messages force everyone to reconstruct different memories. Compressing them into one bounded **Document** creates a single inspectable source of truth.
 
 #### Document
 
 - **Primary position**: `Language → Text → Document`
-- **Distinction**: A structured written artifact with an explicit reader, scope, and versioned truth.
-- **Leaf RUs**: `specification`, `memo`, `design doc`, `reference guide`, `brief`
-- **Associated language**: *verbs* `draft`, `structure`, `update`, `archive`; *adjectives* `current`, `outdated`, `concise`, `authoritative`
+- **Distinction**: A structured written artifact with an explicit reader, scope, and version status.
 - **Associated positions**: `Work → Project → Project Artifact`; `Technology → System → API`
-- **Common misplacement**: Letting scattered chat threads act as an undocumented source of truth.
-- **Use sentences**:
-  - *"Compress the chat thread into a half-page **brief** so everyone reads the same **current** **document**."*
-  - *"Mark the old **specification** as **outdated** before publishing v2."*
+- **Common misplacement**: Treating ephemeral chat fragments as an authoritative spec.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `brief / spec` | `draft / circulate / sign off on / deprecate` · `half-page, current` | *"Compress the chat thread into a **half-page brief** everyone can **sign off on**."* |
+| `source of truth` | `maintain / update / point to` · `single, versioned` | *"Keep one **versioned source of truth** and mark old drafts deprecated."* |
 
 ### Concept
 
-Separates **shared working boundaries** from **assumed dictionary meanings**.
+**Why two smart people argue for an hour over nothing（概念生成现场）**:
+Dictionary prose sounds polished yet fails on borderline cases. An operational **Working Definition** states *what counts* AND *what does not count*—collapsing endless debates in two minutes.
 
 #### Definition
 
 - **Primary position**: `Language → Concept → Definition`
-- **Distinction**: An operational boundary stating what a concept includes, what it excludes, and how to test borderline cases.
-- **Leaf RUs**: `working definition`, `operational definition`, `boundary condition`, `inclusion rule`
-- **Associated language**: *verbs* `define`, `refine`, `narrow`, `test`; *adjectives* `operational`, `fuzzy`, `precise`, `shared`
+- **Distinction**: An operational boundary stating inclusion rules, exclusion rules, and borderline tests.
 - **Associated positions**: `Mind → Cognition → Mental Model`; `Value → Standard → Acceptance Criteria`
-- **Common misplacement**: Arguing for an hour because two speakers hold different **working definitions**.
-- **Use sentences**:
-  - *"Give me a **working definition**—and one example that does **not** count."*
-  - *"A **shared** **operational definition** ends half of all meeting debates in two minutes."*
+- **Common misplacement**: Debating conclusions before agreeing on a **working definition**.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `working definition` | `agree on / narrow / stress-test` · `operational, shared` | *"Before debating, let's **agree on** a **working definition**—and one case that doesn't count."* |
+| `boundary condition` | `specify / probe / cross` · `explicit, edge` | *"Every rule needs an **explicit boundary condition** showing where it stops applying."* |
 
 #### Core Concept
 
 - **Primary position**: `Language → Concept → Core Concept`
-- **Distinction**: A load-bearing idea that organizes dozens of smaller cases into one generative principle.
-- **Leaf RUs**: `first principle`, `central thesis`, `anchor idea`, `organizing concept`
-- **Associated language**: *verbs* `anchor`, `derive`, `unpack`, `compress`; *adjectives* `foundational`, `load-bearing`, `central`, `generative`
+- **Distinction**: A load-bearing idea organizing dozens of surface examples into one generative handle.
 - **Associated positions**: `Mind → Cognition → Mental Model`; `Mind → Learning → Deliberate Practice`
-- **Common misplacement**: Burying the **load-bearing** idea beneath ten minor side details.
-- **Use sentences**:
-  - *"What is the one **central thesis** **anchoring** this entire chapter?"*
-  - *"Once you grasp the **foundational** **core concept**, the examples derive naturally."*
+- **Common misplacement**: Burying the load-bearing thesis beneath ten decorative examples.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `central thesis` | `anchor / distill / state` · `load-bearing` | *"**Distill** this ten-page memo down to its one **load-bearing central thesis**."* |
+| `first principle` | `derive from / trace back to` · `foundational` | *"Once you **trace back to** the **first principle**, the sub-rules derive naturally."* |
 
 ### Question
 
-Separates **diagnostic narrowing** from **scope clarification**.
+**Why *"Why does this always happen?"* keeps you stuck（概念生成现场）**:
+Broad venting questions expand fog. A **Diagnostic Question** eliminates whole branches of wrong hypotheses in one shot; a **Clarifying Question** exposes hidden ambiguity before work begins.
 
 #### Diagnostic Question
 
 - **Primary position**: `Language → Question → Diagnostic Question`
-- **Distinction**: A targeted question that rules out whole branches of wrong causes (*"What changed right before it broke?"*).
-- **Leaf RUs**: `root-cause question`, `triage question`, `elimination query`, `boundary probe`
-- **Associated language**: *verbs* `ask`, `narrow`, `isolate`, `sequence`; *adjectives* `targeted`, `sharp`, `broad`, `leading`
+- **Distinction**: A targeted probe that narrows the search space (*"What changed right before it broke?"*).
 - **Associated positions**: `Work → Problem → Root Problem`; `Body → Health → Symptom`
-- **Common misplacement**: Asking vague venting questions (*"Why does this always happen?"*) that widen fog.
-- **Use sentences**:
-  - *"One **sharp** **diagnostic question** **isolates** the bottleneck faster than an hour of guessing."*
-  - *"Avoid **leading** questions when running root-cause triage."*
+- **Common misplacement**: Asking broad rhetorical or leading questions during troubleshooting.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `diagnostic question` | `ask / sharpen / narrow with` · `targeted, high-leverage` | *"One **targeted diagnostic question** cuts an hour of random guessing down to five minutes."* |
+| `root-cause probe` | `run / follow / isolate with` · `systematic` | *"Ask ‘what changed right before the failure?’ as your first **root-cause probe**."* |
 
 #### Clarifying Question
 
 - **Primary position**: `Language → Question → Clarifying Question`
-- **Distinction**: A question that surfaces hidden assumptions and ambiguous scope *before* execution starts.
-- **Leaf RUs**: `paraphrase check`, `scope check`, `specificity question`, `confirmation query`
-- **Associated language**: *verbs* `verify`, `surface`, `confirm`, `disambiguate`; *adjectives* `brief`, `concrete`, `explicit`, `preventive`
+- **Distinction**: A brief check surfacing ambiguous scope, terms, or deadlines *before* execution.
 - **Associated positions**: `Relationship → Conflict → Misunderstanding`; `Work → Plan → Step`
-- **Common misplacement**: Staying silent on fuzzy requirements out of politeness.
-- **Use sentences**:
-  - *"One **preventive** **clarifying question** today saves three days of rework."*
-  - *"Let me do a quick **paraphrase check** to **confirm** we mean the same deliverable."*
+- **Common misplacement**: Nodding politely on fuzzy instructions and discovering the mismatch three days later.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `clarifying question` | `ask / raise / check with` · `quick, preventive` | *"A **quick clarifying question** up front prevents three days of off-target rework."* |
+| `paraphrase check` | `run / confirm with` · `two-sentence` | *"Let me run a **two-sentence paraphrase check** to confirm we mean the same deliverable."* |
 
 ### Argument
 
-Separates **thesis**, **supporting proof**, and **stress-testing opposition**.
+**Why silky AI prose fools smart readers（概念生成现场）**:
+Smooth grammar, confident tone, and neat bullet points create an illusion of truth—yet **fluency is not evidence**. Separating **Claim**, **Evidence**, and **Counterargument** makes weak prose immediately transparent.
 
 #### Claim
 
 - **Primary position**: `Language → Argument → Claim`
-- **Distinction**: The exact thesis being asserted—stripped of tone and background filler.
-- **Leaf RUs**: `thesis`, `assertion`, `proposition`, `main point`, `position`
-- **Associated language**: *verbs* `state`, `support`, `qualify`, `rebut`; *adjectives* `bold`, `narrow`, `defensible`, `unsupported`
+- **Distinction**: The exact thesis being asserted—stripped of mood and background story.
 - **Associated positions**: `Mind → Cognition → Cognitive Bias`; `Value → Standard → Benchmark`
-- **Common misplacement**: Reacting to a speaker's tone without isolating their actual **claim**.
-- **Use sentences**:
-  - *"State the **main point** in one sentence so we can test whether the **claim** is **defensible**."*
-  - *"An **unsupported** **assertion** stays an opinion no matter how fluently it is phrased."*
+- **Common misplacement**: Attacking tone while never isolating the actual **claim**.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `claim` | `isolate / substantiate / qualify / rebut` · `defensible, sweeping` | *"Don't make a **sweeping claim** without **substantiating** it—**qualify** the scope first."* |
+| `assertion` | `back up / test / challenge` · `unsupported, bold` | *"An **unsupported assertion** stays an opinion no matter how smoothly it reads."* |
 
 #### Evidence
 
 - **Primary position**: `Language → Argument → Evidence`
-- **Distinction**: Observable records, primary data, or concrete cases that actually bear on a claim.
-- **Leaf RUs**: `primary source`, `empirical data`, `benchmark record`, `concrete example`, `citation`
-- **Associated language**: *verbs* `cite`, `verify`, `weigh`, `corroborate`; *adjectives* `verifiable`, `anecdotal`, `primary`, `weak`
+- **Distinction**: Verifiable primary records, empirical data, or concrete cases directly bearing on the claim.
 - **Associated positions**: `Technology → Data → Dataset`; `Value → Ethics → Integrity`
-- **Common misplacement**: Mistaking AI fluency or confident style for **verifiable evidence**.
-- **Use sentences**:
-  - *"Always **verify** the **primary source** before **citing** a statistic."*
-  - *"**Anecdotal** stories illustrate a point, but they don't **corroborate** a general rule."*
+- **Common misplacement**: Mistaking smooth style, authority, or AI fluency for **verifiable evidence**.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `primary source` | `verify / trace back to / cite` · `authoritative, verifiable` | *"Always **trace** a bold statistic **back to** its **primary source** before citing it."* |
+| `anecdotal evidence` | `distinguish from / rely on` · `vivid, narrow` | *"**Anecdotal evidence** illustrates an idea, yet it cannot **substantiate** a universal rule."* |
 
 #### Counterargument
 
 - **Primary position**: `Language → Argument → Counterargument`
-- **Distinction**: The strongest competing explanation or boundary case capable of weakening or falsifying a claim.
-- **Leaf RUs**: `counterexample`, `objection`, `edge case`, `steelman critique`, `falsifier`
-- **Associated language**: *verbs* `raise`, `address`, `steelman`, `refute`; *adjectives* `strongest`, `valid`, `overlooked`, `decisive`
+- **Distinction**: The strongest competing explanation or boundary case capable of weakening or falsifying your thesis.
 - **Associated positions**: `Mind → Cognition → Cognitive Bias`; `Mind → Learning → Deliberate Practice`
-- **Common misplacement**: Attacking weak strawmen instead of testing against the **strongest counterexample**.
-- **Use sentences**:
-  - *"If you cannot **steelman** the **strongest** **counterargument**, you don't fully understand your own claim."*
-  - *"One **decisive** **counterexample** forces us to narrow the rule's boundary."*
+- **Common misplacement**: Knocking down a weak strawman instead of steelmanning the strongest objection.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `counterargument` | `steelman / address / anticipate` · `strongest, valid` | *"**Steelman** the **strongest counterargument** first—if your thesis survives, it's real."* |
+| `counterexample` | `hunt for / surface / falsify with` · `decisive, edge` | *"One **decisive counterexample** forces us to narrow the rule's validity boundary."* |
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch07-claim-evidence-lab"></div>
@@ -222,61 +228,87 @@ Separates **thesis**, **supporting proof**, and **stress-testing opposition**.
 
 ### Narrative
 
-Separates **a structured story arc** from **neutral completeness**.
+**Why compelling stories hide missing variables（概念生成现场）**:
+A smooth storyline feels persuasive because it omits messy friction. Naming **Personal Narrative** lets you enjoy coherent storytelling while actively auditing what facts the arc left out.
 
 #### Personal Narrative
 
 - **Primary position**: `Language → Narrative → Personal Narrative`
-- **Distinction**: The spoken or written storyline connecting your past events, turning points, and direction.
-- **Leaf RUs**: `origin story`, `turning point`, `story arc`, `case study`, `framing story`
-- **Associated language**: *verbs* `craft`, `retell`, `edit`, `reframe`; *adjectives* `coherent`, `selective`, `compelling`, `limiting`
+- **Distinction**: The spoken or written story arc connecting past events, setbacks, and direction.
 - **Associated positions**: `Mind → Self → Self-narrative`; `Value → Meaning → Narrative Significance`
-- **Common misplacement**: Forgetting that every **coherent** narrative is **selective** and omits competing facts.
-- **Use sentences**:
-  - *"My **origin story** sounds **compelling**, but let me check what facts that **story arc** left out."*
-  - *"**Editing** how I tell this **turning point** changes what options look possible next."*
+- **Common misplacement**: Confusing a tidy origin story with complete causal truth.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `story arc` | `craft / edit / audit` · `coherent, selective` | *"Every **coherent story arc** is **selective**—audit what counter-facts it omitted."* |
+| `turning point` | `frame / mark / revisit` · `formative` | *"Reframing that failed launch as a **formative turning point** changed how I pitched v2."* |
 
 ### Instruction
 
-Separates **explicit executable specifications** from **vague hopes**.
+**Why *"make this better"* always returns generic AI slop（概念生成现场）**:
+A vague prompt forces any human or LLM to guess the average of a thousand possibilities. Explicit constraints, negative boundaries, and a concrete example collapse ambiguity immediately.
 
 #### Prompt
 
 - **Primary position**: `Language → Instruction → Prompt`
-- **Distinction**: A structured input specifying goal, audience, constraints, and acceptance format for an AI or human collaborator.
-- **Leaf RUs**: `system prompt`, `task prompt`, `constraint block`, `output schema`, `few-shot example`
-- **Associated language**: *verbs* `specify`, `constrain`, `iterate`, `tighten`; *adjectives* `explicit`, `ambiguous`, `reproducible`, `grounded`
+- **Distinction**: A structured specification defining goal, audience, constraints, exclusions, and output format.
 - **Associated positions**: `Technology → AI Model → Language Model`; `Technology → Workflow → AI Workflow`
-- **Common misplacement**: Typing one **ambiguous** line and blaming the model for generic output.
-- **Use sentences**:
-  - *"When an LLM outputs fluff, **tighten** the **prompt** with explicit **constraints** and one **few-shot example**."*
-  - *"A **reproducible** **prompt** states both what to include and what to exclude."*
+- **Common misplacement**: Typing one vague sentence and blaming the model for generic output.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `prompt` | `tighten / ground / constrain / iterate on` · `explicit, ambiguous` | *"When output feels generic, **tighten** the **prompt** with explicit exclusions and one example."* |
+| `output schema` | `specify / enforce / validate` · `strict, structured` | *"Specifying a **strict output schema** stops the model from rambling."* |
 
 #### Instruction Template
 
 - **Primary position**: `Language → Instruction → Instruction Template`
-- **Distinction**: A reusable specification skeleton for recurring tasks (bug reports, briefs, review checklists).
-- **Leaf RUs**: `prompt template`, `brief template`, `checklist spec`, `review rubric`, `SOP block`
-- **Associated language**: *verbs* `standardize`, `reuse`, `adapt`, `maintain`; *adjectives* `reusable`, `lean`, `consistent`, `modular`
+- **Distinction**: A reusable specification skeleton for recurring tasks (bug reports, review rubrics, AI prompts).
 - **Associated positions**: `Work → Method → Template`; `Technology → Automation → Rule-based Automation`
-- **Common misplacement**: Rewriting instructions from scratch every week and omitting critical edge cases.
-- **Use sentences**:
-  - *"Turn that recurring request into a **lean**, **reusable** **instruction template**."*
-  - *"A clear **review rubric** keeps feedback **consistent** across drafts."*
+- **Common misplacement**: Rewriting instructions from scratch every week and omitting key edge cases.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `review rubric` | `standardize / apply / calibrate` · `explicit, consistent` | *"An **explicit review rubric** keeps editorial feedback consistent across chapters."* |
+| `prompt template` | `reuse / parameterize / maintain` · `lean, modular` | *"Turn that winning workflow into a **modular prompt template**."* |
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch07-prompt-precision-lab"></div>
 :::
 
+**Register & Precision Ladder（语域阶梯）**:
+
+| 240p Blunt | Natural Everyday Idiom | Domain-Precise RU Sentence |
+|---|---|---|
+| *"They were confusing."* | *"We were talking past each other."* | *"We debated an **ambiguous term** without agreeing on a **working definition**."* |
+| *"It sounds very true."* | *"It reads super smoothly."* | *"Smooth prose isn't **verifiable evidence**—let's **trace** the **claim** back to a **primary source**."* |
+| *"The AI wrote bad stuff."* | *"It gave me generic fluff."* | *"My **ambiguous prompt** lacked constraints—let's **tighten** the **output schema**."* |
+
+## Stress-Testing Language Boundaries & Clarity Propagation（语言边界相变与清晰度传导沙盘）
+
+Toggle structural properties below to watch why 98%-fluent prose still fails without definitions, evidence, and counterexamples—then simulate how clarity propagates across the 6-node Language pipeline and wire its causal verbs yourself:
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch07-argument-boundary-lab"></div>
+:::
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch07-language-pipeline-sim"></div>
+:::
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch07-lang-edge-builder"></div>
+:::
+
 ## Reading a Full Causal Chain in Language（用领域语言读通完整因果链）
 
-> *"An **ambiguous term** hid two conflicting **working definitions**. Once we asked one **clarifying question**, isolated the exact **claim**, checked **primary evidence**, and **tightened** the **instruction template**, the whole team aligned in five minutes."*
+> *"An **ambiguous term** caused two teammates to **talk past each other** because each held a different **working definition**. Asking one **preventive clarifying question** **isolated** the exact **claim**, exposed an **unsupported assertion**, and let us **tighten** the **prompt template** with **verifiable** **boundary conditions**."*
 
 ```text
-ambiguous term (Term)
-→ conflicting working definitions (Definition)
-→ clarifying question (Clarifying Question)
-→ verified claim & evidence (Argument)
+ambiguous term (Word & Phrase)
+→ conflicting working definitions (Concept)
+→ preventive clarifying question (Question)
+→ isolated claim vs. verifiable evidence (Argument)
 → tightened instruction template (Instruction)
 ```
 
@@ -284,23 +316,20 @@ ambiguous term (Term)
 
 ## Language Transfer & Counterexample Check（变式、反例与语言边界检验）
 
-1. **RU vs. Associated Language（词性边界检验）**: In *"We must **verify** the **primary source** before **citing** that **claim**,"* which words are RUs?
-   - *Answer*: `primary source` (`Evidence`) and `claim` (`Claim`) are **RUs**; `verify` and `citing` are **Associated Verbs**.
-2. **Primary vs. Associated Position（主位置 vs 关联位置变式）**: Where does `prompt` live primarily, and where does it connect?
-   - *Answer*: Primary: `Language → Instruction → Prompt`; Associated: `Technology → Workflow → AI Workflow` and `Work → Task → Single Action Task`.
-3. **Domain Boundary Counterexample（领域边界反例）**: *"Our specification document has crisp definitions, verified evidence, and zero ambiguity—yet two weeks later nothing has been built."*
-   - *Answer*: Language has finished its job; the missing vocabulary is **Work** (*process goals, single action tasks, milestones, project artifacts,* and *feedback loops*).
+1. **Collocation Trap Check（搭配纠错检验）**: Why is *"I will support my claim with a steelman"* backwards?
+   - *Fix*: You **substantiate** a claim with **primary evidence**; you **steelman** the strongest **counterargument** to test whether your claim survives.
+2. **Domain Boundary Counterexample（领域边界反例）**: Your spec document has crystal-clear working definitions, verified primary evidence, and zero ambiguity—yet two weeks later nothing has shipped. Is this a `Language` problem?
+   - *Fix*: **No.** The linguistic interface succeeded; the missing structure is `Work` (*process goals, single action tasks, milestones, project artifacts,* and *feedback loops*).
 
 ## Chapter Output & Next Tension（本章输出与下一张力）
 
 ```text
-Vague: "It's confusing / I can't explain it."
-Placed Language Units:
-  RU (Working Definition / Clarifying Question / Claim + Evidence / Prompt)
-  + Associated Verb/Adj (clarify / qualify / verify / tighten / operational)
-  → shareable, testable, executable English
+Blunt 240p: "It's confusing / It sounds right / AI wrote fluff."
+Idiomatic:  "Talking past each other / Smooth fluff."
+Placed RU:  [Working Definition / Clarifying Question / Claim + Primary Source / Counterexample / Prompt]
+            + [locked native verb: agree on / substantiate / steelman / tighten]
 ```
 
-::: {.callout-note title="Next Tension（继续推进：话说清楚了，但如何谈论「把想法做成真实产物」的执行语言？）"}
-The counterexample above marks Language's boundary: **a spotless document changes nothing in reality until it enters execution.** Language has no words for *task granularity, milestones, deliverables,* or *error-driven iteration*. That language gap forces **Work** to grow next.
+::: {.callout-note title="Next Tension（继续推进：话说得滴水不漏了，为什么现实世界还是纹丝不动？）"}
+The boundary counterexample above marks Language's ceiling: **a spotless document changes nothing in reality until it enters execution.** Language has no words for *task granularity, milestones, deliverables,* or *error-driven iteration*. That language gap forces **Work** to grow next.
 :::

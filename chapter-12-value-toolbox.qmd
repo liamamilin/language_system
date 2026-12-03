@@ -2,30 +2,30 @@
 title: "Value Toolbox（价值工具箱）"
 ---
 
-::: {.callout-important title="Growth Tension from Technology（生长张力：前七个领域的语言齐了，如何谈论「什么值得、代价多大、标准和底线在哪」？）"}
-**Why this final domain language comes last:** The first seven domains gave you precise language for hardware, inner processing, expression, execution, relationships, social structures, and technical stacks. Yet when you read strategy memos, weigh competing offers, or decide whether something is done, vague words like *"good"*, *"important"*, or *"worth it"* still blur priority, hidden cost, risk, standards, and ethics. To speak and judge with precision, **Value** domain language completes the tree.
+::: {.callout-important title="Growth Tension from Technology（生长张力：技术和效率都拉满之后，如何谈论「什么值得做、代价多大、底线在哪」的价值语言？）"}
+**Why this final domain language comes last:** The first seven domains gave you crisp vocabulary for hardware, inner processing, expression, execution, relationships, social structures, and technical stacks. Yet when you weigh two good offers, decide whether to kill a 6-month project, or judge whether something is ready to ship, vague words like *"good"*, *"important"*, or *"worth it"* still blur priority, hidden cost, risk, standards, and ethics. To speak and decide with precision, **Value** domain language completes the tree.
 :::
 
 ## Starting From a Real Language Bottleneck（从真实语言卡点出发）
 
-Compare two English explanations of the exact same decision:
+Compare three ways of explaining the exact same decision in English:
 
-- **Vague learner sentence**: *"This project seems really important and it's free, so I guess it's worth doing even though I'm super busy."*
-- **Domain-language passage**: *"The dollar price is zero, yet the **opportunity cost** is steep—it directly conflicts with my top **priority**. Rather than chasing a **sunk cost**, I will set clear **acceptance criteria**, cap **failure risk**, and protect **compound return**."*
+- **240p Blunt English**: *"This project seems really important and it's free, so I guess I should do it even though I'm busy."*
+- **Everyday Idiomatic English**: *"I don't want to throw good money after bad, and even a ‘free’ yes eats my weekend."*
+- **Domain-Precise RU English**: *"The dollar price is zero, yet the **opportunity cost** is steep—it displaces my top **priority**. Rather than chasing a **sunk cost**, I'll define explicit **acceptance criteria**, cap **failure risk**, and protect **compound return**."*
 
-Once you own **Value** RUs (*priority, trade-off decision, compound return, opportunity cost, sunk cost, failure risk, acceptance criteria, integrity*) and their **associated verbs/adjectives** (*weigh, justify, uphold, cap, reversible, compounding, misaligned*), essays on economics, strategy, ethics, and decision-making become crystal clear.
+Notice how Value language connects sharp everyday idioms (*throw good money after bad*) straight into placed **Value RUs** with **locked native collocations** (`opportunity cost` + `weigh / incur / overlook`; `sunk cost` + `write off / chase`; `acceptance criteria` + `meet / verify`; `integrity` + `uphold / compromise`).
 
-- **Object of Study（语言研究对象）**: The English vocabulary of evaluation and judgment—importance, compounding benefits, hidden costs, risk profiles, purposes, inspectable standards, ethics, and personal meaning.
-- **Original Problem（原始语言问题）**: How to replace blunt evaluative adjectives (*"good"*, *"bad"*, *"important"*, *"worth it"*) with placed **Value RUs** and exact **trade-off verbs**.
-- **Key Boundary（领域语言边界）**: Value names **judgment, standards, and trade-offs**—not market price (`Society → Market`), not emotional attachment (`Mind → Emotion`), and not execution steps (`Work`).
+- **Object of Study（语言研究对象）**: The English vocabulary of evaluation and judgment—priority & trade-offs, compounding benefits, hidden costs, reversible vs. irreversible risk, purpose & alignment, inspectable standards, ethics, and personal meaning.
+- **Validity Boundary（成立条件与边界）**: Value names **judgment, standards, and trade-offs**—never market price (`Society → Market`) and never empty slogans detached from the other seven execution domains.
 
 ## Building the Semantic Model First（先建语义模型，再看 8 个分组）
 
-Every Value term in English serves one of **three evaluative functions**:
+Every Value term in English serves one of **three evaluative engines**:
 
-1. **Trade-off Accounting Vocabulary（权衡账本词汇）**: Weighing upside against hidden price and downside—**Importance**, **Benefit**, **Cost**, and **Risk**.
-2. **Calibration & Guardrail Vocabulary（标尺与底线词汇）**: Defining quality bars and non-negotiable lines—**Standard** and **Ethics**.
-3. **Long-Horizon Compass Vocabulary（长期航向词汇）**: Anchoring choices to direction and lived significance—**Purpose** and **Meaning**.
+1. **Trade-off Accounting（权衡与账本）**: Weighing upside against hidden price and downside—**Importance**, **Benefit**, **Cost**, and **Risk**.
+2. **Calibration & Guardrails（标尺与底线）**: Defining *"done and good"* (**Standard**) and *"lines I will not cross"* (**Ethics**).
+3. **Long-Horizon Compass（长期航向）**: Anchoring choices to direction (**Purpose**) and lived coherence (**Meaning**).
 
 ```text
 [Trade-off Accounting]           [Calibration & Guardrails]      [Long-Horizon Compass]
@@ -33,140 +33,125 @@ Importance + Benefit vs. Cost/Risk ──► Standard + Ethics ──► Purpose
 ```
 
 **Mechanism vs. Convention（语义机制 vs 命名约定）**:
-Separating *opportunity cost* from *cash price*, *sunk cost* from *future upside*, and *acceptance criteria* from *perfectionism* is a core evaluative distinction. Organizing those three functions into **8 Groups** is a practical **recall convention（人为约定）**.
+Separating *opportunity cost* from *$0 cash price*, *sunk cost* from *future upside*, and *reversible experiments* from *irreversible ruin* is a core evaluative mechanism. Dividing those three engines into **8 Groups** is a practical **recall convention（人为约定）**.
 
-| Function | Group | What Distinction It Names | Core Question in Value Language |
+| Engine | Group | What Confusion It Resolves | Core Question in Value Language |
 |---|---|---|---|
-| Accounting | Importance（重要性） | True top priority vs. noisy urgency | What is the critical factor and trade-off? |
-| Accounting | Benefit（收益） | Compounding upside vs. one-off spike | What skill gain or compound return grows here? |
-| Accounting | Cost（成本） | Forgone alternative & time cost vs. sticker price | What opportunity, time, or sunk cost is hidden? |
-| Accounting | Risk（风险） | Reversible probe vs. irreversible downside | What failure or assessment risk sits here? |
-| Guardrails | Standard（标准） | Explicit acceptance criteria vs. vague perfectionism | What benchmark or standard defines "done"? |
-| Guardrails | Ethics（伦理） | Fairness, integrity & ownership vs. expediency | Does this uphold responsibility and integrity? |
-| Compass | Purpose（目的） | Intentional direction vs. borrowed status race | Are daily actions aligned with purpose? |
-| Compass | Meaning（意义） | Lived significance vs. hollow external scorecards | Why does this matter in the larger arc? |
+| Accounting | Importance（重要性） | Labeling five competing items "top priority" | What is the critical factor and real trade-off? |
+| Accounting | Benefit（收益） | Trading compounding assets for one-off spikes | What skill gain or compound return grows here? |
+| Accounting | Cost（成本） | Counting cash price while ignoring forgone paths | What opportunity, time, or sunk cost is hidden? |
+| Accounting | Risk（风险） | Treating cheap reversible tests like irreversible ruin | What failure or assessment risk sits here? |
+| Guardrails | Standard（标准） | Endless anxious polishing vs. explicit ship bars | What acceptance criteria or benchmark defines done? |
+| Guardrails | Ethics（伦理） | Outsourcing human accountability to tools or norms | Does this uphold fairness, ownership, and integrity? |
+| Compass | Purpose（目的） | Executing fast on off-axis tasks | Are daily actions aligned with purpose? |
+| Compass | Meaning（意义） | Winning external scorecards while feeling hollow | Why does this matter in the larger arc? |
 
-## Core Containers & Associated Language（核心容器与关联语言）
+## Core Containers, Exact Collocations & Register Ladders（核心容器、地道搭配与语域阶梯）
 
 ### Importance
-
-Separates **explicit ordering** from **treating everything as urgent**.
 
 #### Priority（优先级）
 
 - **Primary position**: `Value → Importance → Priority`
-- **Distinction**: An explicit ranking that protects #1 by consciously deferring or dropping lower items.
-- **Leaf RUs**: `top priority`, `ranking`, `focus bet`, `non-priority`, `cut line`
-- **Associated language**: *verbs* `rank`, `protect`, `deprioritize`, `cut`; *adjectives* `top`, `competing`, `explicit`, `diluted`
+- **Distinction**: Explicit ordering that protects #1 by consciously deprioritizing everything else.
 - **Associated positions**: `Work → Goal → Outcome Goal`; `Value → Cost → Opportunity Cost`
-- **Common misplacement**: Labeling five items "top priority," which **dilutes** all five.
-- **Use sentences**:
-  - *"If this draft is my **top priority**, what am I explicitly **deprioritizing** this week?"*
-  - *"Without a clear **cut line**, **competing** tasks quietly crowd out what matters."*
+- **Common misplacement**: Labeling five items "top priority," diluting all five.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `top priority` | `protect / rank / dilute / deprioritize` · `explicit, competing` | *"If this book is my **top priority**, what am I explicitly **deprioritizing** this month?"* |
 
 #### Trade-off Decision（取舍决策）
 
 - **Primary position**: `Value → Importance → Trade-off Decision`
-- **Distinction**: Choosing A while explicitly accepting the loss of B—rather than pretending to maximize everything at once.
-- **Leaf RUs**: `trade-off`, `scope cut`, `speed-vs-depth choice`, `deliberate sacrifice`
-- **Associated language**: *verbs* `weigh`, `accept`, `make`, `revisit`; *adjectives* `deliberate`, `explicit`, `painful`, `reversible`
+- **Distinction**: Choosing A while knowingly giving up B—not pretending you can maximize every variable at once.
 - **Associated positions**: `Work → Project → Milestone`; `Value → Cost → Opportunity Cost`
-- **Common misplacement**: Treating an inevitable **trade-off** as a failure of balance.
-- **Use sentences**:
-  - *"Shipping Friday requires an **explicit** **trade-off decision**: cut two minor features to protect clarity."*
-  - *"**Weigh** speed against depth deliberately instead of drifting."*
+- **Common misplacement**: Treating an inevitable trade-off as a personal failure of balance.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `trade-off` | `weigh / accept / make / revisit` · `deliberate, explicit` | *"Cutting two side features was a **deliberate trade-off** to protect shipping quality."* |
 
 #### Critical Factor（关键因素）
 
 - **Primary position**: `Value → Importance → Critical Factor`
-- **Distinction**: The one or two load-bearing variables that govern most of the outcome.
-- **Leaf RUs**: `bottleneck variable`, `deciding factor`, `leverage point`, `key driver`, `crux`
-- **Associated language**: *verbs* `isolate`, `focus on`, `solve`, `overlook`; *adjectives* `load-bearing`, `decisive`, `secondary`, `marginal`
+- **Distinction**: The one or two load-bearing variables governing most of the outcome.
 - **Associated positions**: `Work → Problem → Root Problem`; `Language → Concept → Core Concept`
-- **Common misplacement**: Polishing **marginal** details while leaving the **decisive** **crux** untouched.
-- **Use sentences**:
-  - *"Before tweaking colors, **isolate** the one **load-bearing** **critical factor**."*
-  - *"Solve the **crux** first; **secondary** details fall into place afterward."*
+- **Common misplacement**: Polishing marginal details while leaving the crux unsolved.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `crux / critical factor` | `isolate / solve / overlook` · `load-bearing, decisive` | *"**Isolate** the **load-bearing crux** before polishing secondary details."* |
 
 ### Benefit
-
-Separates **compounding assets** from **short-lived spikes**.
 
 #### Skill Gain（能力收益）
 
 - **Primary position**: `Value → Benefit → Skill Gain`
 - **Distinction**: Portable capability retained permanently regardless of how one project performs.
-- **Leaf RUs**: `transferable skill`, `fluency gain`, `craft upgrade`, `domain mastery`
-- **Associated language**: *verbs* `build`, `retain`, `compound`, `transfer`; *adjectives* `portable`, `durable`, `transferable`, `lasting`
 - **Associated positions**: `Mind → Learning → Deliberate Practice`; `Society → Career → Career Path`
-- **Common misplacement**: Judging a project solely by short-term cash while ignoring **portable** **skill gain**.
-- **Use sentences**:
-  - *"Even if the launch stays small, the **transferable** **skill gain** stays with me."*
-  - *"Favor roles that **compound** **domain mastery** over repetitive busywork."*
+- **Common misplacement**: Judging a project solely by short-term cash while ignoring durable skill gain.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `skill gain` | `compound / retain / transfer` · `portable, durable` | *"Even if the launch stays small, the **portable skill gain** compounds into every future project."* |
 
 #### Network Effect（网络效应）
 
 - **Primary position**: `Value → Benefit → Network Effect`
 - **Distinction**: Value that multiplies as artifacts, readers, or collaborators connect.
-- **Leaf RUs**: `reputation flywheel`, `referral loop`, `shared standard`, `community amplification`
-- **Associated language**: *verbs* `unlock`, `amplify`, `connect`, `compound`; *adjectives* `multiplicative`, `open`, `compounding`, `isolated`
 - **Associated positions**: `Society → Group → Community`; `Society → Platform Ecology → Creator Economy`
-- **Common misplacement**: Keeping useful tools private when sharing could **unlock** a **reputation flywheel**.
-- **Use sentences**:
-  - *"Publishing clear notes openly **unlocks** a **network effect** private folders never build."*
-  - *"Each new collaborator **amplifies** the value of a **shared standard**."*
+- **Common misplacement**: Keeping useful artifacts private when sharing could unlock a reputation flywheel.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `reputation flywheel` | `unlock / build / spin up` · `compounding, open` | *"Shipping clear open guides **unlocks** a **reputation flywheel** private notes never create."* |
 
 #### Compound Return（复利回报）
 
 - **Primary position**: `Value → Benefit → Compound Return`
 - **Distinction**: Gains that feed back into the base—health, trust, reusable templates, language fluency.
-- **Leaf RUs**: `compounding asset`, `long-term payoff`, `flywheel`, `accumulated trust`
-- **Associated language**: *verbs* `accumulate`, `reinvest`, `protect`, `harvest`; *adjectives* `exponential`, `patient`, `durable`, `one-off`
 - **Associated positions**: `Society → Career → Career Path`; `Work → Method → Template`
-- **Common misplacement**: Sacrificing a **compounding asset** for a **one-off** short-term spike.
-- **Use sentences**:
-  - *"Daily language placement feels small today, yet it builds **durable** **compound return** over a year."*
-  - *"Protect **accumulated trust**—it is the highest-yield **flywheel** you own."*
+- **Common misplacement**: Sacrificing a compounding asset for a one-off spike.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `compound return` | `accumulate / protect / reinvest for` · `patient, durable` | *"Daily language reps feel modest today, yet they **accumulate durable compound return** over a year."* |
 
 ### Cost
-
-Separates **hidden opportunity and time costs** from **visible sticker price**.
 
 #### Opportunity Cost（机会成本）
 
 - **Primary position**: `Value → Cost → Opportunity Cost`
-- **Distinction**: The value of the best alternative path silently given up when you commit to this option.
-- **Leaf RUs**: `forgone alternative`, `displaced work`, `hidden price`, `recovery loss`
-- **Associated language**: *verbs* `count`, `weigh`, `incur`, `overlook`; *adjectives* `hidden`, `steep`, `invisible`, `real`
+- **Distinction**: The value of the best alternative path silently displaced by saying yes to this one.
 - **Associated positions**: `Value → Importance → Priority`; `Work → Plan → Timeline`
-- **Common misplacement**: Treating a $0 commitment as "free" while **overlooking** its **steep** **opportunity cost**.
-- **Use sentences**:
-  - *"That side committee costs zero dollars, yet its **hidden** **opportunity cost** is my weekend recovery."*
-  - *"Always name the **forgone alternative** before saying yes."*
+- **Common misplacement**: Treating a $0 commitment as "free."
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `opportunity cost` | `weigh / incur / overlook / count` · `hidden, steep` | *"A zero-dollar committee still carries a **steep opportunity cost** if it displaces weekend recovery."* |
 
 #### Sunk Cost（沉没成本）
 
 - **Primary position**: `Value → Cost → Sunk Cost`
-- **Distinction**: Unrecoverable past time, money, or effort—which must not dictate future investment by itself.
-- **Leaf RUs**: `past investment`, `unrecoverable spend`, `legacy effort`, `sunk-cost trap`
-- **Associated language**: *verbs* `write off`, `recognize`, `abandon`, `chase`; *adjectives* `unrecoverable`, `past`, `irrelevant`, `emotional`
+- **Distinction**: Past unrecoverable time, effort, or money—irrelevant to forward-looking choices.
 - **Associated positions**: `Mind → Cognition → Cognitive Bias`; `Value → Importance → Trade-off Decision`
-- **Common misplacement**: Continuing a dead-end project simply to justify **unrecoverable** **past investment**.
-- **Use sentences**:
-  - *"Those six months are a **sunk cost**; **write them off** and decide strictly from today forward."*
-  - *"Ask the clean test: knowing what I know now, would I start this again?"*
+- **Common misplacement**: Continuing a dead-end bet just to justify six past months.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `sunk cost` | `write off / chase / recognize` · `unrecoverable, past` | *"**Write off** the **sunk cost** and ask honestly: knowing what I know today, would I start this?"* |
 
 #### Time Cost（时间成本）
 
 - **Primary position**: `Value → Cost → Time Cost`
-- **Distinction**: Total calendar and attention hours consumed—including setup, switching, and ongoing maintenance.
-- **Leaf RUs**: `maintenance overhead`, `setup cost`, `switching tax`, `calendar load`
-- **Associated language**: *verbs* `estimate`, `underestimate`, `cap`, `pay`; *adjectives* `ongoing`, `recurring`, `front-loaded`, `hidden`
+- **Distinction**: Total calendar and attention hours consumed—including ongoing maintenance overhead.
 - **Associated positions**: `Work → Plan → Timeline`; `Technology → Tool → Cognitive Tool`
-- **Common misplacement**: Counting only build time while **underestimating** **ongoing** **maintenance overhead**.
-- **Use sentences**:
-  - *"A custom tool has low setup time, but its **recurring** **maintenance overhead** carries a real **time cost**."*
-  - *"**Cap** the **calendar load** on this experiment at four hours."*
+- **Common misplacement**: Counting build time while ignoring recurring maintenance overhead.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `maintenance overhead` | `underestimate / cap / carry` · `ongoing, recurring` | *"A custom tool is quick to build, yet its **recurring maintenance overhead** carries real **time cost**."* |
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch12-opportunity-cost-calc"></div>
@@ -174,123 +159,109 @@ Separates **hidden opportunity and time costs** from **visible sticker price**.
 
 ### Risk
 
-Separates **survivable experiments** from **irreversible downside and blind measurement**.
-
 #### Failure Risk（失败风险）
 
 - **Primary position**: `Value → Risk → Failure Risk`
-- **Distinction**: Likelihood and severity of breakdown—crucially distinguishing cheap reversible bets from irreversible ruin.
-- **Leaf RUs**: `downside`, `blast radius`, `reversible bet`, `irreversible loss`, `margin of safety`
-- **Associated language**: *verbs* `cap`, `mitigate`, `absorb`, `contain`; *adjectives* `reversible`, `irreversible`, `bounded`, `catastrophic`
+- **Distinction**: Probability and severity of breakdown—crucially separating cheap reversible bets from irreversible ruin.
 - **Associated positions**: `Work → Feedback → Error Feedback`; `Society → Institution → Financial System`
-- **Common misplacement**: Treating a **reversible bet** with panic, or taking an **irreversible** risk without a **margin of safety**.
-- **Use sentences**:
-  - *"Because the **blast radius** is tiny and **reversible**, **failure risk** shouldn't delay shipping."*
-  - *"Build a **margin of safety** whenever downside is **irreversible**."*
+- **Common misplacement**: Panicking over a tiny reversible test, or taking an irreversible bet without a margin of safety.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `blast radius` | `cap / contain / limit` · `bounded, reversible` | *"Because the **blast radius** is tiny and **reversible**, ship the test today."* |
+| `margin of safety` | `build in / preserve / erode` · `wide` | *"Never take an **irreversible** bet without a wide **margin of safety**."* |
 
 #### Assessment Risk（评估风险）
 
 - **Primary position**: `Value → Risk → Assessment Risk`
-- **Distinction**: The risk that your own metric, rubric, or intuition is measuring the wrong signal.
-- **Leaf RUs**: `vanity metric`, `blind spot`, `proxy error`, `false positive`, `measurement bias`
-- **Associated language**: *verbs* `expose`, `audit`, `calibrate`, `misread`; *adjectives* `misleading`, `unverified`, `noisy`, `proxy`
+- **Distinction**: The danger that your chosen metric or rubric measures the wrong thing.
 - **Associated positions**: `Mind → Cognition → Cognitive Bias`; `Technology → Data → Dataset`
-- **Common misplacement**: Trusting a **vanity metric** (clicks, hours sat) while real quality erodes.
-- **Use sentences**:
-  - *"Page views create **assessment risk** if readers bounce after ten seconds."*
-  - *"**Audit** the rubric for **proxy error** before scaling."*
+- **Common misplacement**: Trusting a vanity metric while real quality erodes.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `vanity metric` | `distrust / audit / replace` · `misleading, proxy` | *"Raw page views are a **vanity metric** that introduces **assessment risk** if readers bounce in five seconds."* |
 
 #### Uncertainty（不确定性）
 
 - **Primary position**: `Value → Risk → Uncertainty`
-- **Distinction**: Genuine unknowns that cannot be forecasted away—handled via small probes, buffers, and fast feedback.
-- **Leaf RUs**: `unknown variable`, `regime shift`, `ambiguity`, `exploration bet`, `contingency`
-- **Associated language**: *verbs* `navigate`, `probe`, `hedge`, `reduce`; *adjectives* `irreducible`, `high`, `navigable`, `unresolved`
+- **Distinction**: Genuine unknowns handled through small probes, buffers, and fast learning rather than fake spreadsheet certainty.
 - **Associated positions**: `Work → Feedback → Feedback Loop`; `Language → Question → Diagnostic Question`
-- **Common misplacement**: Demanding fake certainty before running a cheap **exploration bet**.
-- **Use sentences**:
-  - *"Under **high** **uncertainty**, run a two-day **probe** to buy real information."*
-  - *"Separate **irreducible** unknowns from questions one quick test can answer."*
+- **Common misplacement**: Demanding 100% certainty before running a cheap exploration probe.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `exploration probe` | `run / fund / learn from` · `cheap, small` | *"Under high **uncertainty**, run a **cheap exploration probe** to buy real data."* |
 
 ### Purpose
-
-Separates **self-authored direction** from **borrowed momentum**.
 
 #### Personal Purpose（个人目的）
 
 - **Primary position**: `Value → Purpose → Personal Purpose`
-- **Distinction**: What you intentionally aim to build, learn, or protect in this chapter of life.
-- **Leaf RUs**: `north star`, `core aim`, `guiding intent`, `season focus`
-- **Associated language**: *verbs* `clarify`, `anchor`, `revisit`, `drift from`; *adjectives* `self-authored`, `borrowed`, `clear`, `evolving`
+- **Distinction**: What you intentionally aim to build, learn, or protect in this season of life.
 - **Associated positions**: `Society → Rule → Social Norm`; `Value → Meaning → Personal Meaning`
-- **Common misplacement**: Chasing a **borrowed** status goal without checking your own **guiding intent**.
-- **Use sentences**:
-  - *"Keep this year's **season focus** **self-authored** instead of copying a **borrowed** script."*
-  - *"**Revisit** your **north star** quarterly so tactics don't hijack direction."*
+- **Common misplacement**: Chasing a borrowed status goal without examining your own aim.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `north star` | `anchor to / revisit / drift from` · `self-authored` | *"Keep your **north star** **self-authored** rather than borrowed from a peer script."* |
 
 #### Goal Alignment（目标对齐）
 
 - **Primary position**: `Value → Purpose → Goal Alignment`
 - **Distinction**: Coherence between daily tasks (`Work`) and overarching purpose (`Value`).
-- **Leaf RUs**: `strategic fit`, `axis check`, `coherence`, `drift`
-- **Associated language**: *verbs* `check`, `align`, `correct`, `drift`; *adjectives* `aligned`, `off-axis`, `coherent`, `scattered`
 - **Associated positions**: `Work → Goal → Process Goal`; `Value → Importance → Priority`
-- **Common misplacement**: Running fast on **off-axis** tasks that look productive yet pull away from your real goal.
-- **Use sentences**:
-  - *"My execution speed is high, but **goal alignment** drifted—time to cut **off-axis** work."*
-  - *"A five-minute Friday **axis check** prevents months of **scattered** effort."*
+- **Common misplacement**: Running fast on off-axis tasks that pull away from your real goal.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `goal alignment` | `audit / restore / drift from` · `coherent, off-axis` | *"Execution speed is high, yet **goal alignment** drifted—cut the **off-axis** tasks."* |
 
 #### Legacy（遗产）
 
 - **Primary position**: `Value → Purpose → Legacy`
-- **Distinction**: Durable work, tools, or care that keeps helping people beyond the immediate moment.
-- **Leaf RUs**: `durable artifact`, `enduring contribution`, `long-term impact`, `body of work`
-- **Associated language**: *verbs* `leave`, `build`, `endure`, `outlast`; *adjectives* `durable`, `lasting`, `ephemeral`, `useful`
+- **Distinction**: Durable work, tools, or care that continues helping others beyond the immediate news cycle.
 - **Associated positions**: `Work → Project → Project Artifact`; `Value → Benefit → Compound Return`
-- **Common misplacement**: Spending all energy on **ephemeral** feeds while neglecting a **durable** **body of work**.
-- **Use sentences**:
-  - *"Invest part of every week in a **durable** **body of work** that **outlasts** the daily feed."*
-  - *"Useful open tools create **lasting** **impact**."*
+- **Common misplacement**: Spending all energy on ephemeral feeds while starving a durable body of work.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `body of work` | `build / invest in / leave` · `durable, lasting` | *"Protect hours every week for a **durable body of work** that outlasts daily feeds."* |
 
 ### Standard
-
-Separates **explicit quality bars** from **endless perfectionism or sloppy shortcuts**.
 
 #### Acceptance Criteria（验收标准）
 
 - **Primary position**: `Value → Standard → Acceptance Criteria`
-- **Distinction**: Concrete, checkable conditions declaring an output genuinely ready to ship.
-- **Leaf RUs**: `ship bar`, `definition of done`, `pass condition`, `check rubric`, `release gate`
-- **Associated language**: *verbs* `define`, `meet`, `verify`, `raise`; *adjectives* `binary`, `explicit`, `verifiable`, `moving`
+- **Distinction**: Explicit, binary conditions declaring an output genuinely ready to ship.
 - **Associated positions**: `Work → Project → Milestone`; `Technology → Workflow → AI Workflow`
-- **Common misplacement**: Polishing forever out of anxiety because the **ship bar** was never written down.
-- **Use sentences**:
-  - *"Write three **verifiable** **acceptance criteria** up front—once all three pass, ship."*
-  - *"Avoid **moving** the **definition of done** mid-sprint."*
+- **Common misplacement**: Polishing forever out of anxiety because no ship bar was written down.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `acceptance criteria` | `define / meet / verify / lock` · `binary, verifiable` | *"It meets all four **verifiable acceptance criteria**—ship it instead of polishing forever."* |
 
 #### Benchmark（基准）
 
 - **Primary position**: `Value → Standard → Benchmark`
-- **Distinction**: An honest external reference point calibrating actual quality or performance.
-- **Leaf RUs**: `reference point`, `baseline`, `gold standard`, `peer comparison`, `eval baseline`
-- **Associated language**: *verbs* `measure against`, `establish`, `beat`, `calibrate`; *adjectives* `honest`, `external`, `relevant`, `outdated`
+- **Distinction**: An honest external reference point calibrating actual quality.
 - **Associated positions**: `Technology → Data → Dataset`; `Language → Argument → Evidence`
-- **Common misplacement**: Measuring quality by how hard it felt to make instead of an **external** **benchmark**.
-- **Use sentences**:
-  - *"**Measure** the draft **against** an **honest** **benchmark**, not against how tired you felt writing it."*
-  - *"Establish a clean **baseline** before claiming an upgrade improved results."*
+- **Common misplacement**: Judging quality by how hard it felt to make instead of an honest benchmark.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `benchmark` | `measure against / establish / calibrate to` · `honest, external` | *"**Measure** the draft **against** an **honest external benchmark**, not against how exhausted you felt."* |
 
 #### Quality Standard（质量标准）
 
 - **Primary position**: `Value → Standard → Quality Standard`
 - **Distinction**: The baseline craft bar you uphold—independent of algorithmic reach (`Society`) or speed (`Technology`).
-- **Leaf RUs**: `craft bar`, `rigor`, `editorial bar`, `precision`, `reliability floor`
-- **Associated language**: *verbs* `uphold`, `raise`, `compromise`, `enforce`; *adjectives* `high`, `consistent`, `sloppy`, `non-negotiable`
 - **Associated positions**: `Society → Platform Ecology → Creator Economy`; `Value → Ethics → Integrity`
-- **Common misplacement**: Letting low platform reach convince you your **quality standard** failed.
-- **Use sentences**:
-  - *"Separate algorithm clicks from **quality standard**: reach was low, yet the argument met our **editorial bar**."*
-  - *"Never **compromise** your **reliability floor** just to hit an arbitrary date."*
+- **Common misplacement**: Letting low platform reach convince you your quality standard failed.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `editorial bar` | `uphold / raise / compromise` · `non-negotiable` | *"Separate clicks from our **editorial bar**: reach was quiet, yet the citations and structure held up."* |
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch12-value-standard-matrix"></div>
@@ -298,115 +269,116 @@ Separates **explicit quality bars** from **endless perfectionism or sloppy short
 
 ### Ethics
 
-Separates **sustainable integrity** from **short-term convenience**.
-
 #### Responsibility（责任）
 
 - **Primary position**: `Value → Ethics → Responsibility`
 - **Distinction**: Owning foreseeable outcomes of your actions and tools without absorbing what lies outside your control.
-- **Leaf RUs**: `ownership`, `accountability`, `stewardship`, `duty of care`
-- **Associated language**: *verbs* `own`, `accept`, `delegate`, `dodge`; *adjectives* `clear`, `shared`, `personal`, `foreseeable`
 - **Associated positions**: `Technology → Workflow → Hybrid Workflow`; `Relationship → Boundary → Emotional Boundary`
-- **Common misplacement**: Dodging **accountability** (*"the AI wrote it"*) or absorbing blame for external structures.
-- **Use sentences**:
-  - *"Even in an AI-assisted draft, factual accuracy remains my **personal** **responsibility**."*
-  - *"Clear **ownership** prevents **shared** tasks from falling through the cracks."*
+- **Common misplacement**: Dodging ownership (*"the AI wrote it"*) or absorbing blame for external structures.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `accountability` | `own / uphold / dodge` · `human, personal` | *"Even in an AI-assisted draft, factual accuracy remains my **personal accountability**."* |
 
 #### Fairness（公平）
 
 - **Primary position**: `Value → Ethics → Fairness`
 - **Distinction**: Transparent, symmetric distribution of rules, credit, and burdens across roles.
-- **Leaf RUs**: `reciprocity`, `transparent rule`, `equitable split`, `credit sharing`
-- **Associated language**: *verbs* `uphold`, `test`, `ensure`, `tilt`; *adjectives* `symmetric`, `transparent`, `equitable`, `one-sided`
 - **Associated positions**: `Relationship → Cooperation → Teamwork`; `Society → Rule → Legal Rule`
-- **Common misplacement**: Calling a **one-sided** deal "fair" simply because it favors your side.
-- **Use sentences**:
-  - *"Run the symmetry check: would this **split** still look **fair** if our roles were reversed?"*
-  - *"**Transparent** **credit sharing** keeps long-term teams intact."*
+- **Common misplacement**: Calling a one-sided deal fair simply because it favors your side.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `equitable split` | `negotiate / verify / uphold` · `transparent, symmetric` | *"Test **fairness** with role reversal: would this **split** still look **symmetric** from their chair?"* |
 
 #### Integrity（诚信）
 
 - **Primary position**: `Value → Ethics → Integrity`
 - **Distinction**: Coherence between claims, evidence, and private conduct—even when shortcuts look invisible.
-- **Leaf RUs**: `honesty`, `intellectual honesty`, `source fidelity`, `credibility`, `trustworthiness`
-- **Associated language**: *verbs* `protect`, `demonstrate`, `compromise`, `earn`; *adjectives* `uncompromising`, `verifiable`, `consistent`, `hollow`
 - **Associated positions**: `Language → Argument → Evidence`; `Relationship → Trust → Reliability`
-- **Common misplacement**: Inflating claims or hiding caveats for a short-term win that erodes **credibility**.
-- **Use sentences**:
-  - *"**Intellectual honesty** means stating counterexamples openly instead of burying them."*
-  - *"Never fabricate a citation—**source fidelity** is the bedrock of **integrity**."*
+- **Common misplacement**: Inflating claims or hiding caveats for a short-term win that erodes credibility.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `intellectual honesty` | `uphold / practice / compromise` · `uncompromising` | *"**Intellectual honesty** means stating counterexamples openly instead of hiding them."* |
 
 ### Meaning
-
-Separates **lived coherence** from **hollow external checklists**.
 
 #### Personal Meaning（个人意义）
 
 - **Primary position**: `Value → Meaning → Personal Meaning`
-- **Distinction**: The lived sense that your work connects to something genuinely worth caring about.
-- **Leaf RUs**: `calling`, `intrinsic worth`, `resonance`, `fulfillment`
-- **Associated language**: *verbs* `discover`, `cultivate`, `lose`, `reconnect with`; *adjectives* `genuine`, `hollow`, `deep`, `self-chosen`
+- **Distinction**: The lived sense that your effort connects to something genuinely worth caring about.
 - **Associated positions**: `Mind → Desire & Motivation → Intrinsic Motivation`; `Value → Purpose → Personal Purpose`
-- **Common misplacement**: Checking every external box (`Society`) while starving **personal meaning**.
-- **Use sentences**:
-  - *"The market rate is strong, yet the project feels **hollow** because it lacks **personal meaning**."*
-  - *"Meaning is rarely found passively; you **cultivate** it through honest craft."*
+- **Common misplacement**: Winning every external metric while starving personal meaning.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `personal meaning` | `cultivate / reconnect with / lose` · `genuine, self-chosen` | *"Strong market pay still feels hollow when the work lacks **personal meaning**."* |
 
 #### Purpose Alignment（目的一致）
 
 - **Primary position**: `Value → Meaning → Purpose Alignment`
-- **Distinction**: Harmony between daily habits, relationships, work, and core values.
-- **Leaf RUs**: `value coherence`, `inner alignment`, `congruence`, `integrity of schedule`
-- **Associated language**: *verbs* `restore`, `audit`, `align`, `conflict with`; *adjectives* `coherent`, `congruent`, `fragmented`, `sustainable`
+- **Distinction**: Harmony between daily hours, relationships, and core values.
 - **Associated positions**: `Value → Purpose → Goal Alignment`; `Work → Plan → Timeline`
-- **Common misplacement**: Treating a schedule that contradicts your values as a time-management bug.
-- **Use sentences**:
-  - *"Audit your calendar for **purpose alignment**: do your hours match what you claim to care about?"*
-  - *"**Congruent** routines require far less willpower to sustain."*
+- **Common misplacement**: Treating a value-conflicting calendar as a time-management problem.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `value coherence` | `audit / restore / protect` · `congruent` | *"Audit your calendar for **value coherence**: do your hours match what you claim matters?"* |
 
 #### Narrative Significance（叙事意义）
 
 - **Primary position**: `Value → Meaning → Narrative Significance`
-- **Distinction**: How a chapter—including setbacks—integrates into the longer arc of growth you are authoring.
-- **Leaf RUs**: `turning point`, `lesson learned`, `growth chapter`, `meaningful arc`
-- **Associated language**: *verbs* `integrate`, `interpret`, `honor`, `frame`; *adjectives* `formative`, `hard-won`, `coherent`, `wasted`
+- **Distinction**: How a difficult chapter integrates into the larger arc of growth you are authoring.
 - **Associated positions**: `Language → Narrative → Personal Narrative`; `Mind → Self → Self-narrative`
-- **Common misplacement**: Treating every failed bet as wasted time rather than a **formative** **turning point**.
-- **Use sentences**:
-  - *"That stalled draft became a **formative** **turning point** once I integrated its **lesson learned**."*
-  - *"**Narrative significance** turns raw setbacks into a **coherent** arc."*
+- **Common misplacement**: Treating every setback as wasted time rather than a formative lesson.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `formative chapter` | `integrate / frame / draw from` · `hard-won` | *"That failed launch became a **formative chapter** once it taught us to build real feedback loops."* |
+
+**Register & Precision Ladder（语域阶梯）**:
+
+| 240p Blunt | Natural Everyday Idiom | Domain-Precise RU Sentence |
+|---|---|---|
+| *"I spent 6 months on it, I can't quit."* | *"Don't throw good money after bad."* | *"**Write off** the **sunk cost** and evaluate forward **opportunity cost** cleanly."* |
+| *"It's still not perfect."* | *"Don't let perfect be the enemy of good."* | *"It meets our **binary acceptance criteria**—ship it instead of delaying feedback."* |
+| *"The AI wrote that mistake."* | *"Passing the buck."* | *"Tools accelerate drafting, yet final **accountability** and **integrity** stay human."* |
+
+## Stress-Testing Trade-Offs & Value Compass（价值权衡相变与罗盘沙盘）
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch12-tradeoff-phase-lab"></div>
+:::
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch12-value-compass-sim"></div>
+:::
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch12-val-edge-builder"></div>
+:::
 
 ## Reading a Full Causal Chain in Value Language（用领域语言读通完整因果链）
 
-> *"Chasing a **sunk cost** hid the **steep** **opportunity cost** of staying on an **off-axis** project. Once I defined explicit **acceptance criteria**, capped **failure risk**, and restored **goal alignment**, every weekly hour began generating **compound return**."*
-
-```text
-unexamined sunk cost (Cost)
-→ hidden opportunity cost (Cost)
-→ explicit acceptance criteria & capped failure risk (Standard / Risk)
-→ restored goal alignment (Purpose)
-→ durable compound return (Benefit)
-```
+> *"Chasing a **sunk cost** hid the **steep opportunity cost** of staying on an **off-axis** project. Once I **wrote off** past effort, defined **verifiable acceptance criteria**, capped **failure risk**, and restored **goal alignment**, every weekly hour began **accumulating compound return**."*
 
 ## Language Transfer & Counterexample Check（变式、反例与语言边界检验）
 
-1. **RU vs. Associated Language（词性边界检验）**: In *"We must **write off** that **sunk cost** and **uphold** our **editorial bar**,"* which phrases sit on the RU Tree spine?
-   - *Answer*: `sunk cost` (`Value → Cost → Sunk Cost`) and `editorial bar` (`Value → Standard → Quality Standard`) are **RUs**; `write off` and `uphold` are **Associated Verbs**.
-2. **Primary vs. Associated Position（主位置 vs 关联位置变式）**: Where does `opportunity cost` sit first, and where does it connect?
-   - *Answer*: Primary: `Value → Cost → Opportunity Cost`; Associated: `Value → Importance → Priority` and `Work → Plan → Timeline`.
-3. **Domain Boundary Counterexample（领域边界反例）**: *"All eight domain languages are now clear individually—yet when a real English essay or complex conversation mixes four domains in one paragraph, how do I zoom out and see the entire eight-domain network at once?"*
-   - *Answer*: That exact need closes Stage 3 with the **Eight-Theme Panoramic Synthesis**.
+1. **Collocation Trap Check**: Why does *"I want to protect my sunk cost"* guarantee bad decisions?
+   - *Fix*: You **write off** a **sunk cost** and **protect** forward **compound return** and **top priority**.
+2. **Domain Boundary Counterexample**: All eight domain languages are now clear individually—yet when a real English essay mixes four domains in one paragraph, how do you zoom out and see the full eight-domain network at once?
+   - *Fix*: That exact need closes Stage 3 with the **Eight-Theme Panoramic Synthesis**.
 
 ## Chapter Output & Next Tension（本章输出与下一张力）
 
 ```text
-Vague: "Is this good / important / worth it?"
-Placed Value Language:
-  RU (Priority / Opportunity Cost / Sunk Cost / Acceptance Criteria / Integrity / Compound Return)
-  + Associated Verb/Adj (weigh / write off / uphold / cap / reversible / compounding)
-  → sharp, owned evaluative English
+Blunt 240p: "Is this good / important / worth it?"
+Idiomatic:  "Don't throw good money after bad / Passing the buck."
+Placed RU:  [Priority / Opportunity Cost / Sunk Cost / Acceptance Criteria / Integrity / Compound Return]
+            + [locked native verb: weigh / write off / meet / uphold / accumulate]
 ```
 
-::: {.callout-note title="Next Tension（继续推进：八种领域语言都齐了，如何把整张语言地图收束成一眼可调用的全景？）"}
-All eight domain languages (`Body → Mind → Language → Work → Relationship → Society → Technology → Value`) have now grown sequentially out of concrete language limits. Next, zoom out to see the **Eight-Theme Map** as one unified personal language system.
+::: {.callout-note title="Next Tension（继续推进：八种领域语言都已深打磨完毕，现在把整张语言网络收束成全景）"}
+All eight domain languages (`Body → Mind → Language → Work → Relationship → Society → Technology → Value`) have now grown sequentially out of concrete linguistic limits. Next, zoom out to see the **Eight-Theme Map** as one unified personal language system.
 :::

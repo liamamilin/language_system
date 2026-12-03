@@ -2,30 +2,30 @@
 title: "Technology Toolbox（技术工具箱）"
 ---
 
-::: {.callout-important title="Growth Tension from Society（生长张力：社会结构的语言齐了，如何谈论软件、数据、自动化与 AI 工作流？）"}
-**Why this domain language comes next:** Society language named organizations, markets, and platform ecologies. Yet when you read technical docs, debug a broken workflow, or work with AI, vague words like *"the app is broken"*, *"AI is smart"*, or *"the tech failed"* blur completely different layers together. To read and speak accurately about technical mediation, **Technology** domain language must grow out of Society.
+::: {.callout-important title="Growth Tension from Society（生长张力：社会结构的语言齐了，软件、数据管道、自动化与 AI 工作流怎么谈论？）"}
+**Why this domain language comes next:** Society language named organizations, markets, and platform rules. Yet when you debug a broken dashboard, evaluate an AI workflow, or choose between a script and an LLM, vague words like *"the app is buggy"* or *"AI is smart"* blur completely different technical layers together. To read technical docs and speak sharply about mediated action, **Technology** domain language must grow out of Society.
 :::
 
 ## Starting From a Real Language Bottleneck（从真实语言卡点出发）
 
-Compare two English descriptions of the exact same AI or software issue:
+Compare three ways of describing the exact same software or AI failure in English:
 
-- **Vague learner sentence**: *"The AI tool is buggy and our dashboard is broken again."*
-- **Domain-language passage**: *"The **language model** drafted fluent text, but our **hybrid workflow** lacked a verification gate—and the chart error came from an upstream **data pipeline** dropping rows, not a **frontend** bug."*
+- **240p Blunt English**: *"The AI tool is buggy and our dashboard is broken again."*
+- **Everyday Idiomatic English**: *"Garbage in, garbage out—the chart looks off because the upstream feed broke, and the AI made up a number."*
+- **Domain-Precise RU English**: *"An upstream **data pipeline** suffered **schema drift**, feeding **stale** records into our **API**. Because the **AI workflow** lacked a **deterministic validation gate**, the **language model** **hallucinated** a fluent figure that reached the **frontend**."*
 
-Once you own **Technology** RUs (*language model, embedding model, data pipeline, API, rule-based automation, hybrid workflow*) and their **associated verbs/adjectives** (*query, ingest, automate, verify, deterministic, probabilistic, brittle*), technical essays, changelogs, and AI architecture discussions become crisp and immediately readable.
+Notice how Technology language connects everyday engineering idioms (*garbage in, garbage out*) straight into placed **Technology RUs** with **locked native collocations** (`data pipeline` + `ingest / suffer schema drift`; `validation gate` + `halt / enforce`; `language model` + `ground / hallucinate`; `rule-based automation` + `route / trigger`).
 
-- **Object of Study（语言研究对象）**: The English vocabulary of technical mediation—tools, software interfaces, AI models, data structures/pipelines, systems, platforms, automation, and end-to-end workflows.
-- **Original Problem（原始语言问题）**: How to name *which technical layer* is acting or failing instead of lumping UI, data, APIs, and AI models into *"the tool."*
-- **Key Boundary（领域语言边界）**: Technology names **technical mediation and leverage**, not whether an outcome is worthwhile, acceptable, or ethical (`Value`, next chapter).
+- **Object of Study（语言研究对象）**: The English vocabulary of technical mediation—tools, applications & UI components, AI models, datasets/schemas/pipelines, backend/frontend/APIs, cloud/API/dev platforms, deterministic automation, and manual/AI/hybrid workflows.
+- **Validity Boundary（成立条件与边界）**: Technology names **technical mediation, reliability, and leverage**—never whether an automated outcome is worthwhile, fair, or ethical (`Value`, next chapter).
 
 ## Building the Semantic Model First（先建语义模型，再看 8 个分组）
 
-Every Technology term in English belongs to one of **three technical layers**:
+Every Technology term in English sits in one of **three technical layers**:
 
-1. **Surface & Capabilities Vocabulary（触手与能力词汇）**: What you directly touch or call—**Tool**, **Software**, and probabilistic **AI Model**.
-2. **Substrate & Plumbing Vocabulary（数据与底座词汇）**: What runs underneath—**Data**, interconnected **System**, and hosted **Technology Platform**.
-3. **Orchestration Vocabulary（编排与杠杆词汇）**: How pieces chain together—**Automation** and end-to-end **Workflow**.
+1. **Surface & Capabilities（触手与能力层）**: What you directly touch or call—**Tool**, **Software**, and probabilistic **AI Model**.
+2. **Substrate & Plumbing（数据与底座层）**: What runs silently underneath—**Data**, interconnected **System**, and hosted **Technology Platform**.
+3. **Orchestration & Guardrails（编排与闸门层）**: How pieces chain safely—**Automation** and end-to-end **Workflow**.
 
 ```text
 [Surface & Capabilities]        [Substrate & Plumbing]          [Orchestration]
@@ -33,288 +33,255 @@ Tool + Software + AI Model ◄──► Data + System + Tech Platform ──► 
 ```
 
 **Mechanism vs. Convention（语义机制 vs 命名约定）**:
-Distinguishing *frontend UI* from *data pipeline*, and *probabilistic AI generation* from *deterministic rule-based automation*, is a real technical distinction. Grouping those three layers into **8 Groups** is a practical **recall convention（人为约定）**.
+Separating *deterministic rules/scripts* from *probabilistic AI models*, and *upstream data pipelines* from *frontend display*, is a real engineering necessity. Grouping those three layers into **8 Groups** is a practical **recall convention（人为约定）**.
 
-| Layer | Group | What Distinction It Names | Core Question in Technology Language |
+| Layer | Group | What Confusion It Resolves | Core Question in Technology Language |
 |---|---|---|---|
-| Surface | Tool（工具） | Purpose-built extension vs. missing habit | Which human action does this tool extend? |
-| Surface | Software（软件） | Whole application scope vs. single UI widget | Is the issue the app or one UI component? |
-| Surface | AI Model（AI 模型） | Probabilistic generation vs. verified truth | Which model capability fits this step? |
-| Substrate | Data（数据） | Dataset vs. schema structure vs. ingestion pipeline | Did the dataset, schema, or pipeline fail? |
-| Substrate | System（系统） | Backend logic vs. frontend UI vs. API contract | Which system layer owns this behavior? |
-| Substrate | Technology Platform（技术平台） | Hosted cloud/API/dev infrastructure vs. local app | What platform lock-in or limit applies? |
-| Orchestration | Automation（自动化） | Deterministic scripts/rules vs. unattended drift | Is this deterministic enough to automate? |
-| Orchestration | Workflow（工作流） | End-to-end human-machine loop vs. single prompt | Where do input, model, and verification sit? |
+| Surface | Tool（工具） | Hoping a new app fixes a missing habit | Which human action does this tool extend? |
+| Surface | Software（软件） | Blaming the whole app for one clumsy UI widget | Is the issue app scope or one UI component? |
+| Surface | AI Model（AI 模型） | Treating probabilistic fluency as verified truth | Which model capability fits—and where can it drift? |
+| Substrate | Data（数据） | Blaming charts when upstream schema drift broke ingest | Did the dataset, schema, or pipeline fail? |
+| Substrate | System（系统） | Lumping backend, frontend, and API into one blob | Which system layer actually failed? |
+| Substrate | Technology Platform（技术平台） | Ignoring vendor lock-in and API quotas | What platform coupling am I inheriting? |
+| Orchestration | Automation（自动化） | Using a probabilistic LLM where a deterministic rule fits | Should this be a deterministic script/rule or AI? |
+| Orchestration | Workflow（工作流） | Treating one chat prompt as a production workflow | Where do grounding, generation, and human sign-off sit? |
 
-## Core Containers & Associated Language（核心容器与关联语言）
+## Core Containers, Exact Collocations & Register Ladders（核心容器、地道搭配与语域阶梯）
 
 ### Tool
-
-Separates **the specific job a tool extends** from **hype or procrastination**.
 
 #### Cognitive Tool（认知工具）
 
 - **Primary position**: `Technology → Tool → Cognitive Tool`
-- **Distinction**: Tools extending thinking, mapping, and memory retrieval (outliners, diagrams, spaced repetition).
-- **Leaf RUs**: `outliner`, `mind map`, `spaced-repetition deck`, `calculator`, `notebook`
-- **Associated language**: *verbs* `offload`, `map`, `retrieve`, `externalize`; *adjectives* `lightweight`, `distraction-free`, `bloated`, `frictionless`
+- **Distinction**: Tools extending thinking, mapping, and memory retrieval (outliners, diagrams, calculators).
 - **Associated positions**: `Mind → Memory → Working Memory`; `Language → Text → Document`
-- **Common misplacement**: Treating **bloated** tool customization as actual thinking.
-- **Use sentences**:
-  - *"A **lightweight** **cognitive tool** should **externalize** **working memory**, not create new upkeep."*
-  - *"Use an **outliner** to **map** the argument before drafting prose."*
+- **Common misplacement**: Spending hours styling a note app instead of thinking.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `cognitive tool` | `offload onto / externalize with / over-configure` · `lightweight, frictionless` | *"A **lightweight cognitive tool** should **externalize** working memory, not become a new chore."* |
 
 #### Productivity Tool（效率工具）
 
 - **Primary position**: `Technology → Tool → Productivity Tool`
-- **Distinction**: Tools coordinating calendars, tasks, and reminders.
-- **Leaf RUs**: `task manager`, `calendar`, `time tracker`, `kanban board`, `reminder app`
-- **Associated language**: *verbs* `track`, `schedule`, `sync`, `over-configure`; *adjectives* `simple`, `overbuilt`, `shared`, `reliable`
+- **Distinction**: Tools tracking tasks, calendars, and shared cadence.
 - **Associated positions**: `Work → Task → Recurring Task`; `Relationship → Cooperation → Coordination`
-- **Common misplacement**: Blaming a **task manager** when the missing element is a `Work → Recurring Task`.
-- **Use sentences**:
-  - *"Don't **over-configure** the **productivity tool** before stabilizing your weekly review habit."*
-  - *"A **shared** **kanban board** makes **coordination** visible without extra meetings."*
+- **Common misplacement**: Switching task apps when the real gap is a missing `Recurring Task`.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `task manager` | `sync / maintain / overbuild` · `shared, lean` | *"The **task manager** isn't broken—our weekly review cadence slipped."* |
 
 #### Creative Tool（创作工具）
 
 - **Primary position**: `Technology → Tool → Creative Tool`
-- **Distinction**: Tools for drafting, illustrating, editing, and publishing media artifacts.
-- **Leaf RUs**: `editor`, `design canvas`, `audio suite`, `diagram tool`, `publishing engine`
-- **Associated language**: *verbs* `draft`, `render`, `export`, `iterate`; *adjectives* `responsive`, `versatile`, `clunky`, `expressive`
+- **Distinction**: Tools for drafting, illustrating, editing, and publishing artifacts.
 - **Associated positions**: `Work → Project → Project Artifact`; `Language → Text → Document`
-- **Common misplacement**: Delaying v1 until you master every niche feature of a **creative tool**.
-- **Use sentences**:
-  - *"Pick a **responsive** **editor** and **export** a rough v1 fast."*
-  - *"A **creative tool** multiplies iteration speed; it doesn't replace clear structure."*
+- **Common misplacement**: Delaying v1 until you master every niche shortcut.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `publishing engine` | `render / export / configure` · `reproducible, clean` | *"Our Quarto **publishing engine** renders clean HTML from plain Markdown."* |
 
 ### Software
-
-Separates **overall application boundaries** from **local interface components**.
 
 #### Application（应用）
 
 - **Primary position**: `Technology → Software → Application`
 - **Distinction**: A packaged software product designed around a bounded set of user jobs.
-- **Leaf RUs**: `web app`, `desktop client`, `CLI tool`, `mobile app`, `editor`
-- **Associated language**: *verbs* `install`, `configure`, `integrate`, `migrate`; *adjectives* `native`, `cross-platform`, `lightweight`, `bloated`
 - **Associated positions**: `Technology → System → Frontend`; `Value → Cost → Time Cost`
-- **Common misplacement**: Forcing one **application** to handle jobs outside its core design.
-- **Use sentences**:
-  - *"We're fighting this **web app** because we stretched it past its core scope."*
-  - *"A fast **CLI tool** beats a **bloated** GUI for batch checks."*
+- **Common misplacement**: Forcing one general app to perform five specialized jobs poorly.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `CLI tool` | `invoke / pipe / script` · `fast, zero-dep` | *"A **zero-dep CLI tool** validates forty files in one second."* |
 
 #### UI Component / Widget（界面组件）
 
 - **Primary position**: `Technology → Software → UI Component / Widget`
-- **Distinction**: A specific interactive element on screen (button, modal, filter, table, slider).
-- **Leaf RUs**: `button`, `input field`, `modal`, `dropdown`, `interactive card`
-- **Associated language**: *verbs* `click`, `toggle`, `render`, `disable`; *adjectives* `interactive`, `accessible`, `responsive`, `cluttered`
+- **Distinction**: A specific interactive surface element (slider, modal, filter, interactive card).
 - **Associated positions**: `Technology → System → Frontend`; `Language → Instruction → Instruction Template`
-- **Common misplacement**: Condemning an entire **application** when one **cluttered** **UI component** causes user error.
-- **Use sentences**:
-  - *"The data is accurate; that single **dropdown** **widget** is confusing users."*
-  - *"Keep every **interactive card** **responsive** and **accessible** on mobile."*
+- **Common misplacement**: Condemning an entire system when one confusing UI widget causes user error.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `UI widget` | `mount / toggle / style` · `responsive, accessible` | *"The backend payload is fine; that one cluttered **UI widget** caused the misclick."* |
 
 ### AI Model
-
-Separates **probabilistic generation capabilities** from **deterministic truth**.
 
 #### Language Model（语言模型）
 
 - **Primary position**: `Technology → AI Model → Language Model`
-- **Distinction**: A probabilistic next-token model strong at drafting, synthesis, and translation—yet capable of confident hallucination when ungrounded.
-- **Leaf RUs**: `LLM`, `context window`, `token`, `hallucination`, `completion`
-- **Associated language**: *verbs* `prompt`, `ground`, `generate`, `hallucinate`; *adjectives* `fluent`, `probabilistic`, `grounded`, `unverified`
+- **Distinction**: A probabilistic next-token engine superb at drafting and synthesis, yet prone to confident **hallucination** when ungrounded.
 - **Associated positions**: `Language → Instruction → Prompt`; `Language → Argument → Evidence`
-- **Common misplacement**: Treating **fluent** **completion** text as verified `Evidence`.
-- **Use sentences**:
-  - *"A **language model** excels at **fluent** drafting, but **unverified** claims still risk **hallucination**."*
-  - *"Keep the **context window** focused so output stays **grounded**."*
+- **Common misplacement**: Treating fluent prose as verified primary evidence.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `language model` | `prompt / ground / evaluate` · `probabilistic, fluent` | *"A **language model** drafts fast, yet ungrounded outputs still risk **hallucination**."* |
+| `context window` | `fill / prune / keep focused` · `cluttered, clean` | *"Pruning irrelevant files keeps the **context window** sharp."* |
 
 #### Image Model（图像模型）
 
 - **Primary position**: `Technology → AI Model → Image Model`
-- **Distinction**: Generative visual model suited for concept art, mockups, and illustrations—not empirical charts or documentary proof.
-- **Leaf RUs**: `visual prompt`, `style reference`, `mockup`, `illustration`, `aspect ratio`
-- **Associated language**: *verbs* `generate`, `composite`, `refine`, `iterate`; *adjectives* `stylized`, `synthetic`, `photorealistic`, `illustrative`
+- **Distinction**: Generative visual model suited for concept covers and illustrations—never empirical charts or documentary proof.
 - **Associated positions**: `Technology → Tool → Creative Tool`; `Value → Ethics → Integrity`
-- **Common misplacement**: Using **synthetic** imagery where factual data plots belong.
-- **Use sentences**:
-  - *"Use an **image model** for **illustrative** covers, and use real plotting code for data."*
-  - *"Pass a clean **style reference** to keep visual tone consistent."*
+- **Common misplacement**: Using synthetic imagery where real data plots belong.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `image model` | `generate with / iterate on / reference` · `illustrative, synthetic` | *"Use an **image model** for conceptual covers, and real code for quantitative charts."* |
 
 #### Embedding Model（嵌入模型）
 
 - **Primary position**: `Technology → AI Model → Embedding Model`
-- **Distinction**: Encodes text or media into semantic vectors for similarity search—distinct from logical verification.
-- **Leaf RUs**: `vector`, `semantic search`, `similarity score`, `retrieval index`, `chunk embedding`
-- **Associated language**: *verbs* `embed`, `index`, `retrieve`, `rank`; *adjectives* `semantic`, `nearest`, `relevant`, `approximate`
+- **Distinction**: Encodes text into vectors for semantic similarity search—distinct from logical verification.
 - **Associated positions**: `Technology → Data → Data Structure`; `Technology → Workflow → AI Workflow`
-- **Common misplacement**: Equating high **similarity score** with factual entailment.
-- **Use sentences**:
-  - *"An **embedding model** **retrieves** **semantically** related passages fast, but it doesn't verify truth."*
-  - *"Poor chunking degrades **semantic search** before the LLM even runs."*
+- **Common misplacement**: Equating high vector similarity with factual entailment.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `semantic search` | `index / retrieve via / tune` · `approximate, fast` | *"**Semantic search** finds related paragraphs fast, yet it doesn't verify which claim is true."* |
 
 ### Data
-
-Separates **source records**, **schema organization**, and **transport pipelines**.
 
 #### Dataset（数据集）
 
 - **Primary position**: `Technology → Data → Dataset`
-- **Distinction**: A bounded collection of records carrying explicit scope, sampling rules, and freshness dates.
-- **Leaf RUs**: `corpus`, `record table`, `sample`, `benchmark set`, `ground truth`
-- **Associated language**: *verbs* `curate`, `clean`, `sample`, `audit`; *adjectives* `fresh`, `stale`, `clean`, `biased`
+- **Distinction**: A bounded collection of records with explicit scope, sampling rules, and freshness dates.
 - **Associated positions**: `Language → Argument → Evidence`; `Value → Risk → Assessment Risk`
-- **Common misplacement**: Citing a tidy chart from a **stale** or **biased** **dataset**.
-- **Use sentences**:
-  - *"Always **audit** a **dataset**'s scope and freshness before citing it as **ground truth**."*
-  - *"Small, **clean** **benchmark sets** beat huge noisy dumps."*
+- **Common misplacement**: Citing a tidy chart built on a stale or biased dataset.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `dataset` | `audit / curate / sample / refresh` · `stale, clean, biased` | *"**Audit** the **dataset**'s freshness and sampling scope before quoting its chart."* |
 
 #### Data Structure（数据结构）
 
 - **Primary position**: `Technology → Data → Data Structure`
-- **Distinction**: How fields, keys, and relations are organized—governing what queries are fast or impossible.
-- **Leaf RUs**: `schema`, `JSON object`, `tree`, `index`, `relational table`
-- **Associated language**: *verbs* `model`, `normalize`, `query`, `validate`; *adjectives* `structured`, `flat`, `nested`, `rigid`
+- **Distinction**: How fields, keys, and hierarchies are organized—governing what queries are trivial or impossible.
 - **Associated positions**: `Language → Concept → Definition`; `Technology → System → Backend System`
-- **Common misplacement**: Blaming search tools when the underlying **schema** is unstructured chaos.
-- **Use sentences**:
-  - *"A clean **tree** **data structure** makes retrieval effortless without fancy search tricks."*
-  - *"**Validate** the **JSON object** against a strict **schema** at ingest."*
+- **Common misplacement**: Blaming search tools when the underlying schema is unstructured chaos.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `schema` | `define / enforce / validate against` · `strict, flat, nested` | *"**Validate** incoming JSON against a **strict schema** at ingest."* |
 
 #### Data Pipeline（数据管道）
 
 - **Primary position**: `Technology → Data → Data Pipeline`
-- **Distinction**: The extract-transform-load chain moving records from source to destination.
-- **Leaf RUs**: `ETL job`, `ingestion script`, `sync job`, `transform step`, `schema drift`
-- **Associated language**: *verbs* `ingest`, `transform`, `sync`, `break`; *adjectives* `upstream`, `brittle`, `idempotent`, `automated`
+- **Distinction**: The extract-transform-load chain transporting records from source to destination.
 - **Associated positions**: `Technology → Automation → Pipeline`; `Work → Problem → Root Problem`
-- **Common misplacement**: Blaming a dashboard chart when an **upstream** **data pipeline** silently broke.
-- **Use sentences**:
-  - *"Inspect the **upstream** **data pipeline** for **schema drift** before touching the chart."*
-  - *"Make every **ingestion script** **idempotent** so retries never duplicate rows."*
+- **Common misplacement**: Blaming the frontend dashboard when an upstream pipeline suffered schema drift.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `schema drift` | `catch / suffer / guard against` · `silent, upstream` | *"Silent **schema drift** in the **upstream data pipeline** dropped half of Friday's rows."* |
 
 ### System
-
-Separates **server logic**, **client rendering**, and **service contracts**.
 
 #### Backend System（后端系统）
 
 - **Primary position**: `Technology → System → Backend System`
-- **Distinction**: Server-side computation, storage, auth, and state guarantees.
-- **Leaf RUs**: `server`, `database`, `auth service`, `worker queue`, `latency`
-- **Associated language**: *verbs* `serve`, `persist`, `scale`, `time out`; *adjectives* `resilient`, `stateless`, `congested`, `reliable`
+- **Distinction**: Server-side logic, persistence, auth, and queues.
 - **Associated positions**: `Technology → Data → Data Structure`; `Technology → Technology Platform → Cloud Platform`
-- **Common misplacement**: Calling a **backend** timeout a visual UI glitch.
-- **Use sentences**:
-  - *"That frozen button isn't CSS—the **backend system** is **timing out** on the **worker queue**."*
-  - *"Keep core state **persisted** cleanly on the server."*
+- **Common misplacement**: Calling a backend timeout a visual UI glitch.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `backend system` | `time out / scale / persist` · `resilient, congested` | *"That frozen spinner isn't CSS—the **backend system** is timing out on the queue."* |
 
 #### Frontend（前端）
 
 - **Primary position**: `Technology → System → Frontend`
-- **Distinction**: The client-side rendering, layout, and interaction layer directly experienced by users.
-- **Leaf RUs**: `client view`, `DOM state`, `stylesheet`, `responsive layout`, `browser runtime`
-- **Associated language**: *verbs* `render`, `mount`, `style`, `hydrate`; *adjectives* `snappy`, `responsive`, `broken`, `accessible`
+- **Distinction**: Client-side rendering, layout, and browser interaction state.
 - **Associated positions**: `Technology → Software → UI Component / Widget`
-- **Common misplacement**: Rewriting backend endpoints for a pure **frontend** rendering bug.
-- **Use sentences**:
-  - *"The **API** returned clean JSON; the bug is purely in **frontend** **DOM state**."*
-  - *"Test the **responsive layout** in both light and dark themes."*
+- **Common misplacement**: Rewriting server endpoints for a pure frontend state bug.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `DOM state` | `render / mount / sync` · `client-side, clean` | *"The API returned clean JSON; the glitch lives purely in **frontend DOM state**."* |
 
 #### API（接口）
 
 - **Primary position**: `Technology → System → API`
 - **Distinction**: The formal contract (endpoints, payloads, rate limits, error codes) connecting two systems.
-- **Leaf RUs**: `endpoint`, `payload`, `rate limit`, `webhook`, `status code`
-- **Associated language**: *verbs* `call`, `expose`, `version`, `throttle`; *adjectives* `stable`, `deprecated`, `rate-limited`, `documented`
 - **Associated positions**: `Technology → Technology Platform → API Platform`; `Language → Text → Document`
-- **Common misplacement**: Treating an external **API** as permanent without handling **rate limits** or deprecation.
-- **Use sentences**:
-  - *"Check the **API** **rate limit** and error **status codes** before wiring up automation."*
-  - *"A **stable**, **documented** **endpoint** decouples two teams cleanly."*
+- **Common misplacement**: Assuming a third-party API will never throttle or deprecate.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `rate limit` | `hit / respect / handle` · `strict, API` | *"Always handle **API rate limits** and backoff before scaling a batch job."* |
 
 ### Technology Platform
-
-Separates **building a feature** from **inheriting infrastructure lock-in**.
 
 #### Cloud Platform（云平台）
 
 - **Primary position**: `Technology → Technology Platform → Cloud Platform`
-- **Distinction**: Hosted compute, storage, and networking trading hardware upkeep for recurring billing and coupling.
-- **Leaf RUs**: `compute instance`, `object storage`, `serverless function`, `cloud bill`, `vendor lock-in`
-- **Associated language**: *verbs* `deploy`, `provision`, `host`, `migrate`; *adjectives* `managed`, `portable`, `scalable`, `locked-in`
+- **Distinction**: Hosted compute and storage trading hardware maintenance for recurring billing and coupling.
 - **Associated positions**: `Value → Cost → Time Cost`; `Value → Risk → Failure Risk`
-- **Common misplacement**: Ignoring **vendor lock-in** and recurring cost until migration hurts.
-- **Use sentences**:
-  - *"Use a **managed** **cloud platform** to ship fast, while keeping your core data **portable**."*
-  - *"Set budget alerts so a runaway **serverless function** never spikes the **cloud bill**."*
+- **Common misplacement**: Ignoring vendor lock-in until migration becomes painful.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `vendor lock-in` | `avoid / deepen / hedge against` · `costly, tight` | *"Keep core data portable to **hedge against costly vendor lock-in**."* |
 
 #### API Platform（接口平台）
 
 - **Primary position**: `Technology → Technology Platform → API Platform`
-- **Distinction**: Hosted model or service endpoints governed by quotas, pricing tiers, and deprecation windows.
-- **Leaf RUs**: `model endpoint`, `API key`, `token quota`, `pricing tier`, `provider SDK`
-- **Associated language**: *verbs* `authenticate`, `route`, `meter`, `swap`; *adjectives* `metered`, `hosted`, `interchangeable`, `throttled`
+- **Distinction**: Hosted model/service endpoints governed by token quotas, tiers, and deprecation windows.
 - **Associated positions**: `Technology → AI Model → Language Model`; `Society → Rule → Platform Rule`
-- **Common misplacement**: Hard-coding one **API platform** with zero adapter when models or pricing shift.
-- **Use sentences**:
-  - *"Wrap the **API platform** behind a thin adapter so providers stay **interchangeable**."*
-  - *"Track **token quota** usage inside automated batch runs."*
+- **Common misplacement**: Hard-coding one provider with zero adapter.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `provider adapter` | `wrap behind / swap via` · `thin, interchangeable` | *"Wrap the **API platform** behind a **thin adapter** so models stay interchangeable."* |
 
 #### Dev Platform（开发平台）
 
 - **Primary position**: `Technology → Technology Platform → Dev Platform`
-- **Distinction**: Version control, CI/CD, and static/app hosting turning source files into verified live builds.
-- **Leaf RUs**: `Git repository`, `CI workflow`, `build pipeline`, `GitHub Pages`, `pull request`
-- **Associated language**: *verbs* `commit`, `push`, `build`, `deploy`; *adjectives* `versioned`, `automated`, `reproducible`, `green`
+- **Distinction**: Version control and CI/CD turning source files into verified live builds.
 - **Associated positions**: `Work → Feedback → Error Feedback`; `Technology → Automation → Script`
-- **Common misplacement**: Deploying manually by hand instead of letting the **CI workflow** verify every push.
-- **Use sentences**:
-  - *"Wire the validation script into the **CI workflow** so broken pages never **deploy**."*
-  - *"A **versioned** **Git repository** makes every experiment safely reversible."*
+- **Common misplacement**: Deploying manually instead of letting CI gate every push.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `CI workflow` | `trigger / pass / block via` · `automated, green` | *"Wire our validator into the **CI workflow** so broken pages never deploy."* |
 
 ### Automation
-
-Separates **deterministic leverage** from **unverified error amplification**.
 
 #### Pipeline（流水线）
 
 - **Primary position**: `Technology → Automation → Pipeline`
-- **Distinction**: Chained automated stages where each output feeds the next—requiring explicit validation gates.
-- **Leaf RUs**: `build stage`, `validation gate`, `batch job`, `publish pipeline`, `cron trigger`
-- **Associated language**: *verbs* `chain`, `gate`, `trigger`, `halt`; *adjectives* `end-to-end`, `unattended`, `gated`, `fragile`
+- **Distinction**: Chained automated stages requiring explicit **validation gates** so early errors halt instead of cascading.
 - **Associated positions**: `Technology → Data → Data Pipeline`; `Work → Method → Framework`
-- **Common misplacement**: Running an **unattended** **pipeline** with zero **validation gates**.
-- **Use sentences**:
-  - *"Insert a **validation gate** after Step 2 so the **pipeline** **halts** on bad input."*
-  - *"A **gated** **publish pipeline** turns deployment into a single calm push."*
+- **Common misplacement**: Running an unattended pipeline with zero gates.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `validation gate` | `insert / enforce / halt at` · `deterministic, binary` | *"**Insert** a **deterministic validation gate** after Step 2 so bad rows halt immediately."* |
 
 #### Script（脚本）
 
 - **Primary position**: `Technology → Automation → Script`
-- **Distinction**: A compact, repeatable program handling a well-defined deterministic check or batch transform.
-- **Leaf RUs**: `validator script`, `CLI helper`, `batch converter`, `lint check`, `build script`
-- **Associated language**: *verbs* `run`, `automate`, `verify`, `refactor`; *adjectives* `deterministic`, `concise`, `repeatable`, `zero-dep`
+- **Distinction**: A concise, deterministic program automating repeated checks or transforms.
 - **Associated positions**: `Work → Task → Recurring Task`; `Technology → Technology Platform → Dev Platform`
-- **Common misplacement**: Doing 200 identical checks manually—or building a massive app where a **concise** **script** suffices.
-- **Use sentences**:
-  - *"Our **deterministic** **validator script** checks all 39 interactive labs in under a second."*
-  - *"Write a **zero-dep** **batch converter** instead of editing fifty files by hand."*
+- **Common misplacement**: Doing 200 identical checks manually—or overbuilding a full app when a 30-line script suffices.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `validator script` | `run / wire into CI / maintain` · `deterministic, zero-dep` | *"Our **zero-dep validator script** checks every chapter and interactive lab in under a second."* |
 
 #### Rule-based Automation（规则自动化）
 
 - **Primary position**: `Technology → Automation → Rule-based Automation`
-- **Distinction**: Explicit `if X → then Y` triggers (filters, alerts, routing) with zero probabilistic drift.
-- **Leaf RUs**: `email filter`, `routing rule`, `alert trigger`, `regex check`, `auto-label`
-- **Associated language**: *verbs* `match`, `route`, `filter`, `enforce`; *adjectives* `explicit`, `predictable`, `fast`, `zero-drift`
+- **Distinction**: Explicit `if X → then Y` triggers with zero probabilistic drift.
 - **Associated positions**: `Language → Instruction → Instruction Template`; `Value → Risk → Failure Risk`
-- **Common misplacement**: Calling an expensive probabilistic LLM where a **predictable** **routing rule** works better.
-- **Use sentences**:
-  - *"Use **rule-based automation** for deterministic triage—it is **fast**, cheap, and **zero-drift**."*
-  - *"An **explicit** **email filter** clears inbox noise without touching AI."*
+- **Common misplacement**: Using an expensive probabilistic LLM where a deterministic rule works better.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `routing rule` | `set up / enforce / trigger` · `explicit, zero-drift` | *"Use a **zero-drift routing rule** for deterministic triage instead of calling an LLM."* |
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch11-automation-leverage-sim"></div>
@@ -322,81 +289,87 @@ Separates **deterministic leverage** from **unverified error amplification**.
 
 ### Workflow
 
-Separates **owning a tool** from **designing the full human-machine loop**.
-
 #### AI Workflow（AI 工作流）
 
 - **Primary position**: `Technology → Workflow → AI Workflow`
-- **Distinction**: A structured multi-stage loop: retrieve context → prompt → generate → verify → store.
-- **Leaf RUs**: `retrieval step`, `prompt chain`, `verification gate`, `eval suite`, `output check`
-- **Associated language**: *verbs* `orchestrate`, `ground`, `verify`, `iterate`; *adjectives* `grounded`, `multi-step`, `auditable`, `ad-hoc`
+- **Distinction**: A multi-stage loop combining retrieval, constrained prompting, generation, and verification.
 - **Associated positions**: `Language → Instruction → Prompt`; `Value → Standard → Acceptance Criteria`
-- **Common misplacement**: Treating one **ad-hoc** chat message as a complete **AI workflow**.
-- **Use sentences**:
-  - *"The model is one step; an **auditable** **AI workflow** includes retrieval and a **verification gate**."*
-  - *"Add a quick **eval suite** before scaling a **prompt chain**."*
+- **Common misplacement**: Calling one ad-hoc chat box message an "AI workflow."
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `AI workflow` | `orchestrate / ground / audit` · `multi-step, gated` | *"An **auditable AI workflow** pairs retrieval with a mandatory verification gate."* |
 
 #### Manual Workflow（手动工作流）
 
 - **Primary position**: `Technology → Workflow → Manual Workflow`
 - **Distinction**: Steps kept deliberately human-run because taste, high stakes, or low frequency makes automation premature.
-- **Leaf RUs**: `hand-curated edit`, `human sign-off`, `manual review`, `exploratory run`
-- **Associated language**: *verbs* `inspect`, `curate`, `sign off`, `keep manual`; *adjectives* `deliberate`, `high-judgment`, `low-frequency`, `exploratory`
 - **Associated positions**: `Value → Ethics → Responsibility`; `Work → Practice → Runtime Training`
-- **Common misplacement**: Automating a **high-judgment** step before you even understand its edge cases.
-- **Use sentences**:
-  - *"Keep this **exploratory** step as a **manual workflow** until the pattern stabilizes."*
-  - *"Final **human sign-off** protects taste and accuracy."*
+- **Common misplacement**: Prematurely automating a high-judgment step before its edge cases are known.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `human sign-off` | `require / keep / preserve` · `explicit, high-judgment` | *"Preserve **human sign-off** on high-stakes decisions until every edge case is mapped."* |
 
 #### Hybrid Workflow（混合工作流）
 
 - **Primary position**: `Technology → Workflow → Hybrid Workflow`
-- **Distinction**: Clean division of labor—machines handle speed, retrieval, and syntax checks; humans own framing and judgment.
-- **Leaf RUs**: `human-in-the-loop`, `co-editing loop`, `AI-assisted draft`, `automated lint + human review`
-- **Associated language**: *verbs* `combine`, `pair`, `delegate`, `oversee`; *adjectives* `balanced`, `human-in-the-loop`, `high-leverage`, `accountable`
+- **Distinction**: Clean division of labor—machines handle speed and deterministic checks; humans own framing and accountability.
 - **Associated positions**: `Work → Feedback → Feedback Loop`; `Value → Ethics → Responsibility`
-- **Common misplacement**: Either handing accountability to the machine or refusing machine help on mechanical drudgery.
-- **Use sentences**:
-  - *"In our **hybrid workflow**, a script checks syntax while I **oversee** meaning and counterexamples."*
-  - *"**Human-in-the-loop** editing delivers **high-leverage** speed without losing voice."*
+- **Common misplacement**: Handing accountability to the model, or refusing machine help on mechanical drudgery.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `hybrid workflow` | `design / balance / run` · `human-in-the-loop, accountable` | *"In our **hybrid workflow**, scripts check syntax while humans oversee meaning and counterexamples."* |
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch11-ai-workflow-stepper"></div>
 :::
 
+**Register & Precision Ladder（语域阶梯）**:
+
+| 240p Blunt | Natural Everyday Idiom | Domain-Precise RU Sentence |
+|---|---|---|
+| *"The chart is broken."* | *"Garbage in, garbage out."* | *"Silent **schema drift** in the **upstream data pipeline** dropped rows before the **frontend** rendered."* |
+| *"AI made a mistake."* | *"It made up a stat."* | *"Without a **validation gate**, the **language model** **hallucinated** an ungrounded figure."* |
+| *"Let's use AI for this."* | *"Overkill for a simple filter."* | *"This triage is deterministic—a **zero-drift routing rule** beats a probabilistic LLM."* |
+
+## Stress-Testing Technical Layers & Automation Pipelines（技术分层相变与流水线沙盘）
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch11-tech-layer-phase-lab"></div>
+:::
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch11-tech-pipeline-sim"></div>
+:::
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch11-tech-edge-builder"></div>
+:::
+
 ## Reading a Full Causal Chain in Technology Language（用领域语言读通完整因果链）
 
-> *"A **brittle** **data pipeline** suffered **schema drift** and fed **stale** records into our **API**. Because the **AI workflow** lacked a **deterministic** **validation gate**, the **language model** generated a **fluent** but **unverified** summary that reached the **frontend**."*
-
-```text
-schema drift in data pipeline (Data)
-→ stale API payload (System)
-→ missing validation gate (Automation)
-→ fluent unverified LLM summary (AI Model / Workflow)
-→ wrong output on frontend (System)
-```
+> *"Silent **schema drift** in an **upstream data pipeline** fed **stale** records into our **API**. Because the **AI workflow** lacked a **deterministic validation gate**, the **language model** **hallucinated** a fluent figure that reached the **frontend**."*
 
 ![Technology ↔ Value governance showing why technical leverage still requires human standards](assets/diagrams/tech-value-governance.svg)
 
 ## Language Transfer & Counterexample Check（变式、反例与语言边界检验）
 
-1. **RU vs. Associated Language（词性边界检验）**: In *"Our **deterministic** **validator script** **halts** the **publish pipeline** on **stale** data,"* which phrases are RUs?
-   - *Answer*: `validator script` (`Script`), `publish pipeline` (`Pipeline`), and `data` (`Dataset`) are **RUs**; `deterministic`, `halts`, and `stale` are **Associated Language**.
-2. **Primary vs. Associated Position（主位置 vs 关联位置变式）**: Where does `prompt` sit first vs. where does `AI workflow` sit first?
-   - *Answer*: `Prompt` sits primarily in `Language → Instruction → Prompt` (linguistic specification); `AI Workflow` sits primarily in `Technology → Workflow → AI Workflow` (technical orchestration), and the two link as Associated Positions.
-3. **Domain Boundary Counterexample（领域边界反例）**: *"Our hybrid workflow, CI pipeline, and AI models run with 99.9% reliability at 10× speed—yet we are optimizing for vanity clicks that erode our long-term reputation."*
-   - *Answer*: Technology vocabulary can describe *how fast and reliably* a system runs, never *whether it is worth running*. That final boundary forces **Value** language next.
+1. **Collocation Trap Check**: Why does *"Use a language model for zero-drift deterministic billing"* contradict Technology's semantic model?
+   - *Fix*: Language models are **probabilistic**; zero-drift billing belongs to **deterministic scripts / rule-based automation**.
+2. **Domain Boundary Counterexample**: Your hybrid workflow, CI pipeline, and AI models run at 99.9% reliability and 10× speed—yet the project optimizes for vanity clicks that erode your long-term reputation. Is this a `Technology` problem?
+   - *Fix*: **No.** Technical execution works *too* well; deciding *what is worth scaling, at what cost, and under what ethics* belongs to **Value** next.
 
 ## Chapter Output & Next Tension（本章输出与下一张力）
 
 ```text
-Vague: "The tech / AI is broken — or magic."
-Placed Technology Language:
-  RU (Language Model / Data Pipeline / Validation Gate / Rule-based Automation / Hybrid Workflow)
-  + Associated Verb/Adj (ingest / ground / verify / halt / deterministic / probabilistic)
-  → crisp systems & AI English
+Blunt 240p: "The tech / AI is broken — or magic."
+Idiomatic:  "Garbage in, garbage out / Overkill."
+Placed RU:  [Language Model / Schema Drift / Validation Gate / Rule-based Automation / Hybrid Workflow]
+            + [locked native verb: ground / halt / enforce / orchestrate / verify]
 ```
 
-::: {.callout-note title="Next Tension（继续推进：技术和工具的语言齐了，但如何谈论「什么值得做、代价多大、底线在哪」的价值判断语言？）"}
-The counterexample above marks Technology's boundary: **speed and automation cannot choose direction.** The first seven domains still lack precise vocabulary for *opportunity cost, sunk cost, acceptance criteria, reversible vs. irreversible risk, ethics,* and *meaning*. That final language gap forces **Value** to grow next.
+::: {.callout-note title="Next Tension（继续推进：技术和效率都拉满之后，如何谈论「什么值得做、代价多大、底线在哪」的价值语言？）"}
+The counterexample above exposes Technology's ultimate ceiling: **speed and automation cannot choose direction.** The first seven domains still lack crisp vocabulary for *opportunity cost, sunk cost, acceptance criteria, reversible vs. irreversible risk, ethics,* and *meaning*. That final language gap forces **Value** to grow next.
 :::

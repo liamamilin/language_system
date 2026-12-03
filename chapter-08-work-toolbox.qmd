@@ -2,30 +2,30 @@
 title: "Work Toolbox（工作工具箱）"
 ---
 
-::: {.callout-important title="Growth Tension from Language（生长张力：话说清楚了，如何谈论「把想法变成真实产出」的执行语言？）"}
-**Why this domain language comes next:** Language gave you crisp terms, claims, and prompts. Yet the moment an idea moves from page to reality, vague words like *"busy"*, *"stuck"*, or *"working on it"* hide what actually stalled execution. To read project reports, coordinate deliverables, and turn effort into skill gain, **Work** domain language must grow out of Language.
+::: {.callout-important title="Growth Tension from Language（生长张力：话说得滴水不漏了，为什么现实世界还是纹丝不动？）"}
+**Why this domain language comes next:** Language gave you crisp terms, working definitions, claims, and prompts. Yet the moment an idea moves from page to reality, vague words like *"busy"*, *"stuck"*, or *"working on it"* hide why effort fails to become tangible output or skill growth. To read project briefs, diagnose execution stalls, and turn effort into compounding craft, **Work** domain language must grow out of Language.
 :::
 
 ## Starting From a Real Language Bottleneck（从真实语言卡点出发）
 
-Compare two English updates on the exact same stalled week:
+Compare three ways of describing the exact same stalled week in English:
 
-- **Vague learner sentence**: *"I've been really busy working on my project all week, but I'm still stuck."*
-- **Domain-language passage**: *"My **outcome goal** sat on the list as a whole **project**, not a **single action task**. Once I **scoped** one **milestone**, shipped a rough **project artifact**, and **closed** a fast **feedback loop**, the **root problem** became obvious."*
+- **240p Blunt English**: *"I've been really busy all week working on my project, but I'm still stuck."*
+- **Everyday Idiomatic English**: *"I've been spinning my wheels—lots of prep work, nothing actually out the door."*
+- **Domain-Precise RU English**: *"An unsplit **project** sat on my list instead of a **single action task**. Once I **carved out** one **milestone**, **shipped** a rough **project artifact**, and **tightened** the **feedback loop**, **error feedback** exposed the **root problem**."*
 
-Once you own the **Work** vocabulary—its **RUs** (*outcome goal, single action task, milestone, project artifact, root problem, feedback loop*) and its **associated verbs/adjectives** (*scope, ship, iterate, isolate, recurring, actionable*)—you can read engineering memos, product specs, and work guides at full speed without pausing to decode terms.
+Notice how Work language bridges vivid everyday idioms (*spinning my wheels, out the door*) directly to placed **Work RUs** with **locked native collocations** (`single action task` + `carve out / knock out`; `project artifact` + `ship / iterate on`; `feedback loop` + `tighten / close`; `root problem` + `trace / eliminate`).
 
-- **Object of Study（语言研究对象）**: The English vocabulary of execution—goals, sequenced plans, executable tasks, repeatable methods, bounded projects, targeted practice, root problems, and calibration feedback.
-- **Original Problem（原始语言问题）**: How to distinguish *motion* (*"busy"*) from *structured progress* (*milestone, artifact, feedback loop*) in clear, callable English.
-- **Key Boundary（领域语言边界）**: Work names **execution architecture**, not interpersonal trust/boundaries (`Relationship`, next chapter) and not whether a goal is morally or strategically worth pursuing (`Value`).
+- **Object of Study（语言研究对象）**: The English vocabulary of execution—process vs. outcome goals, sequenced steps & buffered timelines, single-action & recurring tasks, frameworks & templates, shippable artifacts & milestones, targeted drills, root problems, and error-driven feedback loops.
+- **Validity Boundary（成立条件与边界）**: Work language names **solo and structural execution mechanics**—not interpersonal trust/boundaries (`Relationship`, next chapter) and not whether a goal is strategically or ethically worth doing (`Value`).
 
 ## Building the Semantic Model First（先建语义模型，再看 8 个分组）
 
-Every Work term in English fits one of **three execution functions**:
+Every Work term in English serves one of **three execution engines**:
 
-1. **Direction & Breakdown Vocabulary（定向与拆解词汇）**: Turning destinations into atomic moves—**Goal**, **Plan**, and **Task**.
-2. **Delivery & Craft Vocabulary（交付与复用词汇）**: Packaging repeatable work and building skill—**Method**, **Project**, and **Practice**.
-3. **Diagnosis & Calibration Vocabulary（排障与校准词汇）**: Locating real blockers and steering via reality—**Problem** and **Feedback**.
+1. **Direction & Breakdown（定向与拆解）**: Converting destinations into friction-free atomic moves—**Goal**, **Plan**, and **Task**.
+2. **Delivery & Craft（交付与复用工艺）**: Shipping tangible outputs and upgrading weak links—**Method**, **Project**, and **Practice**.
+3. **Diagnosis & Calibration（排障与校准回路）**: Isolating upstream blockers and steering via reality—**Problem** and **Feedback**.
 
 ```text
 [Direction & Breakdown]         [Delivery & Craft]             [Calibration]
@@ -35,104 +35,107 @@ Goal ──► Plan ──► Task ──► Method + Project + Practice ──�
 ```
 
 **Mechanism vs. Convention（语义机制 vs 命名约定）**:
-Separating *breakdown* (project vs. single action task), *delivery* (artifact), and *calibration* (error feedback) is a core operational distinction. Grouping them into **8 Groups** is a practical **recall convention（人为约定）**.
+Separating *task granularity* (project vs. single action task), *shipped artifact* (motion vs. output), and *feedback latency* (closed vs. broken loop) is a core operational mechanism. Grouping those three engines into **8 Groups** is a practical **recall convention（人为约定）**.
 
-| Function | Group | What Distinction It Names | Core Question in Work Language |
+| Engine | Group | What Confusion It Resolves | Core Question in Work Language |
 |---|---|---|---|
-| Breakdown | Goal（目标） | Controllable process vs. external outcome | Is this a process goal or an outcome goal? |
-| Breakdown | Plan（计划） | Ordered dependency steps vs. flat wish list | What sequence and timeline govern this? |
-| Breakdown | Task（任务） | One-sitting action vs. oversized project | What is the exact next single action task? |
-| Craft | Method（方法） | Reusable framework/template vs. ad-hoc work | What repeatable method cuts friction here? |
-| Craft | Project（项目） | Inspectable artifact & milestone vs. busyness | What concrete artifact proves progress? |
-| Craft | Practice（练习） | Targeted bottleneck drill vs. routine repetition | Which weak sub-skill is being drilled? |
-| Calibration | Problem（问题） | Upstream root problem vs. surface symptom | What is the problem statement and root cause? |
-| Calibration | Feedback（反馈） | Closed calibration loop vs. working blind | How fast does reality return error feedback? |
+| Breakdown | Goal（目标） | Obsessing over uncontrollable outcomes vs. daily process | Is this an outcome goal or a controllable process goal? |
+| Breakdown | Plan（计划） | Mistaking an unordered wish list for sequenced dependencies | Which blocking step unlocks the timeline? |
+| Breakdown | Task（任务） | Putting whole projects on a to-do list and stalling | What is the exact next 15-min single action task? |
+| Craft | Method（方法） | Improvising from scratch every time from mood | What lean framework or template cuts setup drag? |
+| Craft | Project（项目） | Equating invisible prep with inspectable output | What tangible project artifact shipped? |
+| Craft | Practice（练习） | Logging routine comfort hours and expecting skill growth | What exact weak sub-skill is being drilled? |
+| Calibration | Problem（问题） | Patching recurring symptoms while the root cause stays | What is the problem statement and upstream root cause? |
+| Calibration | Feedback（反馈） | Polishing in secret for months with zero external signal | How fast does reality return error feedback? |
 
-## Core Containers & Associated Language（核心容器与关联语言）
+## Core Containers, Exact Collocations & Register Ladders（核心容器、地道搭配与语域阶梯）
 
 ### Goal
 
-Separates **controllable execution commitments** from **target end-states**.
+**Why *"get 10,000 readers"* fails as a Tuesday plan（概念生成现场）**:
+Putting an external **Outcome Goal** directly onto your morning checklist creates paralysis because you cannot execute an outcome directly—you can only execute a controllable **Process Goal**.
 
 #### Process Goal
 
 - **Primary position**: `Work → Goal → Process Goal`
-- **Distinction**: A directly controllable action target (*"draft 300 words daily"*).
-- **Leaf RUs**: `daily cadence`, `input target`, `study quota`, `drafting habit`, `weekly rhythm`
-- **Associated language**: *verbs* `commit to`, `track`, `hit`, `adjust`; *adjectives* `controllable`, `consistent`, `realistic`, `repeatable`
+- **Distinction**: A directly controllable execution commitment (*"draft 300 words before 10 AM"*).
 - **Associated positions**: `Work → Task → Recurring Task`; `Mind → Desire & Motivation → Intrinsic Motivation`
-- **Common misplacement**: Replacing a controllable **process goal** with an uncontrollable **outcome** on a daily checklist.
-- **Use sentences**:
-  - *"I can't control viral reach, so I **commit to** a **controllable** **process goal** of two drafts a week."*
-  - *"Keep the **daily cadence** **realistic** enough to sustain on busy days."*
+- **Common misplacement**: Grading daily effort solely by uncontrollable external outcomes.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `process goal` | `commit to / stick to / hit / adjust` · `controllable, daily` | *"I can't force viral traffic, so I **commit to** a **controllable process goal** of two drafts a week."* |
+| `daily cadence` | `establish / maintain / protect` · `sustainable, steady` | *"A **steady daily cadence** beats heroic weekend sprints every time."* |
 
 #### Outcome Goal
 
 - **Primary position**: `Work → Goal → Outcome Goal`
-- **Distinction**: The desired destination (*"ship v1 by Friday"*) used for steering, not as a substitute for atomic tasks.
-- **Leaf RUs**: `target state`, `deliverable goal`, `launch target`, `KPI`, `end result`
-- **Associated language**: *verbs* `define`, `align`, `measure`, `revise`; *adjectives* `measurable`, `clear`, `ambitious`, `external`
+- **Distinction**: The measurable destination steering direction—never a replacement for atomic tasks.
 - **Associated positions**: `Value → Purpose → Goal Alignment`; `Work → Project → Milestone`
-- **Common misplacement**: Writing an **outcome goal** directly into a daily to-do list and stalling.
-- **Use sentences**:
-  - *"Our **outcome goal** is a **measurable** launch target, backed by weekly **process goals**."*
-  - *"When results lag, check whether daily tasks actually **align** with the **target state**."*
+- **Common misplacement**: Dropping an outcome target straight onto a daily to-do list.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `outcome goal` | `set / align around / measure against` · `measurable, external` | *"Our **outcome goal** is a v1 launch by June 30, backed by weekly **process goals**."* |
+| `launch target` | `lock in / slip / re-scope` · `realistic, firm` | *"Before locking in a **launch target**, map the blocking dependencies."* |
 
 ### Plan
 
-Separates **sequenced dependencies** from **unordered wish lists**.
+**Why zero-buffer schedules always collapse（概念生成现场）**:
+A list of 15 tasks isn't a plan until blocking **Steps** are ordered and the **Timeline** includes real error buffers.
 
 #### Step
 
 - **Primary position**: `Work → Plan → Step`
-- **Distinction**: One ordered unit in a dependency chain where Step B requires Step A's output.
-- **Leaf RUs**: `prerequisite`, `dependency`, `phase`, `handoff step`, `next move`
-- **Associated language**: *verbs* `sequence`, `unlock`, `complete`, `reorder`; *adjectives* `sequential`, `blocking`, `dependent`, `optional`
+- **Distinction**: One ordered stage in a dependency chain where Step B genuinely requires Step A's output.
 - **Associated positions**: `Work → Task → Single Action Task`; `Language → Instruction → Instruction Template`
-- **Common misplacement**: Listing ten parallel wishes without marking which **step** is **blocking**.
-- **Use sentences**:
-  - *"Identify the single **blocking** **prerequisite** that **unlocks** the rest of the build."*
-  - *"Let's **sequence** the research **step** before locking the final outline."*
+- **Common misplacement**: Listing parallel wishes without flagging the single **blocking prerequisite**.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `blocking prerequisite` | `identify / clear / unblock` · `single, upstream` | *"**Clear** the **single blocking prerequisite** before spinning up three parallel tracks."* |
+| `dependency` | `map / untangle / sequence` · `hidden, downstream` | *"We missed a **hidden dependency** in the data export step."* |
 
 #### Timeline
 
 - **Primary position**: `Work → Plan → Timeline`
-- **Distinction**: A realistic calendar sequence with checkpoints and explicit error buffers.
-- **Leaf RUs**: `schedule`, `deadline`, `buffer`, `checkpoint`, `release window`
-- **Associated language**: *verbs* `map`, `slip`, `protect`, `pad`; *adjectives* `tight`, `realistic`, `buffered`, `overdue`
+- **Distinction**: A realistic calendar sequence anchored to checkpoints and explicit buffers.
 - **Associated positions**: `Value → Cost → Time Cost`; `Relationship → Boundary → Time Boundary`
-- **Common misplacement**: Building a zero-buffer **timeline** that breaks on the first minor surprise.
-- **Use sentences**:
-  - *"Our **timeline** is too **tight**; let's **pad** a two-day **buffer** before the **release window**."*
-  - *"A slipping **checkpoint** is early warning data, not a reason to hide the schedule."*
+- **Common misplacement**: Building a best-case fantasy schedule with zero error margin.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `timeline` | `map out / pad / slip / protect` · `tight, buffered` | *"This **timeline** has zero margin—let's **pad** a two-day buffer before launch."* |
+| `release window` | `hit / miss / push back` · `target` | *"An early scope cut protected our **target release window**."* |
 
 ### Task
 
-Separates **one-sitting executable actions** from **vague multi-step projects**.
+**Why *"Redesign website"* sits untouched for five days（概念生成现场）**:
+Your brain cannot execute a 12-hour **Project** in one sitting—it stalls, and you mislabel the friction as *"procrastination."* Carving out one 15-minute **Single Action Task** collapses startup friction instantly.
 
 #### Single Action Task
 
 - **Primary position**: `Work → Task → Single Action Task`
-- **Distinction**: One concrete physical or digital action executable in one sitting (*"email Sam three options"*).
-- **Leaf RUs**: `next action`, `micro-task`, `atomic task`, `concrete step`, `15-minute sprint`
-- **Associated language**: *verbs* `carve out`, `execute`, `check off`, `split`; *adjectives* `concrete`, `atomic`, `executable`, `friction-free`
+- **Distinction**: One concrete physical or digital action executable in one sitting.
 - **Associated positions**: `Mind → Attention → Focus`; `Language → Sentence → Action Sentence`
-- **Common misplacement**: Leaving a 10-hour **project** on a to-do list and misreading startup friction as laziness.
-- **Use sentences**:
-  - *"Split ‘redesign site’ into one **concrete** **single action task** you can **execute** in fifteen minutes."*
-  - *"An **atomic** **next action** cuts startup friction immediately."*
+- **Common misplacement**: Leaving unsplit projects on a to-do list and blaming motivation.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `single action task` | `carve out / knock out / execute` · `concrete, 15-minute` | *"**Carve out** one **15-minute single action task**—‘pick 3 screenshots’—instead of ‘redesign site.’"* |
+| `next action` | `define / clarify / pick up` · `friction-free, atomic` | *"Whenever you stall, check whether the **next action** is actually **atomic**."* |
 
 #### Recurring Task
 
 - **Primary position**: `Work → Task → Recurring Task`
-- **Distinction**: A repeatable maintenance action anchored to a fixed cadence (weekly review, backup, audit).
-- **Leaf RUs**: `weekly review`, `maintenance check`, `routine sync`, `backup cycle`, `audit cadence`
-- **Associated language**: *verbs* `schedule`, `automate`, `maintain`, `prune`; *adjectives* `weekly`, `lightweight`, `consistent`, `overdue`
+- **Distinction**: Repeatable maintenance anchored to a fixed rhythm rather than left to willpower.
 - **Associated positions**: `Technology → Automation → Rule-based Automation`; `Work → Goal → Process Goal`
-- **Common misplacement**: Letting maintenance pile up until it requires an exhausting crisis cleanup.
-- **Use sentences**:
-  - *"Keep the **weekly review** **lightweight** so it stays a **consistent** **recurring task**."*
-  - *"If a **recurring task** is purely deterministic, **automate** it with a script."*
+- **Common misplacement**: Letting routine maintenance pile up until it triggers a weekend crisis.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `weekly review` | `run / keep lightweight / skip` · `15-minute, consistent` | *"Keep your **weekly review** **lightweight** so it survives busy sprints."* |
+| `audit cadence` | `set / automate / stick to` · `monthly, predictable` | *"A **monthly audit cadence** catches drift before the tree bloats."* |
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch08-single-action-splitter"></div>
@@ -140,179 +143,186 @@ Separates **one-sitting executable actions** from **vague multi-step projects**.
 
 ### Method
 
-Separates **repeatable craft structures** from **ad-hoc improvisation**.
-
 #### Framework
 
 - **Primary position**: `Work → Method → Framework`
-- **Distinction**: A reusable conceptual skeleton for organizing recurring analysis or decisions.
-- **Leaf RUs**: `decision matrix`, `rubric`, `diagnostic model`, `playbook`, `workflow architecture`
-- **Associated language**: *verbs* `apply`, `adapt`, `test`, `simplify`; *adjectives* `structured`, `flexible`, `rigid`, `overbuilt`
+- **Distinction**: A structured skeleton for organizing recurring analysis—useful as a lens, dangerous as rigid dogma.
 - **Associated positions**: `Mind → Cognition → Mental Model`; `Language → Concept → Core Concept`
-- **Common misplacement**: Treating an **overbuilt framework** as dogma when the real case shifts.
-- **Use sentences**:
-  - *"Use this **playbook** as a **flexible** **framework**, and **adapt** it when constraints change."*
-  - *"**Simplify** the **rubric** until it fits on half a page."*
+- **Common misplacement**: Forcing an overbuilt framework onto a simple case.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `playbook / framework` | `apply / adapt / simplify / outgrow` · `flexible, lean` | *"Use the **framework** as a **flexible** starting map, and **adapt** it when reality shifts."* |
+| `decision matrix` | `build / weigh with / prune` · `compact` | *"A **compact decision matrix** ends circular trade-off debates."* |
 
 #### Template
 
 - **Primary position**: `Work → Method → Template`
 - **Distinction**: A ready-to-fill starter structure eliminating blank-page setup overhead.
-- **Leaf RUs**: `starter file`, `brief template`, `checklist`, `card layout`, `boilerplate`
-- **Associated language**: *verbs* `reuse`, `fill in`, `standardize`, `update`; *adjectives* `reusable`, `lean`, `clean`, `standardized`
 - **Associated positions**: `Language → Instruction → Instruction Template`; `Technology → Tool → Productivity Tool`
-- **Common misplacement**: Starting every recurring deliverable from a blank page and calling the friction *"block."*
-- **Use sentences**:
-  - *"A **lean** **template** removes setup drag so energy goes straight into substance."*
-  - *"**Standardize** the bug-report **checklist** to stop missing reproduction steps."*
+- **Common misplacement**: Rebuilding recurring documents from scratch and calling the drag *"writer's block."*
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `starter template` | `reuse / standardize / trim` · `lean, proven` | *"A **lean starter template** removes setup drag so energy goes straight into substance."* |
+| `checklist` | `run through / maintain / enforce` · `pre-flight, binary` | *"A **pre-flight checklist** catches 90% of avoidable release mistakes."* |
 
 ### Project
 
-Separates **inspectable shipped outputs** from **invisible preparation**.
+**Why six weeks of "prep" equals zero progress（概念生成现场）**:
+Reorganizing folders, tweaking color palettes, and reading ten tutorials feels busy—yet if zero inspectable **Project Artifacts** exist outside your head, reality hasn't even had a chance to respond.
 
 #### Project Artifact
 
 - **Primary position**: `Work → Project → Project Artifact`
 - **Distinction**: A tangible, inspectable output (draft, prototype, build, dataset) existing outside your head.
-- **Leaf RUs**: `draft`, `prototype`, `deployed page`, `working script`, `deliverable`
-- **Associated language**: *verbs* `ship`, `publish`, `inspect`, `iterate on`; *adjectives* `tangible`, `rough`, `inspectable`, `shipped`
 - **Associated positions**: `Language → Text → Document`; `Value → Standard → Acceptance Criteria`
-- **Common misplacement**: Equating folder cleanup or reading with shipping a **project artifact**.
-- **Use sentences**:
-  - *"Ship one **rough**, **inspectable** **prototype** today so reality can respond."*
-  - *"Every deep work block should end with a **tangible** **project artifact**."*
+- **Common misplacement**: Confusing preparation and tool-tweaking with shipping an artifact.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `project artifact` | `ship / publish / inspect / iterate on` · `tangible, rough` | *"**Ship** one **rough, inspectable project artifact** on Day 2 instead of polishing in secret."* |
+| `working prototype` | `demo / stress-test / discard` · `clickable, minimal` | *"A **minimal working prototype** answers questions ten meetings cannot."* |
 
 #### Milestone
 
 - **Primary position**: `Work → Project → Milestone`
-- **Distinction**: A verifiable completion gate marking a meaningful phase of delivery.
-- **Leaf RUs**: `checkpoint`, `release gate`, `v1 cutoff`, `beta freeze`, `phase sign-off`
-- **Associated language**: *verbs* `reach`, `verify`, `miss`, `re-scope`; *adjectives* `verifiable`, `binary`, `missed`, `on-track`
+- **Distinction**: A binary, verifiable completion gate marking a meaningful phase of delivery.
 - **Associated positions**: `Work → Plan → Timeline`; `Work → Feedback → Error Feedback`
-- **Common misplacement**: Reporting vague percentages (*"80% done"*) instead of a **binary**, **verifiable** **milestone**.
-- **Use sentences**:
-  - *"A **missed** **milestone** is clear feedback to **re-scope** before launch week."*
-  - *"Make every **release gate** **verifiable** with one concrete test."*
+- **Common misplacement**: Reporting vague percentages (*"80% done"*) that hide unresolved blockers.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `milestone` | `hit / miss / verify / re-scope` · `binary, verifiable` | *"A **missed milestone** is early data to **re-scope**, not a secret to hide."* |
+| `release gate` | `pass / block / enforce` · `automated` | *"Automated tests act as a **binary release gate** before deployment."* |
 
 ### Practice
-
-Separates **targeted skill expansion** from **logging passive hours**.
 
 #### Runtime Training
 
 - **Primary position**: `Work → Practice → Runtime Training`
-- **Distinction**: Practicing under realistic live constraints (time pressure, real audience, real text) so callability transfers.
-- **Leaf RUs**: `live simulation`, `timed drill`, `mock interview`, `real-text reading`, `on-the-fly recall`
-- **Associated language**: *verbs* `run`, `simulate`, `stress-test`, `transfer`; *adjectives* `live`, `timed`, `realistic`, `callable`
+- **Distinction**: Practicing under realistic live constraints (clock, real audience, real text) so callability transfers.
 - **Associated positions**: `Mind → Learning → Deliberate Practice`; `Value → Benefit → Skill Gain`
-- **Common misplacement**: Practicing only in zero-pressure conditions and wondering why skills freeze live.
-- **Use sentences**:
-  - *"Ten minutes of **timed** **runtime training** builds more **callable** fluency than an hour of highlighting."*
-  - *"**Stress-test** your vocabulary by speaking under a real 60-second clock."*
+- **Common misplacement**: Practicing only in zero-pressure conditions and wondering why fluency freezes live.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `runtime training` | `run / simulate / pressure-test` · `timed, live` | *"Ten minutes of **timed runtime training** builds more fluency than an hour of passive reading."* |
 
 #### Skill Drill
 
 - **Primary position**: `Work → Practice → Skill Drill`
-- **Distinction**: Short, isolated repetitions targeting one exact sub-skill bottleneck.
-- **Leaf RUs**: `micro-drill`, `collocation drill`, `debugging rep`, `edge-case rep`, `focused rep`
-- **Associated language**: *verbs* `isolate`, `repeat`, `sharpen`, `target`; *adjectives* `short`, `isolated`, `focused`, `high-rep`
+- **Distinction**: Short, isolated repetitions targeting one exact weak sub-skill.
 - **Associated positions**: `Mind → Learning → Deliberate Practice`; `Body → Movement → Exercise`
-- **Common misplacement**: Repeating the smooth parts you already know instead of **isolating** the weak link.
-- **Use sentences**:
-  - *"Run a **short**, **focused** **collocation drill** on the exact verbs you keep misusing."*
-  - *"**Isolate** one sub-skill per **skill drill** so feedback stays sharp."*
+- **Common misplacement**: Repeating comfortable parts you already master while avoiding the bottleneck.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `skill drill` | `isolate / run / sharpen with` · `short, targeted` | *"**Isolate** the exact step where you stall and run a **short, targeted skill drill**."* |
 
 ### Problem
-
-Separates **explicit problem framing** from **upstream root causes**.
 
 #### Problem Statement
 
 - **Primary position**: `Work → Problem → Problem Statement`
-- **Distinction**: A crisp statement of the gap between current and desired state—before jumping to solutions.
-- **Leaf RUs**: `gap statement`, `bug report`, `issue brief`, `constraint summary`, `scope definition`
-- **Associated language**: *verbs* `write`, `narrow`, `agree on`, `frame`; *adjectives* `crisp`, `neutral`, `bounded`, `premature`
+- **Distinction**: A neutral, two-sentence description of the gap between current and desired state—without baking in a premature solution.
 - **Associated positions**: `Language → Sentence → Statement`; `Language → Question → Diagnostic Question`
-- **Common misplacement**: Baking a **premature** tool choice directly into the **problem statement**.
-- **Use sentences**:
-  - *"Write a two-sentence **problem statement** before debating which tool to buy."*
-  - *"A **bounded** **issue brief** keeps the whole team solving the same problem."*
+- **Common misplacement**: Jumping straight to tool shopping before agreeing on what is broken.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `problem statement` | `write / narrow / align on` · `crisp, solution-free` | *"Write a **crisp, solution-free problem statement** before pitching tools."* |
 
 #### Root Problem
 
 - **Primary position**: `Work → Problem → Root Problem`
-- **Distinction**: The upstream mechanism generating repeated failures—distinct from one-off surface symptoms.
-- **Leaf RUs**: `root cause`, `upstream bottleneck`, `structural defect`, `recurring failure`, `primary blocker`
-- **Associated language**: *verbs* `trace`, `expose`, `eliminate`, `patch`; *adjectives* `upstream`, `recurring`, `structural`, `surface`
+- **Distinction**: The upstream mechanism generating repeated failures—distinct from surface symptoms.
 - **Associated positions**: `Language → Question → Diagnostic Question`; `Work → Feedback → Error Feedback`
-- **Common misplacement**: Repeatedly **patching** a **surface** symptom while the **upstream bottleneck** stays intact.
-- **Use sentences**:
-  - *"This is the third delay from the same handoff—**trace** the **root problem** instead of **patching** it again."*
-  - *"**Eliminating** one **upstream bottleneck** removes five recurring symptoms at once."*
+- **Common misplacement**: Repeatedly patching the same surface symptom every Friday.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `root problem` | `trace / expose / eliminate` · `upstream, recurring` | *"This broke three weeks in a row—**trace** and **eliminate** the **upstream root problem**."* |
+| `band-aid patch` | `apply / rely on / replace` · `temporary, surface` | *"Stop relying on a **surface band-aid patch** when the schema is broken."* |
 
 ### Feedback
-
-Separates **single error signals** from **closed iteration loops**.
 
 #### Error Feedback
 
 - **Primary position**: `Work → Feedback → Error Feedback`
-- **Distinction**: Concrete mismatch between predicted outcome and real-world response.
-- **Leaf RUs**: `bug trace`, `failed test`, `reader confusion`, `rejection note`, `mismatch signal`
-- **Associated language**: *verbs* `capture`, `diagnose`, `log`, `act on`; *adjectives* `specific`, `early`, `high-signal`, `actionable`
+- **Distinction**: Concrete discrepancy between predicted outcome and actual reality.
 - **Associated positions**: `Mind → Learning → Feedback Utilization`; `Technology → Automation → Script`
-- **Common misplacement**: Hiding a **failed test** instead of reading it as **high-signal** calibration data.
-- **Use sentences**:
-  - *"That **failed test** is **early**, **actionable** **error feedback**—it narrowed the search space immediately."*
-  - *"**Capture** where readers paused; that confusion is pure calibration data."*
+- **Common misplacement**: Hiding failed tests to protect ego instead of harvesting calibration signal.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `error feedback` | `capture / trace / act on` · `early, high-signal` | *"That failed build gave us **early, high-signal error feedback** before launch."* |
 
 #### Feedback Loop
 
 - **Primary position**: `Work → Feedback → Feedback Loop`
-- **Distinction**: A closed cycle (`ship small → observe reality → adjust next iteration`) that compounds quality rapidly.
-- **Leaf RUs**: `iteration cycle`, `review loop`, `test-and-adjust cycle`, `build-measure loop`, `tight loop`
-- **Associated language**: *verbs* `close`, `tighten`, `shorten`, `run`; *adjectives* `tight`, `delayed`, `broken`, `iterative`
+- **Distinction**: A closed cycle (`ship small → observe reality → adjust`) compounding quality far faster than solo perfectionism.
 - **Associated positions**: `Work → Project → Project Artifact`; `Technology → Workflow → Hybrid Workflow`
-- **Common misplacement**: Working in secret for months with a **broken** or **delayed** **feedback loop**.
-- **Use sentences**:
-  - *"**Shorten** the **feedback loop** by showing a rough v1 on Day 2 instead of Day 30."*
-  - *"A **tight** **iteration cycle** outperforms solo perfectionism every time."*
+- **Common misplacement**: Polishing in secret for three months with a **broken feedback loop**.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `feedback loop` | `tighten / shorten / close / run` · `tight, delayed, broken` | *"**Shorten** the **feedback loop** by shipping v1 to five readers on Day 3."* |
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch08-feedback-loop-sim"></div>
 :::
 
+**Register & Precision Ladder（语域阶梯）**:
+
+| 240p Blunt | Natural Everyday Idiom | Domain-Precise RU Sentence |
+|---|---|---|
+| *"I'm busy but stuck."* | *"I'm spinning my wheels."* | *"I'm logging motion without shipping a **tangible project artifact**—time to **carve out** a **single action task**."* |
+| *"It broke again."* | *"We keep putting out the same fire."* | *"We're applying a **band-aid patch** instead of **eliminating** the **upstream root problem**."* |
+| *"I'm not ready to show it."* | *"I'm still polishing it."* | *"Polishing in secret creates a **broken feedback loop**—**ship** a rough v1 to get **early error feedback**."* |
+
+## Stress-Testing Execution Boundaries & Loops（执行相变与耦合回路沙盘）
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch08-motion-vs-progress-lab"></div>
+:::
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch08-work-network-sim"></div>
+:::
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch08-work-edge-builder"></div>
+:::
+
 ## Reading a Full Causal Chain in Work Language（用领域语言读通完整因果链）
 
-> *"Leaving an **outcome goal** unsplit turned a simple **project** into a vague blocker. Once we **carved out** a **single action task**, **shipped** a rough **project artifact**, and **tightened** the **feedback loop**, **error feedback** exposed the **root problem** in one afternoon."*
+> *"Leaving an **outcome goal** unsplit kept us **spinning our wheels** on a vague **project**. Once we **carved out** one **single action task**, **shipped** a **minimal working prototype**, and **tightened** the **feedback loop**, **early error feedback** **exposed** the **upstream root problem** in one afternoon."*
 
 ```text
 unsplit outcome goal (Goal)
 → single action task (Task)
-→ rough project artifact (Project)
+→ minimal working prototype (Project)
 → tight feedback loop (Feedback)
-→ exposed root problem (Problem)
+→ exposed upstream root problem (Problem)
 ```
 
 ## Language Transfer & Counterexample Check（变式、反例与语言边界检验）
 
-1. **RU vs. Associated Language（词性边界检验）**: In *"Let's **tighten** the **feedback loop** and **ship** one **inspectable** **prototype**,"* which phrases sit on the RU Tree spine?
-   - *Answer*: `feedback loop` (`Work → Feedback → Feedback Loop`) and `prototype` (`Work → Project → Project Artifact`) are **RUs**; `tighten`, `ship`, and `inspectable` are **Associated Language**.
-2. **Primary vs. Associated Position（主位置 vs 关联位置变式）**: Where does `missed milestone` sit first, and where does it connect?
-   - *Answer*: Primary: `Work → Project → Milestone`; Associated: `Work → Feedback → Error Feedback` (it signals a scope or timeline mismatch).
-3. **Domain Boundary Counterexample（领域边界反例）**: *"Our timeline, single action tasks, and milestones are spotless—yet my teammate keeps ignoring my handoffs and gets tense whenever I check in."*
-   - *Answer*: Work vocabulary cannot name interpersonal trust, boundaries, or role expectations. That exact boundary forces **Relationship** language next.
+1. **Collocation Trap Check**: Why does *"I want to build a feedback loop longer"* say the exact opposite of what you want?
+   - *Fix*: You want to **shorten / tighten** a **feedback loop** so reality calibrates your work faster.
+2. **Domain Boundary Counterexample**: Your tasks are atomic, milestones are hit, and artifacts ship on time—yet your teammate silently ignores your handoffs and grows tense whenever you follow up. Is this a `Work` failure?
+   - *Fix*: **No.** Solo execution is intact; the missing vocabulary is `Relationship` (*boundaries, reliability, trust repair, coordination,* and *relational roles*).
 
 ## Chapter Output & Next Tension（本章输出与下一张力）
 
 ```text
-Vague: "I'm busy but stuck."
-Placed Work Language:
-  RU (Single Action Task / Project Artifact / Root Problem / Feedback Loop)
-  + Associated Verb/Adj (carve out / ship / trace / tighten / verifiable)
-  → crisp, callable execution English
+Blunt 240p: "I'm busy / stuck / procrastinating."
+Idiomatic:  "Spinning my wheels / Putting out the same fire."
+Placed RU:  [Process Goal / Single Action Task / Project Artifact / Root Problem / Feedback Loop]
+            + [locked native verb: commit to / carve out / ship / eliminate / tighten]
 ```
 
-::: {.callout-note title="Next Tension（继续推进：独自执行的语言齐了，但如何谈论人与人之间的边界、信任与协作？）"}
-The counterexample above marks Work's boundary: **task lists organize solo work, not human arrangements.** Work has no words for *reliability vs. apology, time boundaries, trust repair,* or *peer vs. mentor roles*. That language gap forces **Relationship** to grow next.
+::: {.callout-note title="Next Tension（继续推进：独自执行的语言齐了，但一进入双人协作，为什么清晰的流程还是撞墙？）"}
+The boundary counterexample above exposes Work's ceiling: **task boards organize solo execution, never human arrangements.** Work has no words for *reliability vs. apology, time boundaries, trust repair,* or *peer vs. mentor roles*. That language gap forces **Relationship** to grow next.
 :::

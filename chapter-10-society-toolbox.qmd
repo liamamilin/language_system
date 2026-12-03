@@ -2,30 +2,30 @@
 title: "Society Toolbox（社会工具箱）"
 ---
 
-::: {.callout-important title="Growth Tension from Relationship（生长张力：一对一关系的语言齐了，如何谈论组织、市场、规则与平台生态？）"}
-**Why this domain language comes next:** Relationship language named 1-on-1 trust, boundaries, and roles. Yet when you read news, career discussions, or creator essays—or try to explain why reach dropped or pay diverged from effort—interpersonal words cannot name supra-individual structures. To read and speak accurately about macro forces, **Society** domain language must grow out of Relationship.
+::: {.callout-important title="Growth Tension from Relationship（生长张力：一对一关系的语言齐了，组织配额、薪资带宽与平台算法怎么谈论？）"}
+**Why this domain language comes next:** Relationship language named 1-on-1 boundaries, reliability, and coordination. Yet when you read career essays, economic news, or creator analyses—or explain why good work went unseen—interpersonal words cannot name supra-individual structures. To read and speak accurately about macro forces, **Society** domain language must grow out of Relationship.
 :::
 
 ## Starting From a Real Language Bottleneck（从真实语言卡点出发）
 
-Compare two English ways of describing the exact same career or publishing situation:
+Compare three ways of describing the exact same publishing or career setback in English:
 
-- **Vague learner sentence**: *"Nobody read my post and my pay is low, so maybe I'm just not good enough."*
-- **Domain-language passage**: *"A sudden **platform rule** tweak shifted distribution across the **creator economy**, while my compensation reflects **labor-market** scarcity rather than intrinsic worth. Separating **social norms** from my actual **career path** keeps my strategy grounded."*
+- **240p Blunt English**: *"Nobody saw my post and my pay is low, so maybe I'm just not good enough."*
+- **Everyday Idiomatic English**: *"The algorithm buried my post, and this whole sector is pretty saturated right now."*
+- **Domain-Precise RU English**: *"An **opaque platform rule** **throttled** reach across the **creator economy**, while compensation reflects **labor-market** scarcity rather than intrinsic worth. Building a **direct distribution channel** strengthens my **portable career path**."*
 
-Once you own **Society** RUs (*platform rule, creator economy, labor market, social norm, career path, organization, institution*) and their **associated verbs/adjectives** (*govern, price, reward, constrain, structural, unwritten*), articles about economics, organizations, and platforms become immediately legible.
+Notice the bridge from everyday idioms (*the algorithm buried it, sector is saturated*) straight into placed **Society RUs** with **locked native collocations** (`platform rule` + `throttle / shift / reward`; `labor market` + `price / saturate`; `social norm` + `internalize / question`; `career path` + `compound / pivot`).
 
-- **Object of Study（语言研究对象）**: The English vocabulary of supra-individual structures—roles, groups, organizations, institutions, markets, rules, career trajectories, and digital platform ecologies.
-- **Original Problem（原始语言问题）**: How to name **structural forces and incentives** cleanly instead of collapsing them into personal flaws or 1-on-1 intentions.
-- **Key Boundary（领域语言边界）**: Society names **social, economic, and institutional structures**, not the software, data pipelines, or AI workflows mediating daily action (`Technology`, next chapter).
+- **Object of Study（语言研究对象）**: The English vocabulary of supra-individual structures—professional roles, communities, organizations, macro institutions, markets, legal/platform/social rules, career paths, and digital platform ecologies.
+- **Validity Boundary（成立条件与边界）**: Society names **structural incentives, pricing, and macro rules**—never personal worth (`Value`) and never the software, data pipelines, or AI workflows mediating execution (`Technology`, next chapter).
 
 ## Building the Semantic Model First（先建语义模型，再看 8 个分组）
 
-Every Society term in English belongs to one of **three structural layers**:
+Every Society term in English operates in one of **three structural layers**:
 
-1. **Social Containers Vocabulary（社会容器词汇）**: Where people sit—**Role**, **Group**, **Organization**, and macro **Institution**.
-2. **Allocation & Rules Vocabulary（分配与规则词汇）**: What sets prices, visibility, and constraints—**Market** and **Rule**.
-3. **Navigation Arenas Vocabulary（长期航道词汇）**: Where individual work meets society over time—**Career** and **Platform Ecology**.
+1. **Social Containers（社会容器）**: Where people sit—**Role**, **Group**, **Organization**, and macro **Institution**.
+2. **Allocation & Rules（分配与规则）**: What sets prices, visibility, and constraints—**Market** and **Rule**.
+3. **Navigation Arenas（长期航道）**: Where individual work meets society over time—**Career** and **Platform Ecology**.
 
 ```text
 [Social Containers]              [Allocation & Rules]          [Navigation Arenas]
@@ -33,236 +33,209 @@ Role + Group + Org + Institution ──► Market + Rule ──► Career + Plat
 ```
 
 **Mechanism vs. Convention（语义机制 vs 命名约定）**:
-Separating *market price* from *intrinsic quality*, and *platform rules* from *personal worth*, is a genuine semantic distinction. Organizing those three layers into **8 Groups** is a practical **recall convention（人为约定）**.
+Separating *platform distribution* from *intrinsic quality* and *market price* from *human worth* is a core structural distinction. Dividing those three layers into **8 Groups** is a practical **recall convention（人为约定）**.
 
-| Layer | Group | What Distinction It Names | Core Question in Society Language |
+| Layer | Group | What Confusion It Resolves | Core Question in Society Language |
 |---|---|---|---|
-| Containers | Role（角色） | Functional social slot vs. whole identity | What expectations attach to this role? |
-| Containers | Group（群体） | Local circle/cohort vs. "everyone" | Which community or cohort norm is active? |
-| Containers | Organization（组织） | Incentive-driven entity vs. personal friend | What incentives steer this organization? |
-| Containers | Institution（制度） | Macro system (law/education/finance) vs. local quirk | Which macro institution sets the boundary? |
-| Allocation | Market（市场） | Supply-demand pricing vs. human worth | What market scarcity is setting this price? |
-| Allocation | Rule（规则） | Binding law vs. platform rule vs. optional norm | Which kind of rule is operating here? |
-| Arenas | Career（职业） | Multi-year trajectory vs. single job title | How does this job fit the broader career path? |
-| Arenas | Platform Ecology（平台生态） | Distribution mechanics vs. intrinsic craft | What does this platform ecology reward? |
+| Containers | Role（角色） | Taking role-bound friction personally | Is pushback aimed at me or my role mandate? |
+| Containers | Group（群体） | Mistaking one local bubble for "everyone" | Which community or cohort norm is active? |
+| Containers | Organization（组织） | Expecting a company to reciprocate like a friend | What real incentives steer this organization? |
+| Containers | Institution（制度） | Treating macro statutory/financial shifts as local quirks | Which macro institution sets the hard constraint? |
+| Allocation | Market（市场） | Equating market pricing with intrinsic human worth | What scarcity or demand signal sets this price? |
+| Allocation | Rule（规则） | Obeying unwritten social norms as binding laws | Is this a legal rule, platform rule, or social norm? |
+| Arenas | Career（职业） | Confusing one job title with a multi-year trajectory | Does this job strengthen my portable career path? |
+| Arenas | Platform Ecology（平台生态） | Equating algorithm reach with craft quality | What does this platform ecology reward or throttle? |
 
-## Core Containers & Associated Language（核心容器与关联语言）
+## Core Containers, Exact Collocations & Register Ladders（核心容器、地道搭配与语域阶梯）
 
 ### Role
-
-Separates **a functional slot** from **personal identity**.
 
 #### Professional Role（职业角色）
 
 - **Primary position**: `Society → Role → Professional Role`
-- **Distinction**: The formal responsibilities, scope, and authority attached to a position.
-- **Leaf RUs**: `product manager`, `reviewer`, `educator`, `decision owner`, `role mandate`
-- **Associated language**: *verbs* `hold`, `define`, `step into`, `outgrow`; *adjectives* `formal`, `scoped`, `ambiguous`, `cross-functional`
+- **Distinction**: The formal responsibilities, scope, and authority attached to a position—separate from private identity.
 - **Associated positions**: `Relationship → Relational Role → Peer`; `Society → Organization → Company`
-- **Common misplacement**: Taking friction aimed at a **role mandate** as a personal attack.
-- **Use sentences**:
-  - *"Pushback on scope is aimed at my **professional role**, not at me personally."*
-  - *"An **ambiguous** **role mandate** creates friction even between skilled teammates."*
+- **Common misplacement**: Taking scope friction aimed at a role mandate as personal hostility.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `role mandate` | `define / clarify / step outside` · `clear, ambiguous` | *"Pushback on scope targets my **role mandate**, not my personal worth."* |
 
 #### Worker（工作者）
 
 - **Primary position**: `Society → Role → Worker`
-- **Distinction**: One's structural position trading time, skill, and output inside a labor system.
-- **Leaf RUs**: `employee`, `contractor`, `independent builder`, `knowledge worker`, `contributor`
-- **Associated language**: *verbs* `negotiate`, `upskill`, `contribute`, `retain`; *adjectives* `salaried`, `independent`, `replaceable`, `portable`
+- **Distinction**: Structural position trading skill and output inside a labor system.
 - **Associated positions**: `Society → Market → Labor Market`; `Society → Career → Career Path`
-- **Common misplacement**: Confusing employment loyalty with permanent structural security.
-- **Use sentences**:
-  - *"As a **knowledge worker**, keep your core skills **portable** across employers."*
-  - *"**Independent** **contractors** price risk differently from **salaried** employees."*
+- **Common misplacement**: Treating employer loyalty as guaranteed structural reciprocity.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `portable skill` | `build / retain / compound` · `cross-industry` | *"Keep your core skills **portable** rather than tied to one employer's internal stack."* |
 
 ### Group
-
-Separates **specific social circles** from **universal consensus**.
 
 #### Community（社群）
 
 - **Primary position**: `Society → Group → Community`
-- **Distinction**: A recurring network sharing language, standards, and mutual support.
-- **Leaf RUs**: `practice group`, `open-source community`, `alumni network`, `local circle`, `guild`
-- **Associated language**: *verbs* `join`, `contribute to`, `nurture`, `belong to`; *adjectives* `active`, `tight-knit`, `supportive`, `insular`
+- **Distinction**: A shared-practice network with recurring norms, vocabulary, and peer support.
 - **Associated positions**: `Relationship → Connection → Bond`; `Value → Benefit → Network Effect`
-- **Common misplacement**: Treating one **insular** circle's consensus as universal truth.
-- **Use sentences**:
-  - *"An **active** **practice group** makes daily language use far easier to sustain."*
-  - *"Watch out when a **tight-knit** **community** turns **insular**."*
+- **Common misplacement**: Mistaking an insular bubble's consensus for universal truth.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `practice community` | `join / contribute to / outgrow` · `active, insular` | *"An **active practice community** keeps weekly writing consistent far better than willpower."* |
 
 #### Interest Group（兴趣小组）
 
 - **Primary position**: `Society → Group → Interest Group`
-- **Distinction**: People gathered around a specific hobby, craft, or niche topic.
-- **Leaf RUs**: `reading club`, `study circle`, `hobby forum`, `craft meetup`
-- **Associated language**: *verbs* `gather`, `swap`, `discuss`, `organize`; *adjectives* `niche`, `casual`, `enthusiastic`, `focused`
+- **Distinction**: People gathered around a specific hobby or craft topic.
 - **Associated positions**: `Mind → Desire & Motivation → Intrinsic Motivation`
-- **Common misplacement**: Expecting formal career sponsorship from a **casual** **interest group**.
-- **Use sentences**:
-  - *"This **niche** **reading club** is ideal for swapping sharp notes."*
-  - *"Keep the **study circle** **focused** on one chapter per week."*
+- **Common misplacement**: Expecting formal career sponsorship from a casual hobby forum.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `study circle` | `gather / run / keep focused` · `niche, small` | *"Our **niche study circle** swaps sharp notes on one chapter every week."* |
 
 #### Demographic（人口群体）
 
 - **Primary position**: `Society → Group → Demographic`
-- **Distinction**: A statistical cohort used for macro analysis—never for stereotyping an individual.
-- **Leaf RUs**: `age cohort`, `urban segment`, `income bracket`, `student cohort`, `regional market`
-- **Associated language**: *verbs* `segment`, `analyze`, `shift`, `target`; *adjectives* `broad`, `aging`, `emerging`, `statistical`
+- **Distinction**: A statistical cohort used for macro trends—never for stereotyping one individual.
 - **Associated positions**: `Society → Market → Price`; `Technology → Data → Dataset`
-- **Common misplacement**: Applying a **statistical** cohort average rigidly to one human.
-- **Use sentences**:
-  - *"A **statistical** **age cohort** explains macro demand, not individual choices."*
-  - *"Our product serves an **emerging** **segment** of self-directed learners."*
+- **Common misplacement**: Projecting a statistical average rigidly onto one human.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `statistical cohort` | `segment / analyze / track` · `emerging, broad` | *"A **statistical cohort** explains macro demand, never an individual's character."* |
 
 ### Organization
-
-Separates **incentive-driven institutions** from **human friendships**.
 
 #### Company（公司）
 
 - **Primary position**: `Society → Organization → Company`
-- **Distinction**: A commercial entity governed by revenue, margins, survival, and competitive strategy.
-- **Leaf RUs**: `startup`, `enterprise`, `employer`, `business unit`, `headcount budget`
-- **Associated language**: *verbs* `operate`, `restructure`, `allocate`, `prioritize`; *adjectives* `profit-driven`, `lean`, `bureaucratic`, `resource-constrained`
+- **Distinction**: A commercial entity governed by margins, strategy, and headcount budgets.
 - **Associated positions**: `Society → Market → Labor Market`; `Society → Career → Job`
-- **Common misplacement**: Expecting a **profit-driven** **company** to reciprocate like a close friend.
-- **Use sentences**:
-  - *"The hiring freeze reflects a **headcount budget** shift, not personal disapproval."*
-  - *"**Lean** **startups** optimize for speed; large **enterprises** optimize for risk control."*
+- **Common misplacement**: Expecting a commercial company to act like a close personal friend.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `headcount budget` | `cap / freeze / allocate` · `tight, division-wide` | *"A **frozen headcount budget** is an org constraint, not a verdict on your performance."* |
 
 #### Non-profit（非营利组织）
 
 - **Primary position**: `Society → Organization → Non-profit`
-- **Distinction**: A mission-driven organization shaped by grants, donors, governance, and public trust.
-- **Leaf RUs**: `foundation`, `charity`, `research institute`, `grant board`, `mission charter`
-- **Associated language**: *verbs* `fund`, `govern`, `audit`, `advocate`; *adjectives* `mission-driven`, `grant-funded`, `accountable`, `public-facing`
+- **Distinction**: A mission-driven entity constrained by grants, donors, and public governance.
 - **Associated positions**: `Value → Purpose → Legacy`; `Society → Institution → Legal System`
-- **Common misplacement**: Assuming "non-profit" means zero resource constraints or governance politics.
-- **Use sentences**:
-  - *"Even a **mission-driven** **foundation** operates under strict **grant-funded** timelines."*
-  - *"Public trust keeps a **non-profit** **accountable** to its charter."*
+- **Common misplacement**: Assuming "non-profit" means zero funding incentives or resource trade-offs.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `grant cycle` | `align with / navigate / depend on` · `annual, rigid` | *"Even a mission-driven foundation operates inside strict **grant cycles**."* |
 
 #### Government Agency（政府机构）
 
 - **Primary position**: `Society → Organization → Government Agency`
-- **Distinction**: A statutory public body governed by formal compliance, precedent, and public mandate.
-- **Leaf RUs**: `regulator`, `public office`, `licensing board`, `municipal department`, `public mandate`
-- **Associated language**: *verbs* `regulate`, `enforce`, `issue`, `comply with`; *adjectives* `statutory`, `procedural`, `public`, `binding`
+- **Distinction**: A statutory public body governed by formal compliance and precedent.
 - **Associated positions**: `Society → Rule → Legal Rule`; `Society → Institution → Legal System`
-- **Common misplacement**: Expecting startup speed from a **procedural** public office.
-- **Use sentences**:
-  - *"Build extra lead time when a project requires **statutory** **licensing** approval."*
-  - *"The **regulator** enforces **binding** rules rather than negotiating ad hoc."*
+- **Common misplacement**: Expecting startup speed from a statutory compliance office.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `statutory procedure` | `follow / account for / clear` · `formal, slow` | *"Pad extra lead time whenever launch depends on **statutory procedure**."* |
 
 ### Institution
-
-Separates **macro societal pillars** from **isolated local glitches**.
 
 #### Education System（教育制度）
 
 - **Primary position**: `Society → Institution → Education System`
-- **Distinction**: Formal schooling and credentialing structures—useful for signaling, distinct from lifelong learning (`Mind → Learning`).
-- **Leaf RUs**: `degree`, `curriculum`, `credential`, `standardized test`, `accreditation`
-- **Associated language**: *verbs* `certify`, `sort`, `enroll`, `supplement`; *adjectives* `formal`, `credentialed`, `standardized`, `outdated`
+- **Distinction**: Formal credentialing and sorting structures—useful for signaling, distinct from real learning (`Mind → Learning`).
 - **Associated positions**: `Mind → Learning → Deliberate Practice`; `Society → Career → Career Path`
-- **Common misplacement**: Equating a **formal credential** with live, callable skill.
-- **Use sentences**:
-  - *"The **education system** grants a **credential**; **deliberate practice** builds real capability."*
-  - *"A **standardized** **curriculum** rarely matches fast-moving field requirements."*
+- **Common misplacement**: Equating a degree credential with callable capability.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `formal credential` | `earn / signal with / supplement` · `standardized` | *"A **formal credential** opens doors; **deliberate practice** builds callable skill."* |
 
 #### Legal System（法律制度）
 
 - **Primary position**: `Society → Institution → Legal System`
-- **Distinction**: Binding statutes, contracts, IP rights, and dispute-resolution courts.
-- **Leaf RUs**: `contract`, `copyright`, `liability`, `jurisdiction`, `compliance`
-- **Associated language**: *verbs* `bind`, `draft`, `enforce`, `dispute`; *adjectives* `binding`, `enforceable`, `compliant`, `ambiguous`
+- **Distinction**: Enforceable statutes, contracts, and IP boundaries.
 - **Associated positions**: `Society → Rule → Legal Rule`; `Value → Risk → Failure Risk`
-- **Common misplacement**: Relying on casual verbal goodwill where an **enforceable contract** is required.
-- **Use sentences**:
-  - *"Put IP ownership in a **binding** **contract** even when collaborating with friends."*
-  - *"Check **compliance** requirements before launching in a new **jurisdiction**."*
+- **Common misplacement**: Relying on informal verbal goodwill where a binding contract is required.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `binding contract` | `draft / review / sign / enforce` · `explicit, enforceable` | *"Even among friends, put IP ownership in a **binding contract**."* |
 
 #### Financial System（金融系统）
 
 - **Primary position**: `Society → Institution → Financial System`
-- **Distinction**: Banking, credit, interest rates, taxation, and capital markets shaping personal risk and liquidity.
-- **Leaf RUs**: `interest rate`, `tax bracket`, `inflation`, `credit line`, `liquidity`
-- **Associated language**: *verbs* `borrow`, `hedge`, `compound`, `tighten`; *adjectives* `liquid`, `leveraged`, `macroeconomic`, `volatile`
+- **Distinction**: Interest rates, credit, taxation, and liquidity channels shaping macro risk.
 - **Associated positions**: `Value → Cost → Opportunity Cost`; `Value → Risk → Uncertainty`
-- **Common misplacement**: Reading **macroeconomic** rate shifts purely as personal budgeting failure.
-- **Use sentences**:
-  - *"Rising **interest rates** **tightened** borrowing across the entire **financial system**."*
-  - *"Maintaining personal **liquidity** gives you real leverage during **volatile** cycles."*
+- **Common misplacement**: Treating macro rate shifts as purely personal budgeting flaws.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `liquidity` | `maintain / preserve / squeeze` · `personal, tight` | *"Preserving personal **liquidity** gives you real optionality during **volatile** cycles."* |
 
 ### Market
-
-Separates **supply-demand pricing signals** from **human or craft worth**.
 
 #### Labor Market（劳动力市场）
 
 - **Primary position**: `Society → Market → Labor Market`
-- **Distinction**: Supply, demand, scarcity, and bargaining power for specific skill combinations at a given time.
-- **Leaf RUs**: `pay band`, `skill scarcity`, `hiring demand`, `bargaining power`, `compensation benchmark`
-- **Associated language**: *verbs* `price`, `reward`, `shift`, `clear`; *adjectives* `competitive`, `saturated`, `scarce`, `cyclical`
+- **Distinction**: Supply, demand, skill scarcity, and bargaining power setting compensation at a given time.
 - **Associated positions**: `Society → Career → Career Path`; `Value → Benefit → Skill Gain`
-- **Common misplacement**: Translating a **cyclical** **pay band** directly into personal worth.
-- **Use sentences**:
-  - *"Compensation reflects **skill scarcity** in the **labor market**, not your worth as a person."*
-  - *"Check external **compensation benchmarks** before entering a salary negotiation."*
+- **Common misplacement**: Equating a cyclical pay band with human worth.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `skill scarcity` | `price / reward / command` · `high, cyclical` | *"The **labor market** **prices** **skill scarcity** and timing, not human worth."* |
+| `pay band` | `benchmark / negotiate within / outgrow` · `transparent` | *"Check external **pay bands** before entering any compensation talk."* |
 
 #### Price（价格）
 
 - **Primary position**: `Society → Market → Price`
-- **Distinction**: A clearing signal reflecting willingness to pay, scarcity, and timing—not an absolute verdict on quality.
-- **Leaf RUs**: `market rate`, `fee`, `subscription tier`, `discount`, `margin`
-- **Associated language**: *verbs* `set`, `signal`, `negotiate`, `fluctuate`; *adjectives* `fair`, `inflated`, `competitive`, `transparent`
+- **Distinction**: A clearing signal reflecting willingness to pay and scarcity—not an absolute verdict on quality.
 - **Associated positions**: `Value → Cost → Opportunity Cost`; `Value → Standard → Quality Standard`
-- **Common misplacement**: Assuming a high **price** guarantees high **quality standard**.
-- **Use sentences**:
-  - *"**Price** is a **market** clearing signal; inspect **quality standard** independently."*
-  - *"Transparent **subscription tiers** reduce friction during checkout."*
+- **Common misplacement**: Assuming expensive automatically guarantees high quality.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `market rate` | `benchmark / charge / command` · `prevailing, fair` | *"**Price** is a clearing signal; inspect **quality standard** independently of the **market rate**."* |
 
 ### Rule
-
-Separates **statutory laws**, **platform mechanics**, and **negotiable social norms**.
 
 #### Platform Rule（平台规则）
 
 - **Primary position**: `Society → Rule → Platform Rule`
-- **Distinction**: Ranking algorithms, moderation policies, and monetization terms controlled by a platform.
-- **Leaf RUs**: `ranking algorithm`, `distribution policy`, `rate limit`, `revenue split`, `moderation rule`
-- **Associated language**: *verbs* `reward`, `throttle`, `change`, `enforce`; *adjectives* `opaque`, `algorithmic`, `shifting`, `platform-specific`
+- **Distinction**: Ranking algorithms, moderation policies, and revenue splits controlled by a platform owner.
 - **Associated positions**: `Society → Platform Ecology → Creator Economy`; `Technology → Technology Platform → API Platform`
-- **Common misplacement**: Calling an **algorithmic** reach drop *"my thinking got worse."*
-- **Use sentences**:
-  - *"The **ranking algorithm** **shifted** last week; separate **platform rules** from your craft quality."*
-  - *"Never build your whole business on one **opaque** **distribution policy**."*
+- **Common misplacement**: Calling an algorithmic reach drop *"my ideas got worse."*
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `platform rule` | `throttle / shift / reward / adapt to` · `opaque, algorithmic` | *"An **opaque platform rule** **throttled** feed reach—don't confuse distribution with craft."* |
 
 #### Social Norm（社会规范）
 
 - **Primary position**: `Society → Rule → Social Norm`
-- **Distinction**: Unwritten expectations about *"what normal people do"*—psychologically loud, yet optional.
-- **Leaf RUs**: `unwritten script`, `peer expectation`, `status signal`, `convention`, `age milestone`
-- **Associated language**: *verbs* `conform to`, `question`, `internalize`, `break`; *adjectives* `unwritten`, `local`, `optional`, `inherited`
+- **Distinction**: Unwritten expectations (*"what people do by age 30"*)—psychologically loud, yet negotiable.
 - **Associated positions**: `Relationship → Influence → Social Proof`; `Value → Purpose → Personal Purpose`
-- **Common misplacement**: Treating a **local**, **unwritten** **social norm** as a binding law.
-- **Use sentences**:
-  - *"That anxiety came from an **inherited** **social norm**, not from my own goals."*
-  - *"Question **unwritten scripts** before letting them dictate a ten-year decision."*
+- **Common misplacement**: Obeying a local unwritten script as if it were statutory law.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `unwritten social norm` | `internalize / question / opt out of` · `local, inherited` | *"Feeling ‘behind’ came from an **inherited social norm**, not from my actual goals."* |
 
 #### Legal Rule（法律规则）
 
 - **Primary position**: `Society → Rule → Legal Rule`
-- **Distinction**: Enforceable statutory requirements carrying concrete legal penalties.
-- **Leaf RUs**: `statute`, `regulation`, `tax rule`, `privacy law`, `licensing requirement`
-- **Associated language**: *verbs* `comply with`, `violate`, `verify`, `amend`; *adjectives* `mandatory`, `statutory`, `binding`, `strict`
+- **Distinction**: Binding statutory requirements carrying enforceable penalties.
 - **Associated positions**: `Society → Institution → Legal System`; `Value → Ethics → Responsibility`
-- **Common misplacement**: Treating a **mandatory** **legal rule** casually like a flexible norm.
-- **Use sentences**:
-  - *"Data retention here is a **mandatory** **legal rule**, not an optional style choice."*
-  - *"Verify **privacy law** constraints before logging user data."*
+- **Common misplacement**: Treating a mandatory legal rule casually like an optional norm.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `statutory rule` | `comply with / verify / enforce` · `mandatory, binding` | *"Privacy retention here is a **mandatory statutory rule**, not a flexible style choice."* |
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch10-structure-vs-personal"></div>
@@ -270,79 +243,88 @@ Separates **statutory laws**, **platform mechanics**, and **negotiable social no
 
 ### Career
 
-Separates **a multi-year trajectory** from **one temporary job container**.
-
 #### Career Path（职业路径）
 
 - **Primary position**: `Society → Career → Career Path`
-- **Distinction**: The compounding arc of skills, reputation, and optionality built across years.
-- **Leaf RUs**: `trajectory`, `optionality`, `portfolio of work`, `domain reputation`, `long-term positioning`
-- **Associated language**: *verbs* `shape`, `pivot`, `compound`, `position`; *adjectives* `compounding`, `portable`, `non-linear`, `resilient`
+- **Distinction**: The compounding multi-year arc of skills, reputation, and optionality.
 - **Associated positions**: `Value → Benefit → Compound Return`; `Society → Market → Labor Market`
-- **Common misplacement**: Optimizing one quarter's comfort while letting long-term **optionality** decay.
-- **Use sentences**:
-  - *"Does this role strengthen my **portable** **career path**, or lock me into a narrow stack?"*
-  - *"A public **portfolio of work** makes a **non-linear** **trajectory** legible."*
+- **Common misplacement**: Trading long-term optionality for short-term comfort in one role.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `career path` | `compound / pivot / strengthen` · `portable, non-linear` | *"A public **portfolio of work** makes a **non-linear career path** legible."* |
 
 #### Job（岗位）
 
 - **Primary position**: `Society → Career → Job`
-- **Distinction**: One bounded employment slot trading defined responsibilities for pay and exposure.
-- **Leaf RUs**: `position`, `role opening`, `employment contract`, `day job`, `tenure`
-- **Associated language**: *verbs* `land`, `outgrow`, `leave`, `scope`; *adjectives* `full-time`, `remote`, `temporary`, `high-leverage`
+- **Distinction**: One bounded employment container trading defined responsibilities for pay and exposure.
 - **Associated positions**: `Society → Role → Professional Role`; `Society → Organization → Company`
-- **Common misplacement**: Confusing losing one **job** container with losing your entire **career path**.
-- **Use sentences**:
-  - *"A **job** is a container for income and learning, not your whole identity."*
-  - *"She **outgrew** the **position** once the learning curve flattened."*
+- **Common misplacement**: Treating a layoff as an erasure of your entire career path.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `job container` | `land / outgrow / step out of` · `bounded, high-leverage` | *"Losing a **job container** doesn't erase the portable skills in your **career path**."* |
 
 ### Platform Ecology
-
-Separates **craft quality** from **the digital distribution ecosystem it enters**.
 
 #### Creator Economy（创作者经济）
 
 - **Primary position**: `Society → Platform Ecology → Creator Economy`
-- **Distinction**: The attention-to-trust-to-monetization loop governing independent writers, educators, and builders.
-- **Leaf RUs**: `audience`, `newsletter`, `distribution channel`, `packaging`, `direct ownership`
-- **Associated language**: *verbs* `publish`, `distribute`, `monetize`, `retain`; *adjectives* `algorithm-dependent`, `direct`, `niche`, `compounding`
+- **Distinction**: The attention-to-trust-to-monetization loop governing independent writers and builders.
 - **Associated positions**: `Society → Rule → Platform Rule`; `Work → Project → Project Artifact`
-- **Common misplacement**: Expecting quiet depth alone to travel without **distribution channel** fit.
-- **Use sentences**:
-  - *"In the **creator economy**, **direct ownership** via a newsletter reduces **algorithm-dependent** risk."*
-  - *"Clear **packaging** earns the click; real depth earns reader retention."*
+- **Common misplacement**: Expecting quiet depth alone to travel without distribution-channel fit.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `direct ownership` | `build / cultivate / rely on` · `algorithm-proof` | *"Building **direct ownership** via a newsletter hedges against **algorithm-dependent** reach."* |
 
 #### Marketplace（市场平台）
 
 - **Primary position**: `Society → Platform Ecology → Marketplace`
-- **Distinction**: Two-sided platforms (app stores, freelance boards, stores) governed by ranking, reviews, and take-rates.
-- **Leaf RUs**: `listing`, `review velocity`, `take-rate`, `search ranking`, `discovery gate`
-- **Associated language**: *verbs* `rank`, `convert`, `list`, `compete`; *adjectives* `two-sided`, `crowded`, `review-driven`, `gated`
+- **Distinction**: Two-sided platforms governed by search ranking, review velocity, and take-rates.
 - **Associated positions**: `Society → Market → Price`; `Relationship → Influence → Social Proof`
-- **Common misplacement**: Blaming product craft alone when discoverability is **gated** by **review velocity**.
-- **Use sentences**:
-  - *"On a **review-driven** **marketplace**, early ratings act as a structural **discovery gate**."*
-  - *"Factor the platform **take-rate** into your margin from Day 1."*
+- **Common misplacement**: Blaming craft alone when discoverability is gated by review velocity.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `discovery gate` | `clear / run into / factor in` · `review-driven` | *"On a crowded **marketplace**, early review velocity acts as a structural **discovery gate**."* |
 
 #### Developer Ecosystem（开发者生态）
 
 - **Primary position**: `Society → Platform Ecology → Developer Ecosystem`
-- **Distinction**: The surrounding tooling, documentation, libraries, and talent pool around a technical stack.
-- **Leaf RUs**: `package ecosystem`, `community support`, `adoption curve`, `open-source stack`, `hiring liquidity`
-- **Associated language**: *verbs* `adopt`, `maintain`, `integrate`, `standardize`; *adjectives* `mature`, `fragmented`, `vibrant`, `niche`
+- **Distinction**: The tooling, libraries, documentation, and hiring liquidity surrounding a tech stack.
 - **Associated positions**: `Technology → Technology Platform → Dev Platform`; `Value → Risk → Failure Risk`
-- **Common misplacement**: Picking a clever niche tool while ignoring **mature** **community support**.
-- **Use sentences**:
-  - *"A **mature** **developer ecosystem** slashes long-term maintenance cost."*
-  - *"Check the **adoption curve** before betting a core product on a **niche** framework."*
+- **Common misplacement**: Picking a clever niche framework while ignoring long-term ecosystem support.
+
+| Leaf RU | Exact Native Collocations (Verbs / Adj) | Natural Callable English Sentence |
+|---|---|---|
+| `developer ecosystem` | `adopt / bet on / lean on` · `mature, vibrant, niche` | *"A **mature developer ecosystem** cuts long-term maintenance overhead dramatically."* |
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="ch10-incentive-platform-sim"></div>
 :::
 
-## Play for 2 Minutes: Domain Language Reading X-Ray（英文因果链 X 光透视）
+**Register & Precision Ladder（语域阶梯）**:
 
-Now test the book's core reading thesis directly: **when you can instantly spot which English words are placed RUs and which are Associated Verbs/Adjectives, a dense paragraph turns transparent.** Click each highlighted token in 3 authentic English passages to place it on the RU Tree (or tag it as Associated Language) and watch the full causal chain light up.
+| 240p Blunt | Natural Everyday Idiom | Domain-Precise RU Sentence |
+|---|---|---|
+| *"Nobody read my post, I'm bad."* | *"The algorithm buried it."* | *"An **opaque platform rule** **throttled** reach; evaluate **quality standard** separately from feed views."* |
+| *"My pay is low, I'm worthless."* | *"This sector is super crowded."* | *"The **labor market** **prices** **skill scarcity** and timing—not human worth."* |
+| *"I'm behind in life."* | *"Everyone else is settling down."* | *"I'm feeling an **inherited social norm**, not a failure of my own **career path**."* |
+
+## Stress-Testing Structural Attribution & Network Leverage（结构归因相变与网络沙盘）
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch10-structure-phase-lab"></div>
+:::
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch10-society-network-sim"></div>
+:::
+
+::: {.content-visible when-format="html"}
+<div data-ru-toy="ch10-soc-edge-builder"></div>
+:::
 
 ::: {.content-visible when-format="html"}
 <div data-ru-toy="stage3-domain-reading-xray"></div>
@@ -350,34 +332,24 @@ Now test the book's core reading thesis directly: **when you can instantly spot 
 
 ## Reading a Full Causal Chain in Society Language（用领域语言读通完整因果链）
 
-> *"An **opaque platform rule** **throttled** reach across the **creator economy**, yet our **labor-market** demand stayed strong because our **portfolio of work** lived on a **direct** **distribution channel** instead of relying on one **algorithm-dependent** feed."*
-
-```text
-opaque platform rule (Rule)
-→ throttled feed reach (Platform Ecology)
-→ direct distribution channel & portfolio (Career)
-→ resilient labor-market positioning (Market)
-```
+> *"An **opaque platform rule** **throttled** feed reach across the **creator economy**, yet our **labor-market** demand stayed resilient because our **portfolio of work** lived on a **direct distribution channel** inside a **mature developer ecosystem**."*
 
 ## Language Transfer & Counterexample Check（变式、反例与语言边界检验）
 
-1. **RU vs. Associated Language（词性边界检验）**: In *"A **mature** **developer ecosystem** **reduces** long-term maintenance cost,"* which phrase is the RU?
-   - *Answer*: `developer ecosystem` (`Society → Platform Ecology → Developer Ecosystem`) is the **RU**; `mature` and `reduces` are **Associated Language**.
-2. **Primary vs. Associated Position（主位置 vs 关联位置变式）**: Where does `social norm` sit first, and where does it connect?
-   - *Answer*: Primary: `Society → Rule → Social Norm`; Associated: `Relationship → Influence → Social Proof` and `Value → Purpose → Personal Purpose`.
-3. **Domain Boundary Counterexample（领域边界反例）**: *"Our market positioning and platform rules are crystal clear—yet our weekly dashboard still outputs wrong numbers because an unmonitored ingestion script silently drops rows."*
-   - *Answer*: Society language stops at human/institutional structures; naming *data pipelines, APIs, scripts,* and *AI workflows* requires **Technology** next.
+1. **Collocation Trap Check**: Why does *"The algorithm proved my quality is low"* collapse two domains?
+   - *Fix*: Algorithms **throttle** or **amplify** distribution; they never measure `Value → Quality Standard`.
+2. **Domain Boundary Counterexample**: Your market positioning and platform strategy are crystal clear—yet your weekly dashboard still outputs wrong numbers because an unmonitored scraper script silently drops rows. Is this a `Society` failure?
+   - *Fix*: **No.** Macro incentives are intact; the breakdown lives inside `Technology` (*data pipelines, APIs, validation gates,* and *workflows*).
 
 ## Chapter Output & Next Tension（本章输出与下一张力）
 
 ```text
-Vague: "I'm behind / invisible / underpaid."
-Placed Society Language:
-  RU (Labor Market / Platform Rule / Social Norm / Career Path / Creator Economy)
-  + Associated Verb/Adj (price / throttle / govern / compound / structural)
-  → sharp structural English without personal self-blame
+Blunt 240p: "I'm invisible / underpaid / behind."
+Idiomatic:  "The algorithm buried it / Sector is saturated."
+Placed RU:  [Platform Rule / Labor Market / Skill Scarcity / Unwritten Social Norm / Direct Ownership]
+            + [locked native verb: throttle / price / question / hedge against]
 ```
 
-::: {.callout-note title="Next Tension（继续推进：社会结构的语言齐了，但如何谈论软件、数据、自动化与 AI 工作流？）"}
-The counterexample above marks Society's boundary: **modern work is mediated by technical stacks.** Society has no words for *data pipelines, APIs, embedding models, rule-based automation,* or *hybrid AI workflows*. That language gap forces **Technology** to grow next.
+::: {.callout-note title="Next Tension（继续推进：社会结构的语言齐了，但软件、数据管道、自动化与 AI 工作流怎么谈论？）"}
+The boundary counterexample above exposes Society's ceiling: **modern action is mediated by technical stacks.** Society has no words for *schema drift, data pipelines, API contracts, deterministic scripts,* or *hybrid AI workflows*. That language gap forces **Technology** to grow next.
 :::

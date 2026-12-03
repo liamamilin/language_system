@@ -595,3 +595,67 @@ body.quarto-dark {
   background: var(--toy-success-bg);
   color: var(--toy-success);
 }
+
+/* Chapter 5 Cognitive-System Toys: Phase Lab, SVG Network & Causal Edge Builder */
+.ru-phase-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.ru-phase-pill {
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  border: 1.2px solid var(--toy-border);
+  background: var(--toy-bg-subtle);
+  color: var(--toy-muted);
+}
+
+.ru-phase-pill.is-active {
+  background: var(--toy-accent);
+  border-color: var(--toy-accent);
+  color: #ffffff;
+}
+
+.ru-net-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  color: var(--toy-text);
+}
+
+.ru-edge-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.ru-edge-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.65rem 0.85rem;
+  border-radius: 10px;
+  border: 1.3px solid var(--toy-border);
+  background: var(--toy-bg-subtle);
+}
+
+.ru-edge-row.is-ok {
+  border-color: var(--toy-success);
+  background: var(--toy-success-bg);
+}
+
+.ru-edge-row.is-bad {
+  border-color: var(--toy-danger);
+  background: var(--toy-danger-bg);
+}
+
+.ru-edge-node {
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--toy-text);
+}

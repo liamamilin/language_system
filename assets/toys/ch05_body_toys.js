@@ -1,9 +1,8 @@
 /* ==========================================================================
-   RUToys — Chapter 5 (Body Toolbox) Dedicated Language Web Toys
-   1. ch05-energy-three-tank      (Physical vs Mental vs Attention 3-Tank Lab)
-   2. ch05-energy-collocation-lock (Energy Collocation Locksmith — anti-Chinglish)
-   3. ch05-energy-register-dial   (240p → Idiom → Precision RU Register Dial)
-   4. ch05-body-signal-triage     (Signal vs Threshold vs Symptom Sorter)
+   RUToys — Chapter 5 (Body Toolbox) Cognitive-System-Building Language Toys
+   1. ch05-boundary-phase-lab   (Boundary Phase Transitions: Body↔Mind & Signal↔Symptom)
+   2. ch05-coupled-network-sim  (3-Day Coupled Body RU Network Simulator w/ SVG Graph)
+   3. ch05-causal-edge-builder  (Causal Verb Edge Builder — run & falsify your own model)
    ========================================================================== */
 (function (global) {
   'use strict';
@@ -12,406 +11,267 @@
   if (!R) return;
 
   /* ------------------------------------------------------------------------
-     1. Physical / Mental / Attention Three-Tank Splitter
-        Proves why one word "tired" fails, and separates Body → Mental Energy
-        from Mind → Attention in real time!
+     1. Concept Boundary Phase Lab（概念边界相变实验室）
+        Tab A: Diagnostic Perturbation — Body (Mental Energy) vs Mind (Attention / WM)
+        Tab B: Classification Phase Shift — Body Signal → Physical Fatigue → Pain Signal → Symptom
      ------------------------------------------------------------------------ */
-  const TANK_EVENTS = [
-    { id: 'run', label: '🏃 跑完 10 公里 / 10K Run', phys: -55, ment: +5, attn: +5 },
-    { id: 'calls', label: '💻 连开 4 场评审会 / 4 Back-to-Back Reviews', phys: -10, ment: -50, attn: -15 },
-    { id: 'choices', label: '🔀 做了 50 个琐碎决策 / 50 Micro-Decisions', phys: 0, ment: -35, attn: -10 },
-    { id: 'tabs', label: '🗂️ 同时开 15 个标签页 / 15 Open Tabs + Pings', phys: 0, ment: -5, attn: -60 },
-    { id: 'walk', label: '🚶 户外散步 20 分钟 / 20-Min Phone-Free Walk', phys: -5, ment: +25, attn: +20 },
-    { id: 'sleep', label: '😴 连续两晚只睡 5h / Two 5h Nights', phys: -25, ment: -40, attn: -25 },
-  ];
-
   R.register(
-    'ch05-energy-three-tank',
+    'ch05-boundary-phase-lab',
     {
-      badge: '1-Min Language Lab · 概念生成实验',
-      title: 'Physical vs. Mental vs. Attention Splitter（体力 / 脑力 / 注意力三槽分流器）',
-      subtitle: 'Toggle real daily events to see why "I\'m tired" collapses three completely different English states.',
-    },
-    (root, { h, meter }) => {
-      const active = new Set(['calls']);
-
-      function clamp(v) {
-        return Math.max(5, Math.min(100, v));
-      }
-
-      function draw() {
-        root.innerHTML = '';
-        let phys = 90;
-        let ment = 90;
-        let attn = 90;
-        TANK_EVENTS.forEach((ev) => {
-          if (active.has(ev.id)) {
-            phys += ev.phys;
-            ment += ev.ment;
-            attn += ev.attn;
-          }
-        });
-        phys = clamp(phys);
-        ment = clamp(ment);
-        attn = clamp(attn);
-
-        const btnRow = h(
-          'div',
-          { class: 'ru-row' },
-          TANK_EVENTS.map((ev) =>
-            h(
-              'button',
-              {
-                type: 'button',
-                class: `ru-btn ${active.has(ev.id) ? 'is-active' : ''}`,
-                onClick: () => {
-                  if (active.has(ev.id)) active.delete(ev.id);
-                  else active.add(ev.id);
-                  draw();
-                },
-              },
-              ev.label
-            )
-          )
-        );
-        root.appendChild(btnRow);
-
-        root.appendChild(
-          h(
-            'div',
-            { class: 'ru-grid-3' },
-            meter({
-              label: 'Physical Energy (Body)',
-              value: phys,
-              tone: phys > 60 ? 'success' : phys > 35 ? 'warn' : 'danger',
-            }),
-            meter({
-              label: 'Mental Energy (Body)',
-              value: ment,
-              tone: ment > 60 ? 'teal' : ment > 35 ? 'warn' : 'danger',
-            }),
-            meter({
-              label: 'Attention Clarity (Mind)',
-              value: attn,
-              tone: attn > 60 ? 'accent' : attn > 35 ? 'warn' : 'danger',
-            })
-          )
-        );
-
-        let diagTag = '';
-        let idiom = '';
-        let ruLine = '';
-        if (phys < 45 && ment >= 65) {
-          diagTag = '体力空 · 脑力满（Body → Physical Energy）';
-          idiom = 'Everyday Idiom: "My legs are wiped out, though my head is still sharp."';
-          ruLine = 'Precision RU: "The run drained my physical stamina, yet my mental clarity is intact—good time for calm reading."';
-        } else if (ment < 50 && phys >= 60) {
-          diagTag = '体力满 · 脑力空（Body → Mental Energy / Decision Fatigue）';
-          idiom = 'Everyday Idiom: "My brain is fried—I\'m running on fumes."';
-          ruLine = 'Precision RU: "Back-to-back calls drained my cognitive stamina and decision fatigue has set in—defer high-stakes choices."';
-        } else if (attn < 45 && ment >= 60 && phys >= 60) {
-          diagTag = '双油箱都满 · 注意力被切碎（边界！已跨入 Mind → Attention）';
-          idiom = 'Everyday Idiom: "My head is all over the place right now."';
-          ruLine = 'Precision RU: "This isn\'t low mental energy—open tabs are creating attention residue. Close them and focus returns immediately."';
-        } else if (phys < 50 && ment < 50) {
-          diagTag = '双槽同时告急（Body → Sleep Debt + Physical Fatigue）';
-          idiom = 'Everyday Idiom: "I\'m completely burned out and running on empty."';
-          ruLine = 'Precision RU: "Mounting sleep debt has depleted both energy reserves and cognitive stamina—repay recovery first."';
-        } else {
-          diagTag = '三槽健康 · 黄金峰值窗口（Body → Energy Pacing → Peak Window）';
-          idiom = 'Everyday Idiom: "I\'m firing on all cylinders this morning."';
-          ruLine = 'Precision RU: "Protect this morning peak window for your hardest deep-work task."';
-        }
-
-        root.appendChild(
-          h(
-            'div',
-            { class: 'ru-callout' },
-            h('strong', {}, diagTag),
-            h('div', { style: { marginTop: '0.35rem', fontSize: '0.88rem' } }, idiom),
-            h('div', { style: { marginTop: '0.25rem', fontWeight: 700 } }, ruLine)
-          )
-        );
-      }
-
-      draw();
-    }
-  );
-
-  /* ------------------------------------------------------------------------
-     2. Energy Collocation Locksmith（地道搭配锁匠）
-        Stops illegal cross-pairing (like "expend vitality" / "do stamina").
-     ------------------------------------------------------------------------ */
-  const LOCKS = [
-    {
-      ru: 'stamina',
-      hint: '耐力（如长跑或长时间专注的持久力）',
-      opts: [
-        { verb: 'build / run out of', ok: true, msg: '✅ 地道！母语者说 "build stamina" 或 "run out of stamina"。例句：Steady walks helped me build stamina for long travel days.' },
-        { verb: 'expend', ok: false, msg: '❌ 偏生硬！expend 通常配 energy / effort / resources，很少直接说 "expend stamina"。' },
-        { verb: 'do / make', ok: false, msg: '❌ 典型中式万金油动词！不能说 "do stamina"。' },
-      ],
-    },
-    {
-      ru: 'decision fatigue',
-      hint: '决策疲劳（做太多选择后大脑拒绝判断）',
-      opts: [
-        { verb: 'sets in / creeps in', ok: true, msg: '✅ 极其地道！fatigue 常用 "sets in / creeps in"（悄然袭来）。例句：Decision fatigue sets in around 4 PM.' },
-        { verb: 'installs / activates', ok: false, msg: '❌ 串台到技术动词了！母语者不会说 "decision fatigue activates"。' },
-        { verb: 'spends', ok: false, msg: '❌ 逻辑反了！fatigue 是袭来（sets in），不是被“花掉”（spends）。' },
-      ],
-    },
-    {
-      ru: 'energy reserves',
-      hint: '能量储备（身体的备用油箱）',
-      opts: [
-        { verb: 'tap into / run low on / replenish', ok: true, msg: '✅ 母语级！reserves 像水库/油箱，配 tap into（动用）、run low on（见底）、replenish（补充）。' },
-        { verb: 'cloud', ok: false, msg: '❌ cloud 是“遮蔽/变浑浊”，用来配 clarity / judgment，不配 reserves。' },
-        { verb: 'fluctuate', ok: false, msg: '❌ 不自然！energy levels 可以 fluctuate，但 reserves 通常是 deplete / replenish。' },
-      ],
-    },
-    {
-      ru: 'mental clarity',
-      hint: '头脑清晰度',
-      opts: [
-        { verb: 'preserve / cloud / regain', ok: true, msg: '✅ 精准！clarity 像晴空，会被 cloud（变浑），需要 preserve（守住）或 regain（重获）。' },
-        { verb: 'repay', ok: false, msg: '❌ repay 配的是 debt（如 repay sleep debt），不能说 "repay mental clarity"。' },
-        { verb: 'hit', ok: false, msg: '❌ hit 配 slump / wall（hit an afternoon slump），不配 clarity。' },
-      ],
-    },
-    {
-      ru: 'afternoon slump',
-      hint: '午后低谷',
-      opts: [
-        { verb: 'hit / ride out', ok: true, msg: '✅ 地道！母语者最常说 "hit an afternoon slump" 或 "ride out the 3 PM slump"。' },
-        { verb: 'replenish', ok: false, msg: '❌ 语义反了！你不会去“补充”一个低谷（slump）。' },
-        { verb: 'build', ok: false, msg: '❌ 没人想 build a slump！build 配的是 stamina / habit。' },
-      ],
-    },
-    {
-      ru: 'sleep debt',
-      hint: '睡眠负债',
-      opts: [
-        { verb: 'build up / mask / repay', ok: true, msg: '✅ 满分！把 debt 的金融隐喻用透：build up（累积）、mask（用咖啡掩盖）、repay（补觉还清）。' },
-        { verb: 'unclench', ok: false, msg: '❌ unclench 配的是 jaw / shoulders（松开紧咬的牙关），不配 debt。' },
-        { verb: 'break up', ok: false, msg: '❌ break up 配的是 a sedentary stretch（打断久坐），不配 sleep debt。' },
-      ],
-    },
-  ];
-
-  R.register(
-    'ch05-energy-collocation-lock',
-    {
-      badge: '2-Min Anti-Chinglish Toy · 专治中式乱配',
-      title: 'Energy Collocation Locksmith（地道搭配锁匠）',
-      subtitle: 'Match each Body Leaf RU with its true native verb—wrong pairings explain why native speakers never say them.',
-    },
-    (root, { h }) => {
-      let idx = 0;
-      let picked = null;
-      let hits = 0;
-      let triedWrong = false;
-
-      function draw() {
-        root.innerHTML = '';
-        if (idx >= LOCKS.length) {
-          root.appendChild(
-            h(
-              'div',
-              { class: 'ru-callout tone-success' },
-              h('strong', {}, `开锁完成！一次配对命中：${hits} / ${LOCKS.length}`),
-              h('div', { style: { marginTop: '0.35rem' } }, '记住这条语言书铁律：不要把名词列表和动词列表拆开死背——把每个 Leaf RU 和它的专属动词锁死成一对，出口就是母语级。')
-            )
-          );
-          root.appendChild(
-            h(
-              'button',
-              {
-                type: 'button',
-                class: 'ru-btn ru-btn-primary',
-                onClick: () => {
-                  idx = 0;
-                  picked = null;
-                  hits = 0;
-                  triedWrong = false;
-                  draw();
-                },
-              },
-              '再练一轮 / Play Again'
-            )
-          );
-          return;
-        }
-
-        const item = LOCKS[idx];
-        root.appendChild(
-          h(
-            'div',
-            { class: 'ru-row', style: { justifyContent: 'space-between' } },
-            h('span', { class: 'ru-chip' }, `Lock ${idx + 1} / ${LOCKS.length}`),
-            h('span', { class: 'ru-chip' }, `First-Try Hits: ${hits}`)
-          )
-        );
-
-        root.appendChild(
-          h(
-            'div',
-            { class: 'ru-panel' },
-            h('h5', {}, '🔒 待配对的 Leaf RU'),
-            h('div', { style: { fontSize: '1.15rem', fontWeight: 800 } }, item.ru),
-            h('div', { style: { fontSize: '0.84rem', opacity: 0.8 } }, item.hint)
-          )
-        );
-
-        const order = [0, 1, 2].map((n) => (n + idx) % 3);
-        root.appendChild(
-          h(
-            'div',
-            { class: 'ru-row' },
-            order.map((i) => {
-              const o = item.opts[i];
-              const isSel = picked === i;
-              return h(
-                'button',
-                {
-                  type: 'button',
-                  class: `ru-btn ${isSel ? (o.ok ? 'is-active' : 'ru-btn-err') : ''}`,
-                  onClick: () => {
-                    picked = i;
-                    if (o.ok && !triedWrong) hits += 1;
-                    if (!o.ok) triedWrong = true;
-                    draw();
-                  },
-                },
-                `🔑 ${o.verb}`
-              );
-            })
-          )
-        );
-
-        if (picked !== null) {
-          const chosen = item.opts[picked];
-          root.appendChild(
-            h('div', { class: `ru-callout ${chosen.ok ? 'tone-success' : 'tone-warn'}` }, chosen.msg)
-          );
-          if (chosen.ok) {
-            root.appendChild(
-              h(
-                'button',
-                {
-                  type: 'button',
-                  class: 'ru-btn ru-btn-primary',
-                  onClick: () => {
-                    idx += 1;
-                    picked = null;
-                    triedWrong = false;
-                    draw();
-                  },
-                },
-                idx + 1 < LOCKS.length ? '下一把锁 / Next Lock →' : '查看成绩 / Finish'
-              )
-            );
-          }
-        }
-      }
-
-      draw();
-    }
-  );
-
-  /* ------------------------------------------------------------------------
-     3. 240p → Everyday Idiom → Domain-Precise RU Register Dial
-     ------------------------------------------------------------------------ */
-  const REGISTERS = [
-    {
-      scene: '连开 4 场会后想推迟下午的架构评审 / Deferring a 4 PM review after 4 calls',
-      levels: [
-        { tag: 'Level 0 · 240p 模糊英文', line: '"I am very tired today, can we do it tomorrow?"', note: '太笼统，听起来像单纯不想干活，也不说明原因。' },
-        { tag: 'Level 1 · 日常地道口语（适合熟人/朋友）', line: '"My brain is totally fried after those calls—mind if we push this to tomorrow?"', note: '自然地道！跟熟人或平级同事口头说非常顺耳。' },
-        { tag: 'Level 2 · 精准领域 RU（适合团队 Slack / 书面沟通）', line: '"Back-to-back reviews drained my cognitive stamina and decision fatigue has set in—let\'s move the architecture call to our morning peak window."', note: '高分辨率、零情绪化，直接给出替代时间窗口。' },
-      ],
-    },
-    {
-      scene: '睡了 8 小时但半夜醒了两次，早上起不来 / 8h in bed but woke up twice',
-      levels: [
-        { tag: 'Level 0 · 240p 模糊英文', line: '"I slept 8 hours but I am still very sleepy."', note: '只说了时长和困，没区分“睡够时间”和“恢复质量”。' },
-        { tag: 'Level 1 · 日常地道口语', line: '"I tossed and turned all night and woke up super groggy."', note: '生动形象，母语者日常最爱用的两个短语。' },
-        { tag: 'Level 2 · 精准领域 RU', line: '"My sleep fragmentation cut into deep sleep, so eight hours wasn\'t restorative."', note: '精准区分时长与恢复深度，直接指向 Sleep Quality。' },
-      ],
-    },
-    {
-      scene: '下午 3 点突然觉得办公室太吵、心烦 / 3 PM noise irritation after short sleep',
-      levels: [
-        { tag: 'Level 0 · 240p 模糊英文', line: '"Everyone is too noisy today, I feel angry."', note: '把内部阈值下降归咎给了外部环境。' },
-        { tag: 'Level 1 · 日常地道口语', line: '"I\'m running on fumes, so even normal office chatter is getting on my nerves."', note: '坦诚自然，避免了指责同事。' },
-        { tag: 'Level 2 · 精准领域 RU', line: '"Sleep debt lowered my sensory threshold—I\'m putting on headphones to prevent sensory overload."', note: '精准拆出 Sensory Threshold，行动清晰。' },
-      ],
-    },
-  ];
-
-  R.register(
-    'ch05-energy-register-dial',
-    {
-      badge: '1-Min Register Toy · 语域升级滑杆',
-      title: '240p → Idiom → Precision RU Dial（累词三阶升级滑杆）',
-      subtitle: 'Slide from blunt 240p English to natural everyday idioms to domain-precise RU sentences—see when each register fits.',
+      badge: 'Cognitive System Lab · 概念边界相变实验',
+      title: 'Concept Boundary Phase Lab（概念边界相变实验室）',
+      subtitle: 'Manipulate the real distinguishing criteria—watch the exact same phenomenon cross boundary lines into a different RU Container.',
     },
     (root, { h, slider }) => {
-      let sIdx = 0;
-      let level = 1;
+      let tab = 'signal'; // 'signal' | 'bodymind'
+
+      // Tab B state (Signal → Fatigue → Pain → Symptom)
+      let days = 2;
+      let sharpness = 25; // 0 diffuse bilateral -> 100 sharp pinpoint
+      let restEffect = 20; // 0 clears with rest -> 100 persists/worsens
+
+      // Tab A state (Body Mental Energy vs Mind Attention vs Mind Working Memory)
+      let sleepOk = true; // 8h vs 5h x 3 nights
+      let tabsClosed = false; // 15 tabs vs 1 tab
+      let loopsOffloaded = false; // 12 open loops in head vs 3-line outline
 
       function draw() {
         root.innerHTML = '';
+
+        // Tab switcher
         root.appendChild(
           h(
             'div',
             { class: 'ru-step-dots' },
-            REGISTERS.map((r, i) =>
+            h(
+              'button',
+              {
+                type: 'button',
+                class: `ru-step-dot ${tab === 'signal' ? 'is-current' : ''}`,
+                onClick: () => {
+                  tab = 'signal';
+                  draw();
+                },
+              },
+              '实验 A：Body Signal → Fatigue → Pain → Symptom 相变'
+            ),
+            h(
+              'button',
+              {
+                type: 'button',
+                class: `ru-step-dot ${tab === 'bodymind' ? 'is-current' : ''}`,
+                onClick: () => {
+                  tab = 'bodymind';
+                  draw();
+                },
+              },
+              '实验 B：Body (Mental Energy) vs Mind (Attention / WM) 扰动诊断'
+            )
+          )
+        );
+
+        if (tab === 'signal') {
+          drawSignalPhase();
+        } else {
+          drawBodyMindPhase();
+        }
+      }
+
+      function drawSignalPhase() {
+        const outBox = h('div', { class: 'ru-callout' });
+        const pillsRow = h('div', { class: 'ru-phase-strip' });
+
+        function renderPhase() {
+          let zone = 'signal';
+          let title = '';
+          let rule = '';
+          let eng = '';
+          let tone = '';
+
+          if (days >= 7 && restEffect >= 55) {
+            zone = 'symptom';
+            title = 'Body → Health → Symptom（持续性临床症状）';
+            rule = `触发相变判据：持续 ${days} 天且休息后无缓解（Persistence + Non-recovery）。已越过日常自我调节边界，必须客观记录并寻求专业医疗评估。`;
+            eng = '"Because this mild dizziness has persisted for over a week despite rest, it is a persistent symptom—not ordinary fatigue—and needs clinical evaluation."';
+            tone = 'tone-danger';
+          } else if (sharpness >= 65) {
+            zone = 'pain';
+            title = 'Body → Fatigue & Pain → Pain Signal（局部警示疼痛）';
+            rule = `触发相变判据：定位高度集中/尖锐（Sharpness ${sharpness}%）。区别于双侧弥散酸胀，这是保护性止损警报，禁止硬扛。`;
+            eng = '"A sharp, localized pain signal flares up every time I reach overhead—I need to heed it and inspect form instead of pushing through."';
+            tone = 'tone-warn';
+          } else if (days >= 2 && restEffect < 55 && sharpness < 65) {
+            zone = 'fatigue';
+            title = 'Body → Fatigue & Pain → Physical Fatigue（正常负荷后恢复疲劳）';
+            rule = `触发相变判据：弥散分布（Sharpness ${sharpness}%）+ 休息后可缓解（Rest resistance ${restEffect}%）。属于正常恢复需求，而非损伤或临床症状。`;
+            eng = '"This bilateral muscle soreness is normal physical fatigue after load—light walking and recovery will clear it."';
+            tone = 'tone-success';
+          } else {
+            zone = 'signal';
+            title = 'Body → Sensation → Body Signal（瞬时原始躯体信号）';
+            rule = `触发相变判据：短时（${days} 天）、低尖锐度、休息/调整即缓解。这是大脑叙事之前到达的一手状态提示（如饥饿、耸肩、呼吸变浅）。`;
+            eng = '"I caught a subtle body signal—jaw tension and shallow breathing—telling me to pause before pressure spikes."';
+            tone = '';
+          }
+
+          const zones = [
+            { k: 'signal', label: '1. Body Signal' },
+            { k: 'fatigue', label: '2. Physical Fatigue' },
+            { k: 'pain', label: '3. Pain Signal' },
+            { k: 'symptom', label: '4. Clinical Symptom' },
+          ];
+          pillsRow.innerHTML = '';
+          zones.forEach((z) => {
+            pillsRow.appendChild(
+              h('span', { class: `ru-phase-pill ${z.k === zone ? 'is-active' : ''}` }, z.label)
+            );
+          });
+
+          outBox.className = `ru-callout ${tone}`;
+          outBox.innerHTML = '';
+          outBox.appendChild(h('strong', {}, title));
+          outBox.appendChild(h('div', { style: { marginTop: '0.35rem', fontSize: '0.86rem' } }, rule));
+          outBox.appendChild(h('div', { style: { marginTop: '0.4rem', fontWeight: 700, fontSize: '0.92rem' } }, `Callable English: ${eng}`));
+        }
+
+        const controls = h(
+          'div',
+          { class: 'ru-panel' },
+          h('h5', {}, '拖动三个底层分类判据，观察同一躯体不适如何跨过概念边界：'),
+          slider({
+            label: '判据 1 · 持续天数 / Persistence (Days)',
+            min: 1,
+            max: 14,
+            step: 1,
+            value: days,
+            unit: 'd',
+            onChange: (v) => {
+              days = v;
+              renderPhase();
+            },
+          }),
+          slider({
+            label: '判据 2 · 局部尖锐度 / Localization (0 = 双侧弥散酸胀, 100 = 单点尖锐刺痛)',
+            min: 0,
+            max: 100,
+            step: 5,
+            value: sharpness,
+            unit: '%',
+            onChange: (v) => {
+              sharpness = v;
+              renderPhase();
+            },
+          }),
+          slider({
+            label: '判据 3 · 休息后顽固度 / Resistance to Rest (0 = 休息即缓解, 100 = 休息仍持续/加重)',
+            min: 0,
+            max: 100,
+            step: 5,
+            value: restEffect,
+            unit: '%',
+            onChange: (v) => {
+              restEffect = v;
+              renderPhase();
+            },
+          })
+        );
+
+        root.appendChild(controls);
+        root.appendChild(pillsRow);
+        root.appendChild(outBox);
+        renderPhase();
+      }
+
+      function drawBodyMindPhase() {
+        root.appendChild(
+          h(
+            'div',
+            { class: 'ru-panel' },
+            h('h5', {}, '面对同一句「我脑子转不动了」，用 3 个扰动实验测出它到底属于 Body 还是 Mind：'),
+            h(
+              'div',
+              { class: 'ru-row' },
               h(
                 'button',
                 {
                   type: 'button',
-                  class: `ru-step-dot ${i === sIdx ? 'is-current' : ''}`,
+                  class: `ru-btn ${sleepOk ? 'is-active' : ''}`,
                   onClick: () => {
-                    sIdx = i;
+                    sleepOk = !sleepOk;
                     draw();
                   },
                 },
-                `场景 ${i + 1}`
+                sleepOk ? '✅ 硬件底盘：近 3 晚睡够 8h' : '⚠️ 硬件底盘：连续 3 晚仅睡 5h'
+              ),
+              h(
+                'button',
+                {
+                  type: 'button',
+                  class: `ru-btn ${tabsClosed ? 'is-active' : ''}`,
+                  onClick: () => {
+                    tabsClosed = !tabsClosed;
+                    draw();
+                  },
+                },
+                tabsClosed ? '✅ 扰动 1：已关闭 15 个干扰标签' : '❌ 扰动 1：15 个标签 + 弹窗持续轰炸'
+              ),
+              h(
+                'button',
+                {
+                  type: 'button',
+                  class: `ru-btn ${loopsOffloaded ? 'is-active' : ''}`,
+                  onClick: () => {
+                    loopsOffloaded = !loopsOffloaded;
+                    draw();
+                  },
+                },
+                loopsOffloaded ? '✅ 扰动 2：已把 12 个待办卸载到纸面大纲' : '❌ 扰动 2：12 个未闭环约束全塞在脑子里'
               )
             )
           )
         );
 
-        const cur = REGISTERS[sIdx];
-        root.appendChild(h('div', { style: { fontWeight: 700, fontSize: '0.9rem' } }, cur.scene));
+        let diag = '';
+        let why = '';
+        let eng = '';
+        let tone = '';
 
-        const s = slider({
-          label: '语域精度档位 / Register Level (0 = 240p, 1 = Idiom, 2 = Precision RU)',
-          min: 0,
-          max: 2,
-          step: 1,
-          value: level,
-          onChange: (v) => {
-            level = v;
-            updateCard();
-          },
-        });
-        root.appendChild(s);
-
-        const out = h('div', { class: 'ru-callout' });
-        root.appendChild(out);
-
-        function updateCard() {
-          const item = cur.levels[level];
-          out.className = `ru-callout ${level === 2 ? 'tone-success' : level === 1 ? '' : 'tone-warn'}`;
-          out.innerHTML = '';
-          out.appendChild(h('strong', {}, item.tag));
-          out.appendChild(h('div', { style: { margin: '0.35rem 0', fontSize: '0.98rem', fontWeight: 700 } }, item.line));
-          out.appendChild(h('div', { style: { fontSize: '0.85rem' } }, item.note));
+        if (!sleepOk && tabsClosed && loopsOffloaded) {
+          diag = '确诊主域：Body → Energy → Mental Energy（纯粹的生理脑力赤字）';
+          why = '关键证明：即使你关掉了所有干扰标签、也把任务卸载到了纸面，清晰度依然没有恢复——证明瓶颈在硬件燃料（Sleep Debt → Mental Energy），而非 Mind 技巧。';
+          eng = '"Even in a quiet room with a clean outline, brain fog lingers—this is depleted mental energy from sleep debt, not a focus trick problem."';
+          tone = 'tone-danger';
+        } else if (!sleepOk && (!tabsClosed || !loopsOffloaded)) {
+          diag = '双域叠加：Body (Mental Energy) + Mind (Attention / Working Memory)';
+          why = '当硬件燃料见底时，干扰标签和未卸载的待办会把残余带宽瞬间打穿。先用扰动实验隔离变量，再决定先补觉还是先清理环境。';
+          eng = '"Mounting sleep debt drained my mental energy, while open tabs and unlogged loops are overloading what little working memory remains."';
+          tone = 'tone-warn';
+        } else if (sleepOk && !tabsClosed) {
+          diag = '确诊主域：Mind → Attention → Distraction（非 Body 问题！）';
+          why = '关键证明：生理底盘完全健康，只要切掉外部干扰源，专注力就会立刻回归——把这种状态叫「我精力不足」就是典型的跨域误判。';
+          eng = '"My mental energy is fine—frequent pings are leaving attention residue. Closing extra tabs restores focus immediately."';
+          tone = '';
+        } else if (sleepOk && tabsClosed && !loopsOffloaded) {
+          diag = '确诊主域：Mind → Memory → Working Memory（工作记忆过载）';
+          why = '关键证明：既不缺觉也没分心，但大脑仍觉得「一团浆糊」——因为工作记忆一次只能装 4 个块，把 12 个约束卸载到纸面立刻通透。';
+          eng = '"I am neither tired nor distracted—holding twelve open loops overloaded my working memory. Offloading them onto a quick outline clears the fog."';
+          tone = '';
+        } else {
+          diag = '三项全绿：Body → Energy Pacing → Peak Window（黄金峰值窗口）';
+          why = '生理燃料充足 + 注意力无碎片 + 工作记忆轻盈。此刻最昂贵的错误，是把这个窗口浪费在回复琐碎邮件上。';
+          eng = '"Hardware, attention, and working memory are all clear—guard this morning peak window for the hardest writing."';
+          tone = 'tone-success';
         }
 
-        updateCard();
+        root.appendChild(
+          h(
+            'div',
+            { class: `ru-callout ${tone}` },
+            h('strong', {}, diag),
+            h('div', { style: { marginTop: '0.35rem', fontSize: '0.86rem' } }, why),
+            h('div', { style: { marginTop: '0.4rem', fontWeight: 700, fontSize: '0.92rem' } }, `Callable English: ${eng}`)
+          )
+        );
       }
 
       draw();
@@ -419,150 +279,379 @@
   );
 
   /* ------------------------------------------------------------------------
-     4. Signal vs. Threshold vs. Symptom Sorter (Ch 05 lower-half boundary toy)
+     2. Body RU Network 3-Day Coupled Simulator（Body 概念网络 3 日耦合沙盘）
+        Visualizes how Sleep Quality, Sleep Debt, Mental Energy, Sensory Threshold,
+        Window of Tolerance, and Stress Response form ONE live coupled system.
      ------------------------------------------------------------------------ */
-  const TRIAGE_ITEMS = [
-    {
-      cue: '"Normal office chatter suddenly feels unbearably loud at 4 PM after two 5h nights."',
-      ans: 'threshold',
-      okMsg: '✅ Sensory Threshold！外部音量没变，是睡眠负债 lowered your sensory threshold。',
+  const NETWORK_SCENARIOS = {
+    caffeine: {
+      name: '☕ 反直觉实验：用下午 4 点双份浓缩掩盖睡眠负债',
+      days: [
+        {
+          label: 'Day 1 · 表面有效（Masked）',
+          nodes: { sq: 45, sd: 65, me: 72, st: 62, wt: 64, sr: 35 },
+          edges: ['caffeine_me', 'caffeine_sq'],
+          summary: '表面幻觉：下午 4 点的双份浓缩暂时把 Mental Energy 拉高到 72%，让你以为问题解决了——但注意看红色暗线：咖啡因正在后台偷偷 cut into 今晚的 Deep Sleep，Sleep Debt 一分没还！',
+          english: 'Day 1: "Late caffeine temporarily masks mounting sleep debt and props up mental energy, while quietly cutting into tonight\'s deep sleep."',
+        },
+        {
+          label: 'Day 2 · 暗线爆发（Cascade）',
+          nodes: { sq: 30, sd: 85, me: 36, st: 34, wt: 38, sr: 68 },
+          edges: ['sq_sd', 'sd_me', 'me_st', 'st_wt'],
+          summary: '连锁传导：昨晚深睡被切断 → Day 2 的 Sleep Debt 飙升至 85% → 下午出现剧烈 Caffeine Crash，Mental Energy 跌至 36% → Sensory Threshold 被拉低，办公室正常聊天都开始刺耳。',
+          english: 'Day 2: "Sleep fragmentation compounds sleep debt, triggering a sharp caffeine crash that drains cognitive stamina and lowers my sensory threshold."',
+        },
+        {
+          label: 'Day 3 · 跨界崩盘（Feedback Loop）',
+          nodes: { sq: 25, sd: 94, me: 22, st: 20, wt: 22, sr: 88 },
+          edges: ['sd_me', 'me_st', 'st_wt', 'wt_sr', 'sr_sq'],
+          summary: '正反馈闭环锁死：Window of Tolerance 缩到 22%，一条普通工作消息就触发了急性 Stress Response（88%）——而升高的压力反应反过来继续破坏第 3 晚的睡眠质量。',
+          english: 'Day 3: "A narrowed window of tolerance lets one routine email trigger an acute stress response, which loops back to disrupt deep sleep again."',
+        },
+      ],
     },
-    {
-      cue: '"I noticed my jaw clenched and my breathing turned shallow right before opening that email."',
-      ans: 'signal',
-      okMsg: '✅ Body Signal / Stress Response！这是比情绪更早到达的原始躯体信号（early body signal）。',
+    fragmented: {
+      name: '📱 伪充足睡眠：在床 8.5 小时但半夜刷手机醒两次',
+      days: [
+        {
+          label: 'Day 1 · 时长假象',
+          nodes: { sq: 40, sd: 45, me: 54, st: 58, wt: 60, sr: 38 },
+          edges: ['sq_sd', 'sd_me'],
+          summary: '核心认知：你在床上躺了 8.5 小时，但 Sleep Fragmentation 切碎了深睡。醒来昏沉（wake up groggy）不是因为你懒，而是 Sleep Quality ≠ 时长。',
+          english: 'Day 1: "I spent eight hours in bed, yet sleep fragmentation cut into deep sleep and left me waking up groggy."',
+        },
+        {
+          label: 'Day 2 · 决策疲劳提前',
+          nodes: { sq: 38, sd: 66, me: 40, st: 44, wt: 46, sr: 56 },
+          edges: ['sq_sd', 'sd_me', 'me_st'],
+          summary: '连续两晚碎片睡眠让 Decision Fatigue 在下午 2 点就提前袭来（sets in early），你开始误以为自己「失去自制力」。',
+          english: 'Day 2: "Two nights of non-restorative sleep bring decision fatigue early and cloud mental clarity well before 3 PM."',
+        },
+        {
+          label: 'Day 3 · 阈值与情绪联动',
+          nodes: { sq: 35, sd: 78, me: 32, st: 30, wt: 34, sr: 72 },
+          edges: ['sd_me', 'me_st', 'st_wt', 'wt_sr'],
+          summary: '低迷的 Sensory Threshold 让你觉得「今天所有人都在针对我」，实际只是硬件恢复赤字传导到了感官和压力系统。',
+          english: 'Day 3: "Cumulative recovery deficit lowers my sensory threshold and narrows my window of tolerance, making ordinary friction feel personal."',
+        },
+      ],
     },
-    {
-      cue: '"Mild dizziness has persisted every afternoon for ten straight days despite good sleep and water."',
-      ans: 'symptom',
-      okMsg: '✅ Health → Symptom！持续 10 天的异常信号已超出普通状态波动，需要客观记录并就医评估。',
+    recovery: {
+      name: '🚶 系统修复：早睡断屏 + 午后 15 分钟无手机散步重置',
+      days: [
+        {
+          label: 'Day 1 · 切断源头',
+          nodes: { sq: 76, sd: 52, me: 62, st: 66, wt: 68, sr: 32 },
+          edges: ['sq_sd', 'sd_me'],
+          summary: '第一晚守住睡眠卫生（Sleep Hygiene），深睡恢复到 76%，Sleep Debt 停止攀升并开始偿还（repay）。',
+          english: 'Day 1: "Basic sleep hygiene restores deep sleep and starts repaying accumulated sleep debt."',
+        },
+        {
+          label: 'Day 2 · 节律复位',
+          nodes: { sq: 86, sd: 28, me: 80, st: 82, wt: 82, sr: 22 },
+          edges: ['sq_sd', 'sd_me', 'me_st'],
+          summary: '上午峰值窗口（Peak Window）重现，午后 15 分钟散步作为 Energy Reset 缓冲了 3 点低谷，感官阈值回到舒适区。',
+          english: 'Day 2: "A 15-minute phone-free walk acts as an energy reset, cushioning the afternoon slump and keeping mental clarity steady."',
+        },
+        {
+          label: 'Day 3 · 全网稳态',
+          nodes: { sq: 90, sd: 12, me: 90, st: 88, wt: 90, sr: 16 },
+          edges: ['sq_sd', 'sd_me', 'me_st', 'st_wt'],
+          summary: '全网转绿：Window of Tolerance 拓宽到 90%，面对同样的工作截止日，不再触发过度 Stress Response——这就是修底盘的系统杠杆。',
+          english: 'Day 3: "With sleep debt repaid, a wide window of tolerance lets me handle tight deadlines without tipping into hyperarousal."',
+        },
+      ],
     },
-    {
-      cue: '"Both quads feel evenly heavy and sore 24 hours after a tough squat session."',
-      ans: 'fatigue',
-      okMsg: '✅ Physical Fatigue（delayed muscle soreness）！训练后的正常恢复需求，而非局部损伤警报。',
-    },
-    {
-      cue: '"A sharp, localized pinch flares up in my right shoulder every time I lift my arm overhead."',
-      ans: 'pain',
-      okMsg: '✅ Pain Signal！尖锐、局部定位明确的警报信号（sharp, localized pain signal），应立即停止并检查。',
-    },
-  ];
+  };
 
   R.register(
-    'ch05-body-signal-triage',
+    'ch05-coupled-network-sim',
     {
-      badge: '1-Min Boundary Sorter · 信号精辨',
-      title: 'Signal vs. Threshold vs. Symptom vs. Pain（身体信号五类精辨）',
-      subtitle: 'Sort 5 real English body descriptions into their exact Container so you never confuse a lowered threshold with a clinical symptom.',
+      badge: 'System Network Sandbox · 3 日概念耦合沙盘',
+      title: 'Body RU Network 3-Day Simulator（Body 概念网络 3 日耦合沙盘）',
+      subtitle: 'Watch 6 Body RUs interact as ONE coupled system across 3 days—see how masking sleep debt with late caffeine loops back to break Day 3.',
     },
     (root, { h }) => {
-      let i = 0;
-      let picked = null;
-      let score = 0;
-      let missed = false;
+      let scKey = 'caffeine';
+      let dayIdx = 0;
 
-      const cats = [
-        { k: 'signal', label: 'Body Signal（原始躯体信号）' },
-        { k: 'threshold', label: 'Sensory Threshold（感官阈值下降）' },
-        { k: 'symptom', label: 'Symptom（持续临床症状）' },
-        { k: 'fatigue', label: 'Physical Fatigue（正常恢复疲劳）' },
-        { k: 'pain', label: 'Pain Signal（局部警示疼痛）' },
-      ];
+      function nodeColor(key, val) {
+        // For Sleep Debt (sd) and Stress Response (sr), HIGHER is worse!
+        const badHigh = key === 'sd' || key === 'sr';
+        const risk = badHigh ? val : 100 - val;
+        if (risk >= 65) return { bg: 'rgba(220,38,38,0.16)', stroke: '#dc2626', text: '#dc2626' };
+        if (risk >= 40) return { bg: 'rgba(217,119,6,0.16)', stroke: '#d97706', text: '#d97706' };
+        return { bg: 'rgba(5,150,105,0.15)', stroke: '#059669', text: '#059669' };
+      }
+
+      function buildSVG(day) {
+        const n = day.nodes;
+        const active = new Set(day.edges);
+        const defs = [
+          { k: 'sq', label: 'Sleep Quality', sub: `${n.sq}%`, x: 25, y: 24 },
+          { k: 'sd', label: 'Sleep Debt', sub: `${n.sd}%`, x: 225, y: 24 },
+          { k: 'me', label: 'Mental Energy', sub: `${n.me}%`, x: 425, y: 24 },
+          { k: 'st', label: 'Sensory Threshold', sub: `${n.st}%`, x: 425, y: 144 },
+          { k: 'wt', label: 'Window of Tolerance', sub: `${n.wt}%`, x: 225, y: 144 },
+          { k: 'sr', label: 'Stress Response', sub: `${n.sr}%`, x: 25, y: 144 },
+        ];
+
+        const edgeStyle = (id) =>
+          active.has(id)
+            ? 'stroke="#dc2626" stroke-width="2.6" opacity="0.95"'
+            : 'stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3" opacity="0.55"';
+
+        const boxes = defs
+          .map((d) => {
+            const c = nodeColor(d.k, n[d.k]);
+            return `
+              <g>
+                <rect x="${d.x}" y="${d.y}" width="150" height="58" rx="10" fill="${c.bg}" stroke="${c.stroke}" stroke-width="2"/>
+                <text x="${d.x + 75}" y="${d.y + 24}" text-anchor="middle" font-size="11.5" font-weight="700" fill="currentColor">${d.label}</text>
+                <text x="${d.x + 75}" y="${d.y + 44}" text-anchor="middle" font-size="13" font-weight="800" fill="${c.text}">${d.sub}</text>
+              </g>
+            `;
+          })
+          .join('');
+
+        return `
+          <svg viewBox="0 0 600 225" class="ru-net-svg" role="img" aria-label="Body Coupled RU Network">
+            <defs>
+              <marker id="ru-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/>
+              </marker>
+              <marker id="ru-arr-hot" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+              </marker>
+            </defs>
+            <!-- Top chain: SQ -> SD -> ME -->
+            <line x1="175" y1="53" x2="221" y2="53" ${edgeStyle('sq_sd')} marker-end="url(#${active.has('sq_sd') ? 'ru-arr-hot' : 'ru-arr'})"/>
+            <text x="198" y="45" text-anchor="middle" font-size="9.5" fill="currentColor" opacity="0.75">builds</text>
+            <line x1="375" y1="53" x2="421" y2="53" ${edgeStyle('sd_me')} marker-end="url(#${active.has('sd_me') ? 'ru-arr-hot' : 'ru-arr'})"/>
+            <text x="398" y="45" text-anchor="middle" font-size="9.5" fill="currentColor" opacity="0.75">drains</text>
+            <!-- Right vertical: ME -> ST -->
+            <line x1="500" y1="82" x2="500" y2="140" ${edgeStyle('me_st')} marker-end="url(#${active.has('me_st') ? 'ru-arr-hot' : 'ru-arr'})"/>
+            <text x="530" y="114" text-anchor="middle" font-size="9.5" fill="currentColor" opacity="0.75">lowers</text>
+            <!-- Bottom chain: ST -> WT -> SR -->
+            <line x1="425" y1="173" x2="379" y2="173" ${edgeStyle('st_wt')} marker-end="url(#${active.has('st_wt') ? 'ru-arr-hot' : 'ru-arr'})"/>
+            <text x="402" y="165" text-anchor="middle" font-size="9.5" fill="currentColor" opacity="0.75">narrows</text>
+            <line x1="225" y1="173" x2="179" y2="173" ${edgeStyle('wt_sr')} marker-end="url(#${active.has('wt_sr') ? 'ru-arr-hot' : 'ru-arr'})"/>
+            <text x="202" y="165" text-anchor="middle" font-size="9.5" fill="currentColor" opacity="0.75">triggers</text>
+            <!-- Feedback loop: SR -> SQ -->
+            <line x1="100" y1="144" x2="100" y2="86" ${edgeStyle('sr_sq')} marker-end="url(#${active.has('sr_sq') ? 'ru-arr-hot' : 'ru-arr'})"/>
+            <text x="64" y="116" text-anchor="middle" font-size="9.5" fill="currentColor" opacity="0.75">disrupts</text>
+            ${boxes}
+          </svg>
+        `;
+      }
 
       function draw() {
         root.innerHTML = '';
-        if (i >= TRIAGE_ITEMS.length) {
-          root.appendChild(
-            h(
-              'div',
-              { class: 'ru-callout tone-success' },
-              h('strong', {}, `精辨完成！首次命中：${score} / ${TRIAGE_ITEMS.length}`),
-              h('div', { style: { marginTop: '0.35rem' } }, '现在你已经能用精准英文区分：原始信号、阈值变化、正常疲劳、局部警示痛和需要就医的持续症状。')
-            )
-          );
-          root.appendChild(
-            h(
-              'button',
-              {
-                type: 'button',
-                class: 'ru-btn ru-btn-primary',
-                onClick: () => {
-                  i = 0;
-                  picked = null;
-                  score = 0;
-                  missed = false;
-                  draw();
-                },
-              },
-              '再测一次 / Replay'
-            )
-          );
-          return;
-        }
 
-        const item = TRIAGE_ITEMS[i];
-        root.appendChild(
-          h(
-            'div',
-            { class: 'ru-row', style: { justifyContent: 'space-between' } },
-            h('span', { class: 'ru-chip' }, `Item ${i + 1} / ${TRIAGE_ITEMS.length}`),
-            h('span', { class: 'ru-chip' }, `First-Try: ${score}`)
-          )
-        );
-        root.appendChild(
-          h('div', { class: 'ru-panel' }, h('h5', {}, '真实英文描述 / Live Description'), h('div', { style: { fontWeight: 700 } }, item.cue))
-        );
-
+        // Scenario selector
         root.appendChild(
           h(
             'div',
             { class: 'ru-row' },
-            cats.map((c) => {
-              const isSel = picked === c.k;
-              const isOk = c.k === item.ans;
-              return h(
-                'button',
-                {
-                  type: 'button',
-                  class: `ru-btn ${isSel ? (isOk ? 'is-active' : 'ru-btn-err') : ''}`,
-                  onClick: () => {
-                    picked = c.k;
-                    if (isOk && !missed) score += 1;
-                    if (!isOk) missed = true;
-                    draw();
-                  },
-                },
-                c.label
-              );
-            })
-          )
-        );
-
-        if (picked !== null) {
-          const ok = picked === item.ans;
-          root.appendChild(
-            h(
-              'div',
-              { class: `ru-callout ${ok ? 'tone-success' : 'tone-warn'}` },
-              ok ? item.okMsg : '再看一眼关键词：是外界没变但自己变敏感（Threshold）？还是持续多日异常（Symptom）？还是局部尖锐痛（Pain Signal）？'
-            )
-          );
-          if (ok) {
-            root.appendChild(
+            Object.keys(NETWORK_SCENARIOS).map((k) =>
               h(
                 'button',
                 {
                   type: 'button',
-                  class: 'ru-btn ru-btn-primary',
+                  class: `ru-btn ${k === scKey ? 'is-active' : ''}`,
                   onClick: () => {
-                    i += 1;
-                    picked = null;
-                    missed = false;
+                    scKey = k;
+                    dayIdx = 0;
                     draw();
                   },
                 },
-                i + 1 < TRIAGE_ITEMS.length ? '下一题 / Next →' : '查看总结 / Finish'
+                NETWORK_SCENARIOS[k].name
+              )
+            )
+          )
+        );
+
+        const sc = NETWORK_SCENARIOS[scKey];
+
+        // Day scrubber
+        root.appendChild(
+          h(
+            'div',
+            { class: 'ru-step-dots' },
+            sc.days.map((d, i) =>
+              h(
+                'button',
+                {
+                  type: 'button',
+                  class: `ru-step-dot ${i === dayIdx ? 'is-current' : i < dayIdx ? 'is-done' : ''}`,
+                  onClick: () => {
+                    dayIdx = i;
+                    draw();
+                  },
+                },
+                d.label
+              )
+            )
+          )
+        );
+
+        const curDay = sc.days[dayIdx];
+        root.appendChild(
+          h('div', { class: 'ru-panel', html: buildSVG(curDay) })
+        );
+
+        root.appendChild(
+          h(
+            'div',
+            { class: `ru-callout ${scKey === 'recovery' ? 'tone-success' : dayIdx === 2 ? 'tone-danger' : 'tone-warn'}` },
+            h('div', {}, curDay.summary),
+            h('div', { style: { marginTop: '0.45rem', fontWeight: 700, fontSize: '0.92rem' } }, curDay.english)
+          )
+        );
+
+        root.appendChild(
+          h(
+            'button',
+            {
+              type: 'button',
+              class: 'ru-btn ru-btn-primary',
+              onClick: () => {
+                dayIdx = (dayIdx + 1) % sc.days.length;
+                draw();
+              },
+            },
+            dayIdx < 2 ? `推进到 Day ${dayIdx + 2}（观察连锁传导）→` : '🔄 回到 Day 1 重新推演'
+          )
+        );
+      }
+
+      draw();
+    }
+  );
+
+  /* ------------------------------------------------------------------------
+     3. Causal Edge & Loop Builder（概念关系串链组装台）
+        Wire 4 causal edges with exact English relational verbs—if wired wrong,
+        the simulator RUNS your flawed model to show why it breaks in reality!
+     ------------------------------------------------------------------------ */
+  const EDGE_SLOTS = [
+    {
+      from: 'Late-afternoon Caffeine',
+      to: 'Sleep Debt',
+      opts: [
+        { v: 'masks', ok: true, bug: '' },
+        { v: 'repays', ok: false, bug: '模型反例：如果你以为咖啡因「偿还 (repays)」了睡眠负债，你的模型会预测「喝 3 杯浓缩 = 睡 8 小时」——但现实中第 2 天下午会出现剧烈 caffeine crash！' },
+      ],
+    },
+    {
+      from: 'Late-afternoon Caffeine',
+      to: 'Deep Sleep',
+      opts: [
+        { v: 'cuts into', ok: true, bug: '' },
+        { v: 'deepens', ok: false, bug: '模型反例：咖啡因半衰期 5–7 小时，即使你能入睡，它依然会「侵蚀 (cuts into)」慢波深睡结构，而不是加深睡眠。' },
+      ],
+    },
+    {
+      from: 'Mounting Sleep Debt',
+      to: 'Sensory Threshold',
+      opts: [
+        { v: 'lowers', ok: true, bug: '' },
+        { v: 'raises', ok: false, bug: '模型反例：如果缺觉「抬高 (raises)」了阈值，那你熬夜后应该更耐吵才对——现实恰好相反：阈值被压低 (lowers)，正常音量也会变得刺耳。' },
+      ],
+    },
+    {
+      from: 'Narrowed Window of Tolerance',
+      to: 'Acute Stress Response',
+      opts: [
+        { v: 'triggers', ok: true, bug: '' },
+        { v: 'prevents', ok: false, bug: '模型反例：耐受窗口变窄时，原本轻微的截止日压力会更快「触发 (triggers)」急性压力反应，绝不会阻止它。' },
+      ],
+    },
+  ];
+
+  R.register(
+    'ch05-causal-edge-builder',
+    {
+      badge: 'Model Verification Lab · 概念串链与反例推演',
+      title: 'Causal Edge Builder（概念关系串链组装台）',
+      subtitle: 'Wire 4 causal edges with exact English relational verbs, then run the simulation to see if your mental model holds up or breaks.',
+    },
+    (root, { h }) => {
+      const picks = [1, 0, 1, 0]; // Start with 2 intentional bugs so user sees real falsification!
+      let ran = false;
+
+      function draw() {
+        root.innerHTML = '';
+
+        const list = h('div', { class: 'ru-edge-list' });
+        EDGE_SLOTS.forEach((slot, idx) => {
+          const curChoice = slot.opts[picks[idx]];
+          const row = h(
+            'div',
+            { class: `ru-edge-row ${ran ? (curChoice.ok ? 'is-ok' : 'is-bad') : ''}` },
+            h('span', { class: 'ru-edge-node' }, slot.from),
+            h(
+              'div',
+              { class: 'ru-row', style: { gap: '0.35rem' } },
+              slot.opts.map((opt, oi) =>
+                h(
+                  'button',
+                  {
+                    type: 'button',
+                    class: `ru-btn ru-btn-sm ${picks[idx] === oi ? 'is-active' : ''}`,
+                    onClick: () => {
+                      picks[idx] = oi;
+                      ran = false;
+                      draw();
+                    },
+                  },
+                  `—[${opt.v}]→`
+                )
+              )
+            ),
+            h('span', { class: 'ru-edge-node' }, slot.to)
+          );
+          list.appendChild(row);
+        });
+        root.appendChild(list);
+
+        root.appendChild(
+          h(
+            'button',
+            {
+              type: 'button',
+              class: 'ru-btn ru-btn-primary',
+              onClick: () => {
+                ran = true;
+                draw();
+              },
+            },
+            '⚡ 运行我的因果模型推演 / Run & Stress-Test My Model'
+          )
+        );
+
+        if (ran) {
+          const bugs = EDGE_SLOTS.map((s, i) => s.opts[picks[i]]).filter((o) => !o.ok);
+          if (bugs.length === 0) {
+            root.appendChild(
+              h(
+                'div',
+                { class: 'ru-callout tone-success' },
+                h('strong', {}, '✅ 因果网络闭合！4 条关系动词全部通过现实推演：'),
+                h(
+                  'div',
+                  { style: { marginTop: '0.4rem', fontWeight: 700, fontSize: '0.92rem' } },
+                  '"Late-afternoon caffeine masks sleep debt while cutting into deep sleep; mounting sleep debt lowers my sensory threshold, and a narrowed window of tolerance triggers an acute stress response."'
+                )
+              )
+            );
+          } else {
+            root.appendChild(
+              h(
+                'div',
+                { class: 'ru-callout tone-danger' },
+                h('strong', {}, `💥 模型推演撞墙（发现 ${bugs.length} 处因果动词错连）：`),
+                bugs.map((b) => h('div', { style: { marginTop: '0.35rem', fontSize: '0.86rem' } }, `• ${b.bug}`))
               )
             );
           }
